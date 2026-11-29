@@ -1,0 +1,53 @@
+[
+  {
+    "path": "assets/images/biographies/ramanujan/letter-1913.jpg",
+    "work": "1913-01-16致哈代信",
+    "author": "Srinivasa Ramanujan",
+    "original_year": 1913,
+    "reprint": "Collected Papers of Srinivasa Ramanujan, CUP,1927",
+    "printed_page": "xxiii",
+    "pdf_page": 23,
+    "source": "https://peachf.org/images/SouthAsia/IndiaMathPapersRamanujan.pdf",
+    "rights": "Public domain: originals published 1913–1918; 1927 edition published before 1931; Ramanujan died 1920, Hardy 1947. Faithful page scan, no modern creative additions.",
+    "size": [
+      1244,
+      1600
+    ],
+    "bytes": 347766,
+    "sha256": "adfff9ffefa095141bacd525a0b2bb2619bcc63641bf5edd5776584c7ca4e0a3"
+  },
+  {
+    "path": "assets/images/biographies/ramanujan/highly-composite.jpg",
+    "work": "Highly Composite Numbers",
+    "author": "Srinivasa Ramanujan",
+    "original_year": 1915,
+    "reprint": "Collected Papers of Srinivasa Ramanujan, CUP,1927",
+    "printed_page": "78",
+    "pdf_page": 114,
+    "source": "https://peachf.org/images/SouthAsia/IndiaMathPapersRamanujan.pdf",
+    "rights": "Public domain: originals published 1913–1918; 1927 edition published before 1931; Ramanujan died 1920, Hardy 1947. Faithful page scan, no modern creative additions.",
+    "size": [
+      1243,
+      1600
+    ],
+    "bytes": 249266,
+    "sha256": "46193139b25744c9ecc8d7639588267cf0ed7eca58cfe7d809bc96afef372f4e"
+  },
+  {
+    "path": "assets/images/biographies/ramanujan/partitions-1918.jpg",
+    "work": "Asymptotic Formulae in Combinatory Analysis",
+    "author": "G. H. Hardy; Srinivasa Ramanujan",
+    "original_year": 1918,
+    "reprint": "Collected Papers of Srinivasa Ramanujan, CUP,1927",
+    "printed_page": "276",
+    "pdf_page": 312,
+    "source": "https://peachf.org/images/SouthAsia/IndiaMathPapersRamanujan.pdf",
+    "rights": "Public domain: originals published 1913–1918; 1927 edition published before 1931; Ramanujan died 1920, Hardy 1947. Faithful page scan, no modern creative additions.",
+    "size": [
+      1237,
+      1600
+    ],
+    "bytes": 266841,
+    "sha256": "b9fc31708063f2b3b7dc4ef3918fcb5d1f0ac428be5ff5442ad582e37c8e0749"
+  }
+]

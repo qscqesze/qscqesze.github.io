@@ -1,0 +1,21 @@
+{
+  "person": "斯里尼瓦瑟·拉马努金",
+  "date": "2026-11-29",
+  "source": "_posts/2026-11-29-srinivasa-ramanujan.md",
+  "article_url": "https://qscqesze.github.io/posts/srinivasa-ramanujan/",
+  "target_hanzi_min": 4500,
+  "target_hanzi_max": 5500,
+  "body_hanzi": 4589,
+  "images": 3,
+  "notes": 12,
+  "images_local": 3,
+  "status": "ready_for_publication",
+  "completed": false,
+  "fact_review": "completed;audit.md",
+  "language_review": "completed;audit.md",
+  "validation": "passed;validation.json",
+  "deployment": {
+    "status": "pending"
+  },
+  "schedule": "原任务与发布周期保留"
+}
