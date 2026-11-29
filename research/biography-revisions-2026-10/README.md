@@ -91,3 +91,8 @@
 已从11月21日未发布草稿继续，完成18,378正文汉字、六幅历史图像、30条连续注释。正文计数排除标题、图注、年表、脚注和书目；独立事实与文字审读、站点构建、186页链接检查、5项测试及移动端三种宽度检查均通过。正文提交280a15f347368fcefac216ffe6fd5de4db1868b5。两条Pages工作流44970609237、44970608550均确认success，progress.json已标completed；线上文章为https://qscqesze.github.io/posts/caroline-herschel/。
 
 本文沿用/posts/caroline-herschel/，正式文章日期2026-11-22，author为qscqesze。没有覆盖三篇十月旧文、其他文章或自动任务；保持原有周期。三篇旧文状态和统计仍以本目录progress.json的已完成记录为准。
+
+
+## 2026-11-29 拉马努金交付
+
+按现行4500—5500汉字要求完成《拉马努金：从马德拉斯寄出的公式》，正文脚本4589汉字，3幅本地公版文献图，12条连续注释。文章：https://qscqesze.github.io/posts/srinivasa-ramanujan/ 。正文提交eba0c2b8d190b912f95de062e09c4eb8ce9c796b；两条Pages工作流46210370468、46210369727均success。事实与文字两轮审读、构建、210页链接检查、5项测试及三种宽度图像边界检查通过。详细来源、审读、图片许可与线上核验见[研究记录](../ramanujan-2026-11/README.md)与[进度](../ramanujan-2026-11/progress.json)。三篇旧修订仍completed，未改其统计；原任务与周期保留。

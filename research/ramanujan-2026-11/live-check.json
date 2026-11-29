@@ -1,0 +1,27 @@
+{
+  "article_url": "https://qscqesze.github.io/posts/srinivasa-ramanujan/",
+  "http_status": 200,
+  "body_hanzi": 4589,
+  "notes": 12,
+  "images": [
+    {
+      "url": "https://qscqesze.github.io/assets/images/biographies/ramanujan/letter-1913.jpg",
+      "status": 200,
+      "sha256": "adfff9ffefa095141bacd525a0b2bb2619bcc63641bf5edd5776584c7ca4e0a3",
+      "bytes": 347766
+    },
+    {
+      "url": "https://qscqesze.github.io/assets/images/biographies/ramanujan/highly-composite.jpg",
+      "status": 200,
+      "sha256": "46193139b25744c9ecc8d7639588267cf0ed7eca58cfe7d809bc96afef372f4e",
+      "bytes": 249266
+    },
+    {
+      "url": "https://qscqesze.github.io/assets/images/biographies/ramanujan/partitions-1918.jpg",
+      "status": 200,
+      "sha256": "b9fc31708063f2b3b7dc4ef3918fcb5d1f0ac428be5ff5442ad582e37c8e0749",
+      "bytes": 266841
+    }
+  ],
+  "result": "passed"
+}

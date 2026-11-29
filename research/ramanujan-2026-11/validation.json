@@ -79,5 +79,19 @@
   "note_targets": "12 continuous, all defined",
   "external_links": "5 native GET200; Royal Society official article native403, actual full-text web retrieval successful",
   "remote_preflight": "master0d78fcc131ccd8c34399bb043994f75bb0852411; no Ramanujan or Nov29 post",
-  "git_transport": "SSH failed host ssh_config owner/permissions; authorized GitHub write API lease fallback"
+  "git_transport": "SSH failed host ssh_config owner/permissions; authorized GitHub write API lease fallback",
+  "publication_commit": "eba0c2b8d190b912f95de062e09c4eb8ce9c796b",
+  "deployment_runs": [
+    {
+      "id": 46210370468,
+      "name": "Deploy site to GitHub Pages",
+      "conclusion": "success"
+    },
+    {
+      "id": 46210369727,
+      "name": "pages build and deployment",
+      "conclusion": "success"
+    }
+  ],
+  "public_page": "passed;live-check.json"
 }
