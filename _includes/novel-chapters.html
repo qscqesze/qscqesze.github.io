@@ -1,0 +1,4 @@
+{% assign chapters = site.chapters | where: 'novel', book.id | sort: 'order' %}
+{% if book.post_tag %}
+  {% assign chapters = site.posts | where_exp: 'post', 'post.tags contains book.post_tag' | sort: 'date' %}
+{% endif %}

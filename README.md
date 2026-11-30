@@ -11,11 +11,12 @@
 - 旅行中的城市、历史和现场观察
 - 从博客园迁移来的早期算法与生活记录
 
-站点的主要入口包括[文章](https://qscqesze.github.io/)、[分类](https://qscqesze.github.io/categories/)、[标签](https://qscqesze.github.io/tags/)、[搜索](https://qscqesze.github.io/search/)、[独立游戏](https://qscqesze.github.io/indie-games/)、[旧文](https://qscqesze.github.io/legacy/)、[留言](https://qscqesze.github.io/guestbook/)、[访问统计](https://qscqesze.github.io/stats/)和[关于我](https://qscqesze.github.io/about/)。
+站点的主要入口包括[文章](https://qscqesze.github.io/)、[小说](https://qscqesze.github.io/novels/)、[漫画](https://qscqesze.github.io/comics/)、[分类](https://qscqesze.github.io/categories/)、[标签](https://qscqesze.github.io/tags/)、[搜索](https://qscqesze.github.io/search/)、[独立游戏](https://qscqesze.github.io/indie-games/)、[旧文](https://qscqesze.github.io/legacy/)、[留言](https://qscqesze.github.io/guestbook/)、[访问统计](https://qscqesze.github.io/stats/)和[关于我](https://qscqesze.github.io/about/)。
 
 ## 仓库结构
 
 - `_posts/`：现在持续更新的文章
+- `_chapters/`：小说章节，独立目录与阅读页面
 - `_legacy/`：从博客园迁移的旧文，不出现在首页和 RSS 中
 - `_pages/`：关于、留言、统计、归档等独立页面
 - `images/`：文章图片与站点图标
@@ -32,6 +33,12 @@ bundle exec jekyll serve
 ```
 
 浏览器访问 <http://localhost:4000>。提交到 `master` 分支后，GitHub Actions 会自动构建并发布站点。
+
+## 小说专区
+
+`/novels/` 是原创小说书架，作品有独立介绍、目录和阅读页。现已接入《零点名册》（28 节）与《重生之最美合欢宗》（连载中），后者保留已发布的分批连载地址，目录可直接跳到每一章。阅读器支持字号调整、站点明暗主题和当前浏览器的阅读位置记忆；禁用 JavaScript 时仍可阅读和翻页。章节参与站内搜索；`_chapters/` 中的作品不混入首页文章与 RSS，已有文章连载保留原发布行为。
+
+作品信息维护在 `_data/novels.yml`，正文通常在 `_chapters/<作品id>/`，按数值 `order` 自动生成目录和前后章节。已有 `_posts/` 连载通过 `post_tag` 自动收录，按发布日期排序；如《重生之最美合欢宗》按同名标签识别，新更发布后会自动出现在目录里。作品目录页使用 `novel-book` 布局并指定 `novels: true` 与 `novel` ID。日常维护约定见 `AGENTS.md`。
 
 ## 漫画专区
 

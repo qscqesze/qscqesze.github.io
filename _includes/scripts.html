@@ -17,6 +17,10 @@
 
 {% include analytics.html %}
 
+{% if page.novels %}
+<script defer src="{{ '/assets/js/novels.js' | relative_url }}"></script>
+{% endif %}
+
 {% if page.comics %}
 <script defer src="{{ '/assets/js/comics.js' | relative_url }}"></script>
 {% endif %}

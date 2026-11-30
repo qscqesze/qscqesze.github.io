@@ -80,9 +80,11 @@ exclude:
   - .jekyll-cache
   - .sass-cache
   - AGENTS.md
+  - after-ten-games-video
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
+  - generated_images
   - Gemfile
   - Gemfile.lock
   - LICENSE
@@ -97,6 +99,7 @@ exclude:
   - scripts
   - stats-worker
   - test
+  - tmp
   - vendor
   - 经济制度比较_计划经济与市场经济_学术论文.docx
   - 零点名册.md
@@ -120,12 +123,24 @@ kramdown:
   enable_coderay: false
 
 collections:
+  chapters:
+    output: true
   legacy:
     output: true
   en_posts:
     output: true
 
 defaults:
+  - scope:
+      path: ""
+      type: chapters
+    values:
+      layout: novel-chapter
+      novels: true
+      lang: zh-CN
+      comments: false
+      share: false
+      translate: false
   - scope:
       path: ""
       type: posts

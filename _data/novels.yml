@@ -1,0 +1,24 @@
+- id: lingdian-mingce
+  cover: /assets/images/novels/lingdian-mingce.jpg
+  title: 零点名册
+  author: 青君
+  genre: 校园悬疑 / 时间循环
+  status: 已完结
+  url: /novels/lingdian-mingce/
+  description: 十二年前，一场大火带走了高三（4）班的学生。旧校舍拆除前夜，一段来自死者的点名录音，把幸存者重新召回教室。晚自习又开始了。这一次，点到你的名字，你要答“到”。
+  tagline: 有些名字，从未真正离开教室。
+  quote: 这一次，点到你的名字，你要答“到”。
+
+- id: hehuan
+  cover: /assets/images/novels/hehuan.jpg
+  title: 重生之最美合欢宗
+  author: qscqesze
+  genre: 玄幻 / 穿越修仙
+  status: 连载中
+  url: /novels/hehuan/
+  post_tag: 重生之最美合欢宗
+  unit: 更
+  cover_mark: 卷一
+  outline_url: /novels/hehuan/outline/
+  description: 深夜倒在工位上的陆长生，醒来已在问仙城。合欢宗管吃管住，他便上山看起了药园。种药、做饭、修行，和同门一起把日子过下去；那口旧井和身上的青光，却还藏着另一条路。
+  tagline: 从一座药园，慢慢走进仙途。

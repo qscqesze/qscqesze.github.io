@@ -14,6 +14,12 @@ translation_url: /en/
     <a href="{{ '/year-archive/' | relative_url }}">查看全部</a>
   </div>
 
+  <nav class="home-story-links" aria-label="原创作品">
+    <span>想读点故事？</span>
+    <a href="{{ '/novels/' | relative_url }}">原创小说 <span aria-hidden="true">↗</span></a>
+    <a href="{{ '/comics/' | relative_url }}">短篇漫画 <span aria-hidden="true">↗</span></a>
+  </nav>
+
 {% assign archive_posts = paginator.posts | default: site.posts %}
 {% for post in archive_posts %}
   {% include archive-single.html show_teaser=true %}

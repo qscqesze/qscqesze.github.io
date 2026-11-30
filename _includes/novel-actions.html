@@ -1,0 +1,8 @@
+{% capture chapter_urls %}[{% for chapter in chapters %}{{ chapter.url | relative_url | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]{% endcapture %}
+<div class="novel-actions" data-novel="{{ book.id }}" data-novel-unit="{{ book.unit | default: '节' }}" data-chapter-urls="{{ chapter_urls | strip | escape }}">
+  {% if chapters.size > 0 %}
+  <a class="novel-button" href="{{ chapters.first.url | relative_url }}" data-novel-resume>开始阅读 <span aria-hidden="true">→</span></a>
+  {% endif %}
+  <a class="novel-text-link" href="{{ book.url | relative_url }}#chapters">章节目录</a>
+  <p class="novel-resume-note" data-resume-note hidden></p>
+</div>

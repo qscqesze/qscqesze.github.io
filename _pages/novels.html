@@ -1,0 +1,31 @@
+---
+layout: default
+title: 小说
+permalink: /novels/
+excerpt: 青君的原创小说。走进故事，读完另一种人生。
+novels: true
+---
+
+<main id="main" class="novel-library">
+  <header class="novel-library__heading">
+    <p class="novel-eyebrow">青君 / 原创小说</p>
+    <h1>在故事里，多活一次。</h1>
+    <p>把没经历过的人生，写在这里。</p>
+  </header>
+
+  {% for book in site.data.novels %}
+  {% include novel-chapters.html %}
+  <article class="novel-feature" aria-labelledby="book-{{ book.id }}">
+    {% include novel-cover.html %}
+    <div class="novel-feature__info">
+      <p class="novel-eyebrow">{{ book.genre }} <span aria-hidden="true">/</span> {{ book.status }}</p>
+      <h2 id="book-{{ book.id }}"><a href="{{ book.url | relative_url }}">{{ book.title }}</a></h2>
+      <p class="novel-description">{{ book.description }}</p>
+      {% include novel-meta.html %}
+      {% include novel-actions.html %}
+      <p class="novel-hint">阅读位置保存在当前浏览器，下次可以接着读。</p>
+    </div>
+  </article>
+  {% endfor %}
+  <footer class="novel-library__footer"><span>故事之外，还有画面。</span> <a href="{{ '/comics/' | relative_url }}">去看看漫画 <span aria-hidden="true">↗</span></a></footer>
+</main>

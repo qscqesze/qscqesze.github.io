@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{% assign book = site.data.novels | where: 'id', page.novel | first %}
+{% include novel-chapters.html %}
+{% for chapter in chapters %}
+  {% if chapter.url == page.url %}
+    {% assign chapter_index = forloop.index0 %}
+    {% unless forloop.first %}{% assign previous_index = chapter_index | minus: 1 %}{% assign previous_chapter = chapters[previous_index] %}{% endunless %}
+    {% unless forloop.last %}{% assign next_index = chapter_index | plus: 1 %}{% assign next_chapter = chapters[next_index] %}{% endunless %}
+  {% endif %}
+{% endfor %}
+<main id="main" class="novel-reader" data-novel-reader="{{ book.id }}" data-chapter-url="{{ page.url | relative_url }}">
+  <div class="novel-reader__toolbar">
+    <a class="novel-reader__book" href="{{ book.url | relative_url }}">← {{ book.title }}</a>
+    <div class="novel-reader__tools">
+      <details class="novel-reader__contents">
+        <summary>目录 <span aria-hidden="true">⌄</span></summary>
+        <nav aria-label="小说章节">
+          {% for chapter in chapters %}
+          <a href="{{ chapter.url | relative_url }}"{% if chapter.url == page.url %} aria-current="page"{% endif %}>{{ chapter.title }}</a>
+          {% endfor %}
+        </nav>
+      </details>
+      <div class="novel-reader__font" data-font-tools hidden role="group" aria-label="正文字号">
+        <button type="button" data-font-change="-1" aria-label="缩小字号">A−</button>
+        <button type="button" data-font-change="1" aria-label="放大字号">A+</button>
+      </div>
+    </div>
+    <progress class="novel-reader__progress" value="0" max="100" aria-label="本{{ book.unit | default: '节' }}阅读进度" hidden></progress>
+  </div>
+  <article class="novel-reader__article">
+    <header class="novel-reader__heading">
+      <p class="novel-eyebrow">{{ book.title }} / 第 {{ chapter_index | plus: 1 }} {{ book.unit | default: '节' }} · 共 {{ chapters.size }} {{ book.unit | default: '节' }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="novel-meta">{{ book.author }} 著</p>
+    </header>
+    <div class="novel-reader__text" data-novel-text>{{ content }}</div>
+  </article>
+  <nav class="novel-reader__pagination" aria-label="章节翻页">
+    {% if previous_chapter %}<a href="{{ previous_chapter.url | relative_url }}" rel="prev"><small>← 上一{{ book.unit | default: '节' }}</small><span>{{ previous_chapter.title }}</span></a>{% else %}<a href="{{ book.url | relative_url }}"><small>← 返回</small><span>作品介绍</span></a>{% endif %}
+    <a class="novel-reader__index" href="{{ book.url | relative_url }}#chapters">目录</a>
+    {% if next_chapter %}<a href="{{ next_chapter.url | relative_url }}" rel="next"><small>下一{{ book.unit | default: '节' }} →</small><span>{{ next_chapter.title }}</span></a>{% else %}<a href="{{ '/novels/' | relative_url }}"><small>{% if book.status == '连载中' %}待续{% else %}全书完{% endif %}</small><span>回到小说书架 →</span></a>{% endif %}
+  </nav>
+  <p class="novel-reader__note">{% if next_chapter %}合上这一页，故事还在。{% elsif book.status == '连载中' %}本次更新到这里，故事仍在继续。{% else %}谢谢你读到这里。{% endif %}</p>
+</main>

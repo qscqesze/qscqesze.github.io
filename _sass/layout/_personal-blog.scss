@@ -1,5 +1,17 @@
 /* Minimal personal blog overrides. */
 
+.home-story-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 1.25rem;
+  margin: 0 0 1.5rem;
+  font-size: 12px;
+}
+
+.home-story-links > span { color: var(--blog-muted); }
+.home-story-links a { text-decoration: none; }
+.masthead .masthead__menu-item a[aria-current] { color: var(--blog-accent); }
+
 :root {
   --blog-bg: #f7f8fb;
   --blog-surface: #ffffff;
@@ -1789,4 +1801,11 @@ a {
   .visitor-globe {
     height: min(115vw, 470px);
   }
+}
+
+@media (max-width: 600px) {
+  .masthead__inner-wrap { padding-inline: .65rem; }
+  .masthead__menu-item--lg { padding-right: .2rem; }
+  .greedy-nav .visible-links a { margin-inline: .3rem; }
+  .greedy-nav .visible-links #theme-toggle .theme-toggle__button { margin-left: .25rem; }
 }

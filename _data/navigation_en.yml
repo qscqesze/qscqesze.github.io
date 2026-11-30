@@ -2,5 +2,8 @@ main:
   - title: "Articles"
     url: /en/
 
+  - title: "Novels"
+    url: /novels/
+
   - title: "About"
     url: /en/about/

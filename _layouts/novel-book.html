@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{% assign book = site.data.novels | where: 'id', page.novel | first %}
+{% include novel-chapters.html %}
+<main id="main" class="novel-library novel-book">
+  <a class="novel-back" href="{{ '/novels/' | relative_url }}">← 全部小说</a>
+  <header class="novel-feature">
+    {% include novel-cover.html %}
+    <div class="novel-feature__info">
+      <p class="novel-eyebrow">{{ book.genre }} / {{ book.status }}</p>
+      <h1>{{ book.title }}</h1>
+      <p class="novel-description">{{ book.description }}</p>
+      {% include novel-meta.html %}
+      {% include novel-actions.html %}
+      {% if book.outline_url %}<p class="novel-hint"><a href="{{ book.outline_url | relative_url }}">连载总纲（含剧透） ↗</a></p>{% endif %}
+    </div>
+  </header>
+  <section id="chapters" class="novel-contents" aria-labelledby="chapters-title">
+    <div class="novel-contents__heading"><h2 id="chapters-title">章节目录</h2><span>{{ chapters.size }} {{ book.unit | default: '节' }} · 按故事顺序阅读</span></div>
+    {% if book.post_tag %}
+    {% for chapter in chapters %}
+    <section class="novel-installment" aria-labelledby="installment-{{ forloop.index }}">
+      <h3 id="installment-{{ forloop.index }}"><a href="{{ chapter.url | relative_url }}">{{ chapter.title | remove: book.title | remove: '《' | remove: '》' | strip }}</a></h3>
+      <ol>
+      {% assign rendered_chapter = chapter.content | markdownify %}
+      {% assign toc_headings = rendered_chapter | split: '<h2 id="chapter-' %}
+      {% for heading in toc_headings offset:1 %}
+        {% assign chapter_number = heading | split: '"' | first %}
+        {% assign label = heading | split: '</h2>' | first | split: '">' | last | strip_html %}
+        {% assign anchor = '#chapter-' | append: chapter_number %}
+        {% assign chapter_url = chapter.url | append: anchor %}
+        <li><a href="{{ chapter_url | relative_url }}"><span class="novel-chapter-number" aria-hidden="true">{{ anchor | remove: '#chapter-' }}</span><span>{{ label | escape }}</span><span class="novel-chapter-arrow" aria-hidden="true">↗</span></a></li>
+      {% endfor %}
+      </ol>
+    </section>
+    {% endfor %}
+    {% else %}
+    <ol>
+      {% for chapter in chapters %}
+      <li><a href="{{ chapter.url | relative_url }}"><span class="novel-chapter-number" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><span>{{ chapter.title }}</span><span class="novel-chapter-arrow" aria-hidden="true">↗</span></a></li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+  </section>
+</main>

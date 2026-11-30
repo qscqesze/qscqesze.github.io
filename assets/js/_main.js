@@ -301,7 +301,8 @@ $(document).ready(function () {
       if (!target) return;
 
       event.preventDefault();
-      const targetTop = target.getBoundingClientRect().top + window.scrollY - scssMastheadHeight;
+      const novelToolbarHeight = document.querySelector('.novel-reader__toolbar')?.offsetHeight || 0;
+      const targetTop = target.getBoundingClientRect().top + window.scrollY - scssMastheadHeight - novelToolbarHeight;
       window.scrollTo({ top: targetTop, behavior: 'smooth' });
       window.history.pushState(null, '', link.hash);
     });

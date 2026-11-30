@@ -4,7 +4,7 @@ permalink: /search.json
 sitemap: false
 ---
 [
-{% assign searchable_posts = site.posts | concat: site.legacy %}
+{% assign searchable_posts = site.posts | concat: site.legacy | concat: site.chapters %}
 {% for post in searchable_posts %}
   {
     "title": {{ post.title | strip_html | jsonify }},

@@ -1,0 +1,1 @@
+<p class="novel-meta">{{ book.author }} 著 <span aria-hidden="true">·</span> {{ chapters.size }} {{ book.unit | default: '节' }}{% if book.post_tag and chapters.size > 0 %}<span aria-hidden="true">·</span> 最新：{{ chapters.last.title | remove: book.title | remove: '《' | remove: '》' | strip }}{% endif %}</p>

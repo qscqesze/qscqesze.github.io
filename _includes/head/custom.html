@@ -2,6 +2,10 @@
 
 <!-- start custom head snippets -->
 
+{% if page.novels %}
+<link rel="stylesheet" href="{{ '/assets/css/novels.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+{% endif %}
+
 {% if page.comic or page.comics %}
 <link rel="stylesheet" href="{{ '/assets/css/comics.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
 {% endif %}

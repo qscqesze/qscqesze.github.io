@@ -1,0 +1,7 @@
+<a class="novel-cover novel-cover--{{ book.id }}" href="{{ book.url | relative_url }}" aria-label="查看《{{ book.title | escape }}》目录">
+  {% if book.cover %}<img class="novel-cover__art" src="{{ book.cover | relative_url }}" alt="" width="768" height="1024">{% endif %}
+  <span class="novel-cover__caption">
+    <span class="novel-cover__title">{{ book.title }}</span>
+    <span class="novel-cover__author">{{ book.author }} 著</span>
+  </span>
+</a>
