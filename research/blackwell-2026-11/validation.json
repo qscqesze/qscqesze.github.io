@@ -82,5 +82,19 @@
   "external_links": "4 native GET200;1 Commons native403, actual web full metadata + PDM verified; source PDF retrieved and read",
   "remote_preflight": "396f0cd3c25dabb124d54afac4469317454355d8; no Nov30 post or Blackwell",
   "git_transport": "SSH fails due host20-systemd-ssh-proxy.conf permissions; user-authorized GitHub API fallback with lease",
-  "status": "passed"
+  "status": "passed",
+  "publication_commit": "6e16b039fb1b8cadb102175b27d67e18f6ac5607",
+  "deployment_runs": [
+    {
+      "id": 46334090855,
+      "name": "Deploy site to GitHub Pages",
+      "conclusion": "success"
+    },
+    {
+      "id": 46334090802,
+      "name": "pages build and deployment",
+      "conclusion": "success"
+    }
+  ],
+  "public_page": "passed;live-check.json"
 }
