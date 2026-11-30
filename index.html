@@ -20,19 +20,38 @@ translation_url: /en/
   <header class="journal-intro">
     <div>
       <h1>青君的个人博客</h1>
-      <p>我在北京做软件工程师，也和朋友一起开发独立游戏。这里记录工程实践、做游戏的得失，以及旅途中值得记下的事。</p>
-      <nav class="journal-intro__links" aria-label="作者与作品">
+      <p>我是 qscqesze（青君），在北京做软件工程师，也和朋友一起开发独立游戏。这里记录工程实践、做游戏的得失，以及旅途中值得记下的事。</p>
+
+      <form class="journal-search" action="{{ '/search/' | relative_url }}" method="get" role="search">
+        <label class="journal-search__label" for="home-search-input">搜索站内内容</label>
+        <input id="home-search-input" class="journal-search__input" type="search" name="q" autocomplete="off" placeholder="搜索文章、小说、分类…">
+        <button class="journal-search__button" type="submit">搜索</button>
+      </form>
+
+      <nav class="journal-intro__links" aria-label="站点快捷入口">
         <a href="{{ '/archive/' | relative_url }}">文章归档</a>
         <a href="{{ '/about/' | relative_url }}">关于我</a>
         <a href="{{ '/novels/' | relative_url }}">小说阅读</a>
         <a href="{{ '/comics/' | relative_url }}">短篇漫画</a>
       </nav>
     </div>
-    <a class="journal-photo" href="{{ '/posts/europe-journey/' | relative_url }}">
-      <img src="{{ '/images/europe-journey/03-jungfrau.jpg' | relative_url }}" alt="蓝天下的阿尔卑斯雪峰">
-      <span>旅行见闻 · 瑞士少女峰</span>
+    {% assign hero_count = site.data.home_hero | size %}
+    {% assign hero_index = site.time | date: '%j' | plus: 0 | modulo: hero_count %}
+    {% assign hero = site.data.home_hero[hero_index] %}
+    <a class="journal-photo" href="{{ hero.url | relative_url }}">
+      <img src="{{ hero.image | relative_url }}" alt="{{ hero.alt | escape }}" width="{{ hero.width }}" height="{{ hero.height }}" fetchpriority="high" decoding="async">
+      <span>{{ hero.caption }}</span>
     </a>
   </header>
+
+  <section class="journal-latest" aria-labelledby="latest-title">
+    <div class="journal-heading">
+      <h2 id="latest-title">最新文章</h2>
+      <a href="{{ '/archive/' | relative_url }}">全部 {{ site.posts | size }} 篇</a>
+    </div>
+    {% include writing-list.html entries=paginator.posts limit=paginator.posts.size show_excerpt=true %}
+    {% include archive-pagination.html %}
+  </section>
 
   <div class="journal-columns">
     {% assign writing = site.posts | concat: site.legacy | sort: 'date' | reverse %}
@@ -43,10 +62,38 @@ translation_url: /en/
           <h2 id="source-{{ source.id }}">{{ source.title }}</h2>
           <a href="{{ source.url | relative_url }}">全部 {{ entries.size }} 篇</a>
         </div>
+        {% if entries.size > 0 %}
+          <p class="journal-note">共 {{ entries.size }} 篇 · 最近更新 {{ entries.first.date | date: '%Y 年 %-m 月' }}{% if source.note %} · {{ source.note }}{% endif %}</p>
+        {% endif %}
         {% include writing-list.html entries=entries limit=3 %}
       </section>
     {% endfor %}
   </div>
+
+  <section class="journal-serials" aria-labelledby="serial-title">
+    <div class="journal-heading">
+      <h2 id="serial-title">连载与作品</h2>
+      <a href="{{ '/novels/' | relative_url }}">小说书架</a>
+    </div>
+    <div class="serial-grid">
+      {% for book in site.data.novels %}
+        {% include novel-chapters.html %}
+        {% assign latest = chapters | last %}
+        <a class="serial-card" href="{{ book.url | relative_url }}">
+          <span class="serial-card__kind">小说 · {{ book.status }}</span>
+          <span class="serial-card__title">{{ book.title }}</span>
+          <span class="serial-card__meta">共 {{ chapters.size }} {{ book.unit | default: '章' }} · 最近更新 {{ latest.date | date: '%Y.%m.%d' }}</span>
+        </a>
+      {% endfor %}
+      {% for comic in site.data.comics %}
+        <a class="serial-card" href="{{ comic.reader_url | relative_url }}">
+          <span class="serial-card__kind">漫画 · {{ comic.genre }}</span>
+          <span class="serial-card__title">{{ comic.title }}</span>
+          <span class="serial-card__meta">共 {{ comic.page_count }} 页</span>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
 
   <section class="journal-topics" aria-labelledby="topic-title">
     <div class="journal-heading">
@@ -55,7 +102,7 @@ translation_url: /en/
     </div>
     <nav aria-label="文章主题">
       {% for topic in site.data.categories %}
-        <a href="{{ '/categories/' | relative_url }}#{{ topic.slug }}">
+        <a href="{% if topic.url %}{{ topic.url | relative_url }}{% else %}{{ '/categories/' | relative_url }}#{{ topic.slug }}{% endif %}">
           {{ topic.name }} <span>{{ site.categories[topic.name] | size }} 篇</span>
         </a>
       {% endfor %}

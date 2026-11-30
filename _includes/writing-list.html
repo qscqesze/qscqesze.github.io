@@ -4,9 +4,25 @@
       <li>
         <a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>
         <div class="writing-list__meta">
-          <span>{{ entry.categories | first | default: entry.source | default: '旧文' }}</span>
+          {% assign topic = entry.categories | first %}
+          {% if topic %}
+            <span>{{ topic }}</span>
+          {% else %}
+            <span>旧文{% if entry.source %} · {{ entry.source }}{% endif %}</span>
+          {% endif %}
           <time datetime="{{ entry.date | date_to_xmlschema }}">{{ entry.date | date: '%Y.%m.%d' }}</time>
         </div>
+        {% if include.show_excerpt %}
+          {% comment %}首段只有署名或小标题时，自动摘要没有信息量，改从正文取开头。{% endcomment %}
+          {% assign summary = entry.excerpt | markdownify | strip_html | strip_newlines | strip %}
+          {% if summary.size < 30 %}
+            {% assign body = entry.content | replace: '</p>', ' ' | replace: '</h1>', ' ' | replace: '</h2>', ' ' | replace: '</h3>', ' ' | replace: '</li>', ' ' | strip_html | strip_newlines | strip %}
+            {% assign summary = body | remove_first: '文 / qscqesze' | strip %}
+          {% endif %}
+          {% if summary.size > 0 %}
+            <p class="writing-list__excerpt">{{ summary | truncate: 100 }}</p>
+          {% endif %}
+        {% endif %}
       </li>
     {% endfor %}
   </ul>

@@ -1,0 +1,31 @@
+# 首页首屏图候选。
+# 页面按构建日期轮换其中一张，图片请使用 images/home-hero/ 下的优化版（960px 宽 WebP）。
+# 新增候选时：放一张横向图进 images/home-hero/，再在这里补一条；width/height 填图片实际尺寸。
+
+- image: /images/home-hero/jungfrau.webp
+  width: 960
+  height: 722
+  alt: 蓝天下的阿尔卑斯雪峰
+  caption: 旅行见闻 · 瑞士少女峰
+  url: /posts/europe-journey/
+
+- image: /images/home-hero/silver-shaded.webp
+  width: 960
+  height: 540
+  alt: 一只银渐层英国短毛猫坐在灰色背景前
+  caption: 科学与健康 · 英短银渐层
+  url: /posts/british-shorthair-silver-shaded-history-genetics/
+
+- image: /images/home-hero/xia-ritual.webp
+  width: 960
+  height: 540
+  alt: 古代祭祀场景复原图，祭坛前站着手持器物的人，旁边有牛和羊
+  caption: 历史与社会 · 夏代祭祀
+  url: /posts/xia-dynasty-ritual-sacrifice/
+
+- image: /images/home-hero/against-the-storm.webp
+  width: 960
+  height: 540
+  alt: 游戏 Against the Storm 的村庄建造画面
+  caption: 独立游戏 · Against the Storm
+  url: /posts/indie-game-hit-secrets-data-instinct-luck/

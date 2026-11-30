@@ -1,6 +1,9 @@
 - id: human
   title: 人工写作
   url: /writing/human/
+  note: 均为博客园时期迁移的旧文
+
 - id: ai
   title: AI 写作
   url: /writing/ai/
+  note: 由 AI 撰写或参与改稿
