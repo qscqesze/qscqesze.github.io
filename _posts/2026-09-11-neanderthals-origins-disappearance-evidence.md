@@ -1,4 +1,5 @@
 ---
+writing_source: ai
 title: "尼安德特人的形成与消失：化石、年代学、古基因组与人口史的证据审查"
 date: 2026-09-11 17:00:00 +0800
 permalink: /posts/neanderthals-origins-disappearance-evidence/

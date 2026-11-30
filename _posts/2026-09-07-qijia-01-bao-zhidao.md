@@ -1,4 +1,5 @@
 ---
+writing_source: ai
 title: "第一章　鲍志道：从穷学徒到大盐商"
 date: 2026-09-07 09:00:00 +0800
 permalink: /books/qijia/bao-zhidao/

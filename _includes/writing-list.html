@@ -1,0 +1,15 @@
+{% if include.entries.size > 0 %}
+  <ul class="writing-list">
+    {% for entry in include.entries limit:include.limit %}
+      <li>
+        <a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>
+        <div class="writing-list__meta">
+          <span>{{ entry.categories | first | default: entry.source | default: '旧文' }}</span>
+          <time datetime="{{ entry.date | date_to_xmlschema }}">{{ entry.date | date: '%Y.%m.%d' }}</time>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p class="archive__intro">这个栏目还没有文章。</p>
+{% endif %}

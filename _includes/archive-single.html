@@ -45,6 +45,10 @@
           <strong>{{ t.published }}</strong>
           <time datetime="{{ post.date | date_to_xmlschema }}">{% if post_lang == 'en' %}{{ post.date | date: "%B %-d, %Y" }}{% else %}{{ post.date | date: "%Y年%m月%d日 %H:%M" }}{% endif %}</time>
           {% if post_lang != 'en' %}
+          {% if post.writing_source %}
+            {% assign source = site.data.writing_sources | where: 'id', post.writing_source | first %}
+              {% if source %}<a class="archive__item-category" href="{{ source.url | relative_url }}">{{ source.title }}</a>{% endif %}
+          {% endif %}
           {% for category in post.categories %}
             {% assign category_slug = category | slugify %}
             {% for category_item in site.data.categories %}

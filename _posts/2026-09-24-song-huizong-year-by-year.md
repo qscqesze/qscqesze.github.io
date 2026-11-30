@@ -1,4 +1,5 @@
 ---
+writing_source: ai
 title: "宋徽宗年谱：1082—1135，皇权、艺术与北宋的覆亡"
 date: 2026-09-24 11:00:00 +0800
 permalink: /posts/song-huizong-year-by-year/

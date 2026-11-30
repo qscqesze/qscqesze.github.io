@@ -1,4 +1,5 @@
 ---
+writing_source: ai
 title: "Steam 新品节完整调研：参展规则、准备流程、宣传与实际成果"
 date: 2026-10-08 00:00:00 +0800
 permalink: /posts/steam-next-fest-research-and-practice/

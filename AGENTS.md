@@ -8,6 +8,10 @@
 - `_layouts/`、`_includes/` 为 Liquid 模板；全站样式在 `_sass/layout/_personal-blog.scss`。
 - 不修改生成目录 `_site/`、依赖目录 `vendor/` / `node_modules/`；不覆盖用户未提交的文件。
 
+## 文章归类
+
+- 用 `categories` 标记主题，另用 `writing_source: human` 标记亲笔文章，`writing_source: ai` 标记 AI 撰写或参与改稿的文章。来源未确认时留空，仍按原有规则进入分类或旧文目录。
+
 ## 小说维护
 
 - 入口 `/novels/`；作品信息在 `_data/novels.yml`，作品目录页在 `_pages/novel-<id>.html`，使用 `novel-book` 布局。

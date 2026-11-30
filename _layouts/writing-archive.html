@@ -1,0 +1,8 @@
+---
+layout: archive
+---
+
+{% assign writing = site.posts | concat: site.legacy | sort: 'date' | reverse %}
+{% assign entries = writing | where: 'writing_source', page.writing_source %}
+<p class="archive__intro">{{ page.description }} · {{ entries.size }} 篇</p>
+{% include writing-list.html entries=entries limit=entries.size %}

@@ -1,29 +1,65 @@
 ---
-layout: archive
-title: "文章"
-home_category_sidebar: true
+layout: default
+title: "青君的个人博客"
 lang: zh-CN
 translation_url: /en/
 ---
 
-{% include base_path %}
+{% if paginator.page > 1 %}
+<main id="main">
+  <div class="archive">
+    <h1 class="page__title">文章归档 · 第 {{ paginator.page }} 页</h1>
+    {% for post in paginator.posts %}
+      {% include archive-single.html %}
+    {% endfor %}
+    {% include archive-pagination.html %}
+  </div>
+</main>
+{% else %}
+<main id="main" class="journal">
+  <header class="journal-intro">
+    <div>
+      <h1>青君的个人博客</h1>
+      <p>我在北京做软件工程师，也和朋友一起开发独立游戏。这里记录工程实践、做游戏的得失，以及旅途中值得记下的事。</p>
+      <nav class="journal-intro__links" aria-label="作者与作品">
+        <a href="{{ '/archive/' | relative_url }}">文章归档</a>
+        <a href="{{ '/about/' | relative_url }}">关于我</a>
+        <a href="{{ '/novels/' | relative_url }}">小说阅读</a>
+        <a href="{{ '/comics/' | relative_url }}">短篇漫画</a>
+      </nav>
+    </div>
+    <a class="journal-photo" href="{{ '/posts/europe-journey/' | relative_url }}">
+      <img src="{{ '/images/europe-journey/03-jungfrau.jpg' | relative_url }}" alt="蓝天下的阿尔卑斯雪峰">
+      <span>旅行见闻 · 瑞士少女峰</span>
+    </a>
+  </header>
 
-<section class="home-latest" aria-labelledby="home-latest-title">
-  <div class="home-section-heading">
-    <h1 id="home-latest-title">最新文章</h1>
-    <a href="{{ '/year-archive/' | relative_url }}">查看全部</a>
+  <div class="journal-columns">
+    {% assign writing = site.posts | concat: site.legacy | sort: 'date' | reverse %}
+    {% for source in site.data.writing_sources %}
+      {% assign entries = writing | where: 'writing_source', source.id %}
+      <section aria-labelledby="source-{{ source.id }}">
+        <div class="journal-heading">
+          <h2 id="source-{{ source.id }}">{{ source.title }}</h2>
+          <a href="{{ source.url | relative_url }}">全部 {{ entries.size }} 篇</a>
+        </div>
+        {% include writing-list.html entries=entries limit=3 %}
+      </section>
+    {% endfor %}
   </div>
 
-  <nav class="home-story-links" aria-label="原创作品">
-    <span>想读点故事？</span>
-    <a href="{{ '/novels/' | relative_url }}">原创小说 <span aria-hidden="true">↗</span></a>
-    <a href="{{ '/comics/' | relative_url }}">短篇漫画 <span aria-hidden="true">↗</span></a>
-  </nav>
-
-{% assign archive_posts = paginator.posts | default: site.posts %}
-{% for post in archive_posts %}
-  {% include archive-single.html show_teaser=true %}
-{% endfor %}
-
-{% include archive-pagination.html %}
-</section>
+  <section class="journal-topics" aria-labelledby="topic-title">
+    <div class="journal-heading">
+      <h2 id="topic-title">按主题阅读</h2>
+      <a href="{{ '/categories/' | relative_url }}">全部分类</a>
+    </div>
+    <nav aria-label="文章主题">
+      {% for topic in site.data.categories %}
+        <a href="{{ '/categories/' | relative_url }}#{{ topic.slug }}">
+          {{ topic.name }} <span>{{ site.categories[topic.name] | size }} 篇</span>
+        </a>
+      {% endfor %}
+    </nav>
+  </section>
+</main>
+{% endif %}

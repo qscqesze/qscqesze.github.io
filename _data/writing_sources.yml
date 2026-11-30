@@ -1,0 +1,6 @@
+- id: human
+  title: 人工写作
+  url: /writing/human/
+- id: ai
+  title: AI 写作
+  url: /writing/ai/
