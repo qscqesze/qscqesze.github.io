@@ -1,0 +1,21 @@
+{
+  "person": "伊丽莎白·布莱克韦尔",
+  "date": "2026-11-30",
+  "source": "_posts/2026-11-30-elizabeth-blackwell.md",
+  "article_url": "https://qscqesze.github.io/posts/elizabeth-blackwell/",
+  "target_hanzi_min": 4500,
+  "target_hanzi_max": 5500,
+  "body_hanzi": 4637,
+  "images": 3,
+  "images_local": 3,
+  "notes": 13,
+  "status": "ready_for_publication",
+  "completed": false,
+  "fact_review": "completed;audit.md",
+  "language_review": "completed;audit.md",
+  "validation": "passed;validation.json",
+  "deployment": {
+    "status": "pending"
+  },
+  "schedule": "原任务与周期保留；单篇完成不结束每日目标"
+}

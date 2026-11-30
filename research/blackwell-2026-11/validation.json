@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "body_hanzi": 4637,
+  "images": 3,
+  "images_local": 3,
+  "notes": 13,
+  "author": "qscqesze",
+  "hanzi_rule": "CJK unified/extensionsA/compatibility + U3007; excludes frontmatter/headings/byline/figures+captions/notes+booklist using body-end marker",
+  "rendered_body_hanzi": 4637,
+  "jekyll_build": "passed;github-pages232/Jekyll3.10",
+  "pytest": "5 passed, existing suite",
+  "translation_cache": "current",
+  "site_links": "passed;213 HTML files",
+  "layout_method": "WeasyPrint generated-theme-CSS static article fixture, not JavaScript browser",
+  "layout": [
+    {
+      "width": 360,
+      "image_bounds_x_width_height": [
+        [
+          16.0,
+          328.0,
+          527.33
+        ],
+        [
+          16.0,
+          328.0,
+          527.33
+        ],
+        [
+          16.0,
+          288.0,
+          405.0
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "image_bounds_x_width_height": [
+        [
+          16.0,
+          736.0,
+          1183.28
+        ],
+        [
+          16.0,
+          736.0,
+          1183.28
+        ],
+        [
+          16.0,
+          288.0,
+          405.0
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "image_bounds_x_width_height": [
+        [
+          16.0,
+          1408.0,
+          2263.67
+        ],
+        [
+          16.0,
+          1408.0,
+          2263.67
+        ],
+        [
+          16.0,
+          288.0,
+          405.0
+        ]
+      ],
+      "overflow": false
+    }
+  ],
+  "mobile_visual_review": "360px proof reviewed; text readable, figure proportions preserved. Portrait capped288px. Three widths have no horizontal image overflow.",
+  "note_targets": "13 consecutive refs and targets complete",
+  "external_links": "4 native GET200;1 Commons native403, actual web full metadata + PDM verified; source PDF retrieved and read",
+  "remote_preflight": "396f0cd3c25dabb124d54afac4469317454355d8; no Nov30 post or Blackwell",
+  "git_transport": "SSH fails due host20-systemd-ssh-proxy.conf permissions; user-authorized GitHub API fallback with lease",
+  "status": "passed"
+}

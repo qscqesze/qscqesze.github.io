@@ -1,0 +1,28 @@
+[
+  {
+    "url": "https://circulatingnow.nlm.nih.gov/2021/03/25/elizabeth-blackwell-that-girl-there-is-doctor-in-medicine-part-ii/",
+    "status": 200,
+    "bytes": 237188
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Pioneer_work_in_opening_the_medical_profession_to_women_-_autobiographical_sketches_(IA_b28145227).pdf",
+    "status": 403,
+    "bytes": 126,
+    "verification": "Actual Commons metadata full page opened using web retrieval, collection b28145227 and PDM verified. Underlying17MB scan downloaded normally and relevant text/pages inspected. Native metadata403 is access restriction, not404."
+  },
+  {
+    "url": "https://women.qmul.ac.uk/virtual/women/atoz/blackwell.htm",
+    "status": 200,
+    "bytes": 14379
+  },
+  {
+    "url": "https://www.hws.edu/about/history/elizabeth-blackwell/150-years.aspx",
+    "status": 200,
+    "bytes": 53512
+  },
+  {
+    "url": "https://www.hws.edu/about/history/elizabeth-blackwell/biography.aspx",
+    "status": 200,
+    "bytes": 33672
+  }
+]
