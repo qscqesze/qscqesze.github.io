@@ -1,0 +1,24 @@
+{
+  "article": "_posts/2026-11-14-francisco-goya.md",
+  "draft": "_drafts/2026-11-14-francisco-goya.md",
+  "article_url": "https://qscqesze.github.io/posts/francisco-goya/",
+  "body_hanzi": 18243,
+  "images": 8,
+  "notes": 63,
+  "status": "completed",
+  "fact_review": "completed",
+  "language_review": "completed",
+  "published_commit": "a2bca7f31dd276bfe5528b8405a4258b4646bdbb",
+  "deployment": {
+    "status": "success",
+    "run_id": 43540400726,
+    "url": "https://github.com/qscqesze/qscqesze.github.io/actions/runs/43540400726",
+    "verified_date": "2026-11-14"
+  },
+  "public_page": {
+    "images": 8,
+    "notes": 63,
+    "note_references_checked": 314
+  },
+  "local_build_html_files": 151
+}

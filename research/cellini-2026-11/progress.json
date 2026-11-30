@@ -1,0 +1,66 @@
+{
+  "person": "Benvenuto Cellini 切利尼",
+  "updated": "2026-11-05",
+  "draft": "_drafts/2026-11-04-benvenuto-cellini.md",
+  "status": "completed",
+  "completed": true,
+  "published": true,
+  "body_hanzi": 18740,
+  "target_hanzi_min": 18000,
+  "target_hanzi_max": 22000,
+  "remaining_to_minimum": 0,
+  "images": 6,
+  "footnotes": 76,
+  "fact_review": "completed; concrete corrections in audit-2026-11-05.md",
+  "language_review": "completed; structural and paragraph edits in audit-2026-11-05.md",
+  "checks": {
+    "author": "qscqesze",
+    "draft_published_false": true,
+    "formal_post_created": true,
+    "continuous_notes": true,
+    "narrative_count_excludes_front_matter_headings_author_notes": true
+  },
+  "blocking_gaps": [],
+  "next_action": "Cellini is complete. Start a different well-supported person next run after checking current repository state.",
+  "resume": "research/cellini-2026-11/README.md",
+  "repository_repair": {
+    "removed_site_commit": "197f367227a419560d27af71d4cf72b11ecf852c",
+    "restoration_commit": "83dee6ae25d983711bbfdf487e020d6f347f49f4",
+    "category_fix_commit": "723b7ede187aa73eea3ba7aad46cf09a72fde44e",
+    "retained_kursk_blob_before_metadata_fix": "1360d6bc215918528500006cd53d0c67432db584",
+    "deployment": "success",
+    "successful_workflows": [
+      41751603638,
+      41751602275
+    ],
+    "wallace_public_url_http_status": 200
+  },
+  "post": "_posts/2026-11-05-benvenuto-cellini.md",
+  "article_url": "https://qscqesze.github.io/posts/benvenuto-cellini/",
+  "published_commit": "48e2a12ab1b85f21660ffa683f1c1be49f63d017",
+  "deployment": {
+    "status": "success",
+    "run_id": 41948807181,
+    "secondary_run_id": 41948806544,
+    "url": "https://github.com/qscqesze/qscqesze.github.io/actions/runs/41948807181",
+    "deployed_commit": "e420d445f26faa013ea79a4c4f20af6f08e8e2ab",
+    "verified_date": "2026-11-05"
+  },
+  "public_page_check": {
+    "title": "切利尼：手艺、宫廷与报酬",
+    "images_loaded": 6,
+    "footnotes": 76,
+    "missing_footnote_targets": 0,
+    "horizontal_overflow": false,
+    "viewport_css_px": 1363,
+    "mobile_image_sizing": "inline max-width 100%, proportional height; browser does not expose viewport resizing; no device emulation claimed",
+    "verified_date": "2026-11-05",
+    "final_endnote_heading": "Verified on deployed page after final layout commit"
+  },
+  "build_checks": {
+    "pytest": "5 passed",
+    "jekyll": "success",
+    "site_links": "162 HTML files passed"
+  },
+  "layout_commit": "e420d445f26faa013ea79a4c4f20af6f08e8e2ab"
+}

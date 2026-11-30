@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://royalsociety.org/blog/2018/10/revisiting-ramanujan/",
+    "native_status": 403,
+    "web_retrieval": "full page opened successfully, date verified; replaced catalogue whose direct retrieval502/403"
+  },
+  {
+    "url": "https://cdn.ima.org.uk/wp/wp-content/uploads/2020/03/Srinivasa-Ramanujan-The-Centenary-of-a-Remarkable-Mathematician-from-MT-April-2020.pdf",
+    "status": 200,
+    "bytes": 969772
+  },
+  {
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan/",
+    "status": 200,
+    "bytes": 61488
+  },
+  {
+    "url": "https://peachf.org/images/SouthAsia/IndiaMathPapersRamanujan.pdf",
+    "status": 200,
+    "bytes": 9617944
+  },
+  {
+    "url": "https://www.imsc.res.in/~rao/ramanujan/rao/page18.htm",
+    "status": 200,
+    "bytes": 7926
+  },
+  {
+    "url": "https://www.imsc.res.in/~rao/ramanujan/rao/page21.htm",
+    "status": 200,
+    "bytes": 7101
+  }
+]

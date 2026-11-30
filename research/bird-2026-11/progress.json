@@ -1,0 +1,36 @@
+{
+  "person": "伊莎贝拉·伯德",
+  "date": "2026-11-28",
+  "source": "_posts/2026-11-28-isabella-bird.md",
+  "article_url": "https://qscqesze.github.io/posts/isabella-bird/",
+  "target_hanzi_min": 4500,
+  "target_hanzi_max": 5500,
+  "body_hanzi": 4578,
+  "images": 3,
+  "images_local": 3,
+  "notes": 11,
+  "status": "completed",
+  "completed": true,
+  "fact_review": "completed;audit.md",
+  "language_review": "completed;audit.md",
+  "validation": "passed;validation.json",
+  "deployment": {
+    "status": "success",
+    "runs": [
+      {
+        "id": 46092726185,
+        "name": "Deploy site to GitHub Pages",
+        "conclusion": "success"
+      },
+      {
+        "id": 46092725141,
+        "name": "pages build and deployment",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "schedule": "原任务与发布周期保留",
+  "next_action": "沿原周期继续未写人物；本篇已完成，不重复发布",
+  "published_commit": "d0ec2b809f878098559d7e19ec9b44c595cc2731",
+  "public_page_check": "passed;live-check.json"
+}

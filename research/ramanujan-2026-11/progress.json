@@ -1,0 +1,36 @@
+{
+  "person": "斯里尼瓦瑟·拉马努金",
+  "date": "2026-11-29",
+  "source": "_posts/2026-11-29-srinivasa-ramanujan.md",
+  "article_url": "https://qscqesze.github.io/posts/srinivasa-ramanujan/",
+  "target_hanzi_min": 4500,
+  "target_hanzi_max": 5500,
+  "body_hanzi": 4589,
+  "images": 3,
+  "notes": 12,
+  "images_local": 3,
+  "status": "completed",
+  "completed": true,
+  "fact_review": "completed;audit.md",
+  "language_review": "completed;audit.md",
+  "validation": "passed;validation.json",
+  "deployment": {
+    "status": "success",
+    "runs": [
+      {
+        "id": 46210370468,
+        "name": "Deploy site to GitHub Pages",
+        "conclusion": "success"
+      },
+      {
+        "id": 46210369727,
+        "name": "pages build and deployment",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "schedule": "原任务与发布周期保留",
+  "published_commit": "eba0c2b8d190b912f95de062e09c4eb8ce9c796b",
+  "public_page_check": "passed;live-check.json",
+  "next_action": "沿原周期继续未写人物；本篇完成，不重复发布"
+}

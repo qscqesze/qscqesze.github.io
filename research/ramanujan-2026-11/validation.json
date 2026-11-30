@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-29",
+  "body_hanzi": 4589,
+  "images": 3,
+  "notes": 12,
+  "author": "qscqesze",
+  "hanzi_rule": "CJK unified/extensionsA/compatibility + U3007; excludes frontmatter, headings, byline, figures/captions, notes/bibliography after marker",
+  "jekyll_build": "passed;github-pages232 Jekyll3.10",
+  "pytest": "5 passed",
+  "translation_cache": "current",
+  "site_links": "passed;210 HTML files",
+  "layout_method": "WeasyPrint static generated-theme-CSS article fixture, not JavaScript browser",
+  "layout": [
+    {
+      "width": 360,
+      "image_bounds_x_width_height": [
+        [
+          16.0,
+          328.0,
+          421.86
+        ],
+        [
+          16.0,
+          328.0,
+          422.2
+        ],
+        [
+          16.0,
+          328.0,
+          424.25
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "image_bounds_x_width_height": [
+        [
+          16.0,
+          736.0,
+          946.62
+        ],
+        [
+          16.0,
+          736.0,
+          947.39
+        ],
+        [
+          16.0,
+          736.0,
+          951.98
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "image_bounds_x_width_height": [
+        [
+          16.0,
+          1408.0,
+          1810.93
+        ],
+        [
+          16.0,
+          1408.0,
+          1812.39
+        ],
+        [
+          16.0,
+          1408.0,
+          1821.18
+        ]
+      ],
+      "overflow": false
+    }
+  ],
+  "mobile_visual_review": "360px image inspected: readable text, figure ratios preserved; all3 bounds verified at360/768/1440",
+  "note_targets": "12 continuous, all defined",
+  "external_links": "5 native GET200; Royal Society official article native403, actual full-text web retrieval successful",
+  "remote_preflight": "master0d78fcc131ccd8c34399bb043994f75bb0852411; no Ramanujan or Nov29 post",
+  "git_transport": "SSH failed host ssh_config owner/permissions; authorized GitHub write API lease fallback",
+  "publication_commit": "eba0c2b8d190b912f95de062e09c4eb8ce9c796b",
+  "deployment_runs": [
+    {
+      "id": 46210370468,
+      "name": "Deploy site to GitHub Pages",
+      "conclusion": "success"
+    },
+    {
+      "id": 46210369727,
+      "name": "pages build and deployment",
+      "conclusion": "success"
+    }
+  ],
+  "public_page": "passed;live-check.json"
+}
