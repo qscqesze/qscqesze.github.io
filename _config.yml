@@ -7,6 +7,8 @@ name                     : "qscqesze"
 description              : "软件工程师，独立游戏开发者，关注 AI 驱动的系统与创意工具。"
 url                      : https://qscqesze.github.io
 baseurl                  : ""
+# 改动 assets/css、assets/js 下的资源后手动 +1，用于缓存失效；不要用 site.time。
+asset_version            : 1
 repository               : "qscqesze/qscqesze.github.io"
 
 author:
@@ -82,8 +84,11 @@ exclude:
   - AGENTS.md
   - after-ten-games-video
   - assets/js/_main.js
+  - assets/js/collapse.js
   - assets/js/plugins
   - assets/js/vendor
+  - assets/css/collapse.css
+  - assets/webfonts
   - generated_images
   - Gemfile
   - Gemfile.lock

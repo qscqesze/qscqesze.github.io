@@ -16,12 +16,15 @@ class Document:
     duplicate_ids: set[str] = field(default_factory=set)
     links: list[str] = field(default_factory=list)
     assets: list[str] = field(default_factory=list)
+    images_without_alt: int = 0
+    unnamed_buttons: int = 0
 
 
 class SiteParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
         self.document = Document()
+        self.open_buttons: list[dict[str, object]] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         values = dict(attrs)
@@ -31,6 +34,11 @@ class SiteParser(HTMLParser):
                 self.document.duplicate_ids.add(element_id)
             self.document.ids.add(element_id)
 
+        if tag == "img" and "alt" not in values:
+            self.document.images_without_alt += 1
+        elif tag == "button":
+            self.open_buttons.append({"attrs": values, "text": []})
+
         if tag == "a" and values.get("href"):
             self.document.links.append(values["href"] or "")
         elif tag in {"img", "script", "source"} and values.get("src"):
@@ -39,6 +47,20 @@ class SiteParser(HTMLParser):
             rel = (values.get("rel") or "").lower()
             if any(kind in rel for kind in ("stylesheet", "icon", "manifest")):
                 self.document.assets.append(values["href"] or "")
+
+    def handle_data(self, data: str) -> None:
+        for button in self.open_buttons:
+            button["text"].append(data)  # type: ignore[union-attr]
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag != "button" or not self.open_buttons:
+            return
+        button = self.open_buttons.pop()
+        attrs = button["attrs"]
+        text = "".join(button["text"]).strip()  # type: ignore[arg-type]
+        named = text or any(attrs.get(name) for name in ("aria-label", "aria-labelledby", "title"))
+        if not named:
+            self.document.unnamed_buttons += 1
 
 
 def candidate_paths(site_root: Path, page: Path, path: str) -> list[Path]:
@@ -77,6 +99,10 @@ def main() -> int:
         page_label = page.relative_to(site_root)
         for duplicate_id in document.duplicate_ids:
             errors.add(f"{page_label}: duplicate id #{duplicate_id}")
+        if document.images_without_alt:
+            errors.add(f"{page_label}: {document.images_without_alt} <img> without alt")
+        if document.unnamed_buttons:
+            errors.add(f"{page_label}: {document.unnamed_buttons} <button> without an accessible name")
 
         for reference in document.links + document.assets:
             local = local_reference(reference)

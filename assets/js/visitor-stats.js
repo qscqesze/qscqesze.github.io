@@ -89,6 +89,11 @@ async function recordVisit() {
   }
 }
 
-recordVisit();
+// Keep the beacon out of the critical path: send it once the page is idle.
+const schedule = typeof window.requestIdleCallback === 'function'
+  ? (callback) => window.requestIdleCallback(callback, { timeout: 2000 })
+  : (callback) => window.setTimeout(callback, 800);
+
+schedule(() => { recordVisit(); });
 
 export { endpoint, normaliseEndpoint };

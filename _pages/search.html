@@ -8,7 +8,7 @@ share: false
 related: false
 ---
 
-<div class="site-search" data-site-search>
+<div class="site-search" data-site-search data-search-index="{{ '/search.json' | relative_url }}">
   <form class="site-search__form" action="{{ '/search/' | relative_url }}" method="get" role="search">
     <label class="site-search__label" for="site-search-input">搜索文章</label>
     <div class="site-search__control">

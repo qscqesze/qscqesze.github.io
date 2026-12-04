@@ -3,6 +3,7 @@
 .masthead .masthead__menu-item a[aria-current] { color: var(--blog-accent); }
 
 :root {
+  color-scheme: light;
   --blog-bg: #f7f8fb;
   --blog-surface: #ffffff;
   --blog-ink: #20242a;
@@ -12,6 +13,7 @@
 }
 
 html[data-theme="dark"] {
+  color-scheme: dark;
   --blog-bg: #242629;
   --blog-surface: #303338;
   --blog-ink: #f3f4f6;

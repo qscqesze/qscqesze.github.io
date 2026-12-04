@@ -3,11 +3,11 @@
 <!-- start custom head snippets -->
 
 {% if page.novels %}
-<link rel="stylesheet" href="{{ '/assets/css/novels.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+<link rel="stylesheet" href="{{ '/assets/css/novels.css' | relative_url }}?v={{ site.asset_version }}">
 {% endif %}
 
 {% if page.comic or page.comics %}
-<link rel="stylesheet" href="{{ '/assets/css/comics.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+<link rel="stylesheet" href="{{ '/assets/css/comics.css' | relative_url }}?v={{ site.asset_version }}">
 {% endif %}
 
 <!-- Site icons -->
@@ -17,6 +17,7 @@
 <link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-192x192.png" sizes="192x192"/>
 <link rel="manifest" href="{{ base_path }}/images/manifest.json"/>
 <link rel="icon" href="/images/favicon.ico"/>
-<meta name="theme-color" content="#ffffff"/>
+<meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)"/>
+<meta name="theme-color" content="#242629" media="(prefers-color-scheme: dark)"/>
 
 <!-- end custom head snippets -->

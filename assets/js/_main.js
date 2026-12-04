@@ -1,75 +1,69 @@
 /* ==========================================================================
-   Various functions that we want to use within the template
+   Theme scripts, rewritten without jQuery.
    ========================================================================== */
 
-// detect OS/browser preference
-const browserPref = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+(() => {
+  'use strict';
 
-// Set the theme on page load or when explicitly called
-let setTheme = (theme) => {
-  const use_theme =
-    theme ||
-    localStorage.getItem("theme") ||
-    $("html").attr("data-theme") ||
-    browserPref;
-
-  if (use_theme === "dark") {
-    $("html").attr("data-theme", "dark");
-    $("#theme-icon").removeClass("fa-sun").addClass("fa-moon");
-  } else if (use_theme === "light") {
-    $("html").removeAttr("data-theme");
-    $("#theme-icon").removeClass("fa-moon").addClass("fa-sun");
-  }
-};
-
-// Toggle the theme manually
-var toggleTheme = () => {
-  const current_theme = $("html").attr("data-theme");
-  const new_theme = current_theme === "dark" ? "light" : "dark";
-  localStorage.setItem("theme", new_theme);
-  setTheme(new_theme);
-};
-
-/* ==========================================================================
-   Actions that should occur when the page has been fully loaded
-   ========================================================================== */
-
-$(document).ready(function () {
-  // SCSS SETTINGS - These should be the same as the settings in the relevant files 
-  const scssMastheadHeight = 70;  // pixels, from the current theme (e.g., /_sass/theme/_default.scss)
-  const isEnglish = document.documentElement.lang.toLowerCase().startsWith('en');
+  const root = document.documentElement;
+  const isEnglish = (root.lang || '').toLowerCase().startsWith('en');
   const copyLabels = isEnglish
     ? { idle: 'Copy', copied: 'Copied', failed: 'Copy failed', aria: 'Copy code' }
     : { idle: '复制', copied: '已复制', failed: '复制失败', aria: '复制代码' };
 
-  // If the user hasn't chosen a theme, follow the OS preference
+  /* Theme: follow the OS until the reader picks a theme. -------------------- */
+
+  const themeIcon = document.getElementById('theme-icon');
+  const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+  const savedTheme = () => {
+    try {
+      return localStorage.getItem('theme');
+    } catch (error) {
+      return null;
+    }
+  };
+
+  const setTheme = (theme) => {
+    const useTheme =
+      theme ||
+      savedTheme() ||
+      root.getAttribute('data-theme') ||
+      (darkQuery.matches ? 'dark' : 'light');
+
+    if (useTheme !== 'dark' && useTheme !== 'light') return;
+
+    if (useTheme === 'dark') root.setAttribute('data-theme', 'dark');
+    else root.removeAttribute('data-theme');
+
+    if (themeIcon) {
+      themeIcon.classList.toggle('fa-moon', useTheme === 'dark');
+      themeIcon.classList.toggle('fa-sun', useTheme !== 'dark');
+    }
+  };
+
+  const toggleTheme = () => {
+    const newTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try {
+      localStorage.setItem('theme', newTheme);
+    } catch (error) {
+      /* Keep the in-page toggle working when storage is unavailable. */
+    }
+    setTheme(newTheme);
+  };
+
   setTheme();
-  window.matchMedia('(prefers-color-scheme: dark)')
-        .addEventListener("change", (e) => {
-          if (!localStorage.getItem("theme")) {
-            setTheme(e.matches ? "dark" : "light");
-          }
-        });
 
-  // Enable the theme toggle
-  $('#theme-toggle').on('click', toggleTheme);
+  const onSchemeChange = (event) => {
+    if (!savedTheme()) setTheme(event.matches ? 'dark' : 'light');
+  };
+  if (typeof darkQuery.addEventListener === 'function') darkQuery.addEventListener('change', onSchemeChange);
+  else if (typeof darkQuery.addListener === 'function') darkQuery.addListener(onSchemeChange);
 
-  // Only display a page-view count after the provider supplies a valid number.
-  const pageViews = document.querySelector('.page__views');
-  const pageViewValue = document.getElementById('busuanzi_page_pv');
-  if (pageViews && pageViewValue) {
-    const syncPageViews = () => {
-      pageViews.hidden = !/^\d+(?:,\d{3})*$/.test(pageViewValue.textContent.trim());
-    };
-    new MutationObserver(syncPageViews).observe(pageViewValue, {
-      childList: true,
-      characterData: true,
-      subtree: true
-    });
-    syncPageViews();
-  }
+  const themeToggle = document.getElementById('theme-toggle');
+  if (themeToggle) themeToggle.addEventListener('click', toggleTheme);
 
-  // Calculate mixed Chinese/Latin reading time from the rendered article text.
+  /* Reading time: mixed Chinese/Latin, measured from the rendered article. -- */
+
   const readingContent = document.querySelector('.page__content');
   const readingTime = document.querySelector('.reading-time[data-reading-time]');
   if (readingContent && readingTime) {
@@ -86,7 +80,8 @@ $(document).ready(function () {
       : `约 ${readingMinutes} 分钟阅读`;
   }
 
-  // Add unobtrusive permalink controls to article section headings.
+  /* Heading permalinks ------------------------------------------------------ */
+
   document.querySelectorAll('.page__content h2[id], .page__content h3[id]').forEach((heading) => {
     if (heading.querySelector('.heading-permalink')) return;
     const permalink = document.createElement('a');
@@ -101,7 +96,8 @@ $(document).ready(function () {
     heading.append(permalink);
   });
 
-  // Build a responsive article table of contents outside the reading column.
+  /* Table of contents, built outside the reading column --------------------- */
+
   const pageToc = document.querySelector('[data-page-toc]');
   const pageTocNav = pageToc && pageToc.querySelector('.page__toc-nav');
   const pageTocToggle = pageToc && pageToc.querySelector('.page__toc-toggle');
@@ -203,7 +199,8 @@ $(document).ready(function () {
     updateActiveTocLink();
   }
 
-  // Add copy buttons only to source-code blocks, leaving rendered diagrams alone.
+  /* Copy buttons for source-code blocks only -------------------------------- */
+
   document.querySelectorAll('.page__content pre').forEach((pre) => {
     const code = pre.querySelector('code');
     if (!code || code.matches('.language-mermaid, .language-plotly')) return;
@@ -243,7 +240,19 @@ $(document).ready(function () {
     container.append(copyButton);
   });
 
-  // Reveal the back-to-top control only after the reader has moved into the article.
+  /* Article images: keep the first one eager, defer the rest --------------- */
+
+  const articleContent = document.querySelector('.page__content');
+  if (articleContent) {
+    Array.from(articleContent.querySelectorAll('img')).forEach((image, index) => {
+      image.decoding = 'async';
+      if (index === 0 || image.hasAttribute('loading')) return;
+      image.loading = 'lazy';
+    });
+  }
+
+  /* Back to top ------------------------------------------------------------- */
+
   const backToTop = document.querySelector('.back-to-top');
   if (backToTop) {
     const updateBackToTop = () => backToTop.classList.toggle('is-visible', window.scrollY > 720);
@@ -256,26 +265,23 @@ $(document).ready(function () {
     });
   }
 
-  // Enable the sticky footer
-  var bumpIt = function () {
-    $("body").css("margin-bottom", $(".page__footer").outerHeight(true));
+  /* Sticky footer: reserve its height without polling ----------------------- */
+
+  const footer = document.querySelector('.page__footer');
+  if (footer) {
+    const syncFooterSpace = () => {
+      const style = window.getComputedStyle(footer);
+      const margins = (parseFloat(style.marginTop) || 0) + (parseFloat(style.marginBottom) || 0);
+      document.body.style.marginBottom = `${Math.ceil(footer.getBoundingClientRect().height + margins)}px`;
+    };
+
+    syncFooterSpace();
+    if ('ResizeObserver' in window) new ResizeObserver(syncFooterSpace).observe(footer);
+    else window.addEventListener('resize', syncFooterSpace);
   }
-  $(window).resize(function () {
-    didResize = true;
-  });
-  setInterval(function () {
-    if (didResize) {
-      didResize = false;
-      bumpIt();
-    }}, 250);
-  var didResize = false;
-  bumpIt();
 
-  // FitVids init
-  fitvids();
+  /* Same-page anchors: smooth scroll, tolerant of percent-encoded CJK ids --- */
 
-  // Smooth-scroll same-page anchors without treating percent-encoded CJK ids as
-  // jQuery selectors. The old plugin path throws on hashes such as #%E5%... .
   document.querySelectorAll('a[href^="#"]').forEach((link) => {
     link.addEventListener('click', (event) => {
       if (
@@ -301,11 +307,11 @@ $(document).ready(function () {
       if (!target) return;
 
       event.preventDefault();
+      const mastheadHeight = document.querySelector('.masthead')?.offsetHeight || 70;
       const novelToolbarHeight = document.querySelector('.novel-reader__toolbar')?.offsetHeight || 0;
-      const targetTop = target.getBoundingClientRect().top + window.scrollY - scssMastheadHeight - novelToolbarHeight;
+      const targetTop = target.getBoundingClientRect().top + window.scrollY - mastheadHeight - novelToolbarHeight;
       window.scrollTo({ top: targetTop, behavior: 'smooth' });
       window.history.pushState(null, '', link.hash);
     });
   });
-
-});
+})();

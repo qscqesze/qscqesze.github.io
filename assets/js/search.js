@@ -5,10 +5,20 @@ if (root) {
   const input = root.querySelector('.site-search__input');
   const status = root.querySelector('[data-search-status]');
   const results = root.querySelector('[data-search-results]');
-  const indexPromise = fetch('/search.json', { credentials: 'same-origin' }).then((response) => {
-    if (!response.ok) throw new Error(`Search index returned ${response.status}`);
-    return response.json();
-  });
+  const indexUrl = root.dataset.searchIndex || '/search.json';
+
+  // The index carries the full text of every post, so it is fetched only once the
+  // reader starts searching instead of on page load.
+  let indexPromise = null;
+  const loadIndex = () => {
+    if (!indexPromise) {
+      indexPromise = fetch(indexUrl, { credentials: 'same-origin' }).then((response) => {
+        if (!response.ok) throw new Error(`Search index returned ${response.status}`);
+        return response.json();
+      });
+    }
+    return indexPromise;
+  };
 
   const normalize = (value) => String(value || '').toLocaleLowerCase().replace(/\s+/g, ' ').trim();
   const values = (value) => Array.isArray(value) ? value : [];
@@ -80,7 +90,7 @@ if (root) {
     status.textContent = '正在搜索…';
 
     try {
-      const index = await indexPromise;
+      const index = await loadIndex();
       if (version !== searchVersion) return;
       const terms = query.split(' ').filter(Boolean);
       const matches = index
@@ -97,6 +107,9 @@ if (root) {
       status.textContent = '搜索索引暂时无法加载，请稍后重试。';
     }
   };
+
+  // Warm the index as soon as the field is focused so the first query is fast.
+  input.addEventListener('focus', () => { loadIndex().catch(() => {}); }, { once: true });
 
   let inputTimer;
   input.addEventListener('input', () => {
