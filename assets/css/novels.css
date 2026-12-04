@@ -4,7 +4,7 @@
 #main.novel-library { max-width: 1000px; margin: 3.5rem auto 5rem; }
 .novel-eyebrow { color: var(--blog-accent); font-size: 11px; letter-spacing: .12em; font-weight: 600; }
 .novel-library__heading { padding-bottom: 2rem; border-bottom: 1px solid var(--blog-border); }
-.novel-library h1, .novel-feature h2, .novel-reader h1 { font-family: "Songti SC", "Noto Serif CJK SC", serif; font-weight: 600; letter-spacing: .06em; }
+.novel-library h1, .novel-feature h2, .novel-reader h1 { font-family: var(--blog-serif); font-weight: 600; letter-spacing: .06em; }
 .novel-library__heading h1 { margin: .7rem 0; font-size: clamp(27px, 4vw, 40px); }
 .novel-library__heading > p:last-child { color: var(--blog-muted); font-size: 14px; margin-bottom: 0; }
 .novel-feature { display: grid; grid-template-columns: minmax(220px, 290px) minmax(0, 1fr); align-items: center; gap: clamp(2rem, 6vw, 4.5rem); margin: 3rem 0 3.5rem; }
@@ -12,7 +12,7 @@
 .novel-cover:hover { transform: translateY(-3px); }
 .novel-cover__art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .novel-cover__caption { position: relative; width: 100%; padding: 24% 7% 7%; color: #fff6df; background: linear-gradient(transparent, rgba(13, 25, 23, .85) 64%); }
-.novel-cover__title { display: block; font: 600 clamp(22px, 3vw, 32px)/1.4 "Songti SC", "Noto Serif CJK SC", serif; }
+.novel-cover__title { display: block; font: 600 clamp(22px, 3vw, 32px)/1.4 var(--blog-serif); }
 .novel-cover--hehuan .novel-cover__title { font-size: clamp(19px, 2.4vw, 27px); }
 .novel-cover__author { display: block; margin-top: .4rem; font-size: 12px; letter-spacing: .1em; }
 .novel-installment { margin-top: 1.8rem; }
@@ -34,7 +34,7 @@ a.novel-button:hover { color: #fff; background: #893729; }
 .novel-book .novel-feature { margin-top: 2rem; }
 .novel-contents { scroll-margin-top: 2rem; }
 .novel-contents__heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--blog-border); }
-.novel-contents h2 { margin: 0; padding: 0; border: 0; font-size: 20px; font-family: "Songti SC", "Noto Serif CJK SC", serif; }
+.novel-contents h2 { margin: 0; padding: 0; border: 0; font-size: 20px; font-family: var(--blog-serif); }
 .novel-contents__heading > span { font-size: 11px; color: var(--blog-muted); }
 .novel-contents ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; list-style: none; padding: 0; margin: .5rem 0 0; }
 .novel-contents li { margin: 0; border-bottom: 1px solid var(--blog-border); }
@@ -59,7 +59,7 @@ a.novel-button:hover { color: #fff; background: #893729; }
 .novel-reader__progress::-moz-progress-bar { background: var(--blog-accent); }
 .novel-reader__heading { margin: 3.5rem 0 2.5rem; }
 .novel-reader h1 { margin: .8rem 0 1rem; font-size: clamp(24px, 3vw, 32px); line-height: 1.6; }
-.novel-reader__text { font-family: "Songti SC", "Noto Serif CJK SC", "SimSun", serif; font-size: var(--novel-font-size, 19px); line-height: 2.15; letter-spacing: .035em; overflow-wrap: break-word; }
+.novel-reader__text { font-family: var(--blog-serif); font-size: var(--novel-font-size, 19px); line-height: 2.15; letter-spacing: .035em; overflow-wrap: break-word; }
 .novel-reader__text p { margin: 0 0 1.3em; }
 .novel-reader__pagination { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1rem; margin-top: 3rem; padding-top: 1.4rem; border-top: 1px solid var(--blog-border); }
 .novel-reader__pagination a { min-width: 0; text-decoration: none; }

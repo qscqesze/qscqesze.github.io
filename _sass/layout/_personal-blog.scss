@@ -1924,3 +1924,293 @@ a {
   font-size: 0.78rem;
   font-variant-numeric: tabular-nums;
 }
+
+/* ==========================================================================
+   视觉刷新：克制的学术感排版 + 中等强度动效
+   追加在文件末尾以覆盖前文规则；颜色一律走 --blog-* 变量。
+   ========================================================================== */
+
+:root {
+  --blog-serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "STSong", "SimSun", Georgia, "Times New Roman", serif;
+  --blog-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --blog-reveal-distance: 14px;
+  --blog-reveal-duration: 0.55s;
+  --blog-shadow-lift: 0 2px 6px rgba(20, 26, 32, 0.07), 0 16px 34px rgba(20, 26, 32, 0.11);
+}
+
+html[data-theme="dark"] {
+  --blog-shadow-lift: 0 2px 6px rgba(0, 0, 0, 0.4), 0 16px 34px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- 排版：标题与展示性文字用系统衬线，正文保持无衬线 ---------- */
+
+.page__title,
+.page__content h2,
+.page__content h3,
+.page__content h4,
+.journal-heading h2,
+.category-section__title,
+.archive__item-title,
+.serial-card__title,
+.site-search__result-title {
+  font-family: var(--blog-serif);
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+
+.page__title {
+  font-weight: 650;
+  line-height: 1.24;
+}
+
+.page__eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--blog-accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+/* 小节编号：仅当 JS 判定标题未自带编号时启用 */
+.page__content.is-numbered {
+  counter-reset: blog-section;
+}
+
+.page__content.is-numbered h2 {
+  counter-increment: blog-section;
+}
+
+.page__content.is-numbered h2::before {
+  content: counter(blog-section) ".";
+  margin-right: 0.5em;
+  color: var(--blog-accent);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.page__toc-num {
+  display: inline-block;
+  min-width: 1.5em;
+  color: var(--blog-muted);
+  font-family: var(--blog-serif);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 二级标题上方加细线，接近论文章节分隔 */
+.page__content h2 {
+  margin-top: 2.9rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--blog-border);
+  font-size: 1.3rem;
+  line-height: 1.4;
+}
+
+.page__content h2:first-child {
+  margin-top: 1.6rem;
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* 引用、脚注、图表说明 */
+.page__content blockquote {
+  margin: 1.7rem 0;
+  padding: 0.9rem 1.25rem;
+  border-left: 2px solid var(--blog-accent);
+  background: color-mix(in srgb, var(--blog-surface) 70%, transparent);
+  font-family: var(--blog-serif);
+  font-size: 1.02rem;
+  line-height: 1.85;
+}
+
+.page__content blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+.page__content figcaption {
+  font-family: var(--blog-serif);
+  font-size: 0.88rem;
+  line-height: 1.7;
+  color: var(--blog-muted);
+}
+
+.page__content .footnotes {
+  margin-top: 2.6rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--blog-border);
+  font-family: var(--blog-serif);
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: var(--blog-muted);
+}
+
+.page__content .footnotes ol {
+  padding-left: 1.4rem;
+}
+
+.page__content sup[id^="fnref"] > a {
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+}
+
+/* 表格改为三线表：上下粗线、表头细线、无竖线 */
+.page__content table {
+  border: 0;
+  border-top: 2px solid var(--blog-ink);
+  border-bottom: 2px solid var(--blog-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.page__content thead {
+  background: transparent;
+  border-bottom: 1px solid var(--blog-ink);
+}
+
+.page__content th,
+.page__content td {
+  padding: 0.55rem 0.7rem;
+  border-right: 0;
+  border-bottom: 1px solid var(--blog-border);
+}
+
+.page__content tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.page__meta,
+.archive__item .page__date,
+.category-index__count,
+.serial-card__meta {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 悬停微交互 ---------- */
+
+.archive__item-title a,
+.writing-list a,
+.journal-topics nav a,
+.serial-card__title {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+  transition: background-size 0.32s var(--blog-ease), color 0.2s ease;
+}
+
+.archive__item-title a:hover,
+.writing-list a:hover,
+.journal-topics nav a:hover,
+.serial-card:hover .serial-card__title {
+  background-size: 100% 1px;
+  text-decoration: none;
+}
+
+.serial-card,
+.category-index__item,
+.comic-entry {
+  transition: transform 0.3s var(--blog-ease), box-shadow 0.3s var(--blog-ease), border-color 0.2s ease, color 0.2s ease;
+}
+
+.serial-card:hover,
+.category-index__item:hover,
+.comic-entry:hover {
+  transform: translate3d(0, -2px, 0);
+  box-shadow: var(--blog-shadow-lift);
+}
+
+/* ---------- 滚动揭示：无 JS 时保持可见 ---------- */
+
+.js [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, var(--blog-reveal-distance), 0);
+  transition: opacity var(--blog-reveal-duration) var(--blog-ease),
+    transform var(--blog-reveal-duration) var(--blog-ease);
+  transition-delay: var(--blog-reveal-delay, 0ms);
+}
+
+.js [data-reveal].is-revealed {
+  opacity: 1;
+  transform: none;
+}
+
+/* 悬停上浮必须压过上面的揭示规则（`.js [data-reveal].is-revealed` 特异性更高，
+   否则已揭示的卡片只拿到阴影、丢掉位移）。 */
+.js .serial-card:hover,
+.js .category-index__item:hover,
+.js .comic-entry:hover {
+  transform: translate3d(0, -2px, 0);
+}
+
+/* ---------- 轻微视差 ---------- */
+
+[data-parallax] {
+  transform: translate3d(0, var(--blog-parallax, 0px), 0) scale(var(--blog-parallax-scale, 1));
+  will-change: transform;
+}
+
+/* ---------- 阅读进度 ---------- */
+
+.reading-progress {
+  position: fixed;
+  z-index: 40;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--blog-accent);
+  transform: scaleX(var(--blog-progress, 0));
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+
+/* ---------- 页面离场过渡 ---------- */
+
+@keyframes blog-leave {
+  to {
+    opacity: 0;
+  }
+}
+
+html.is-leaving body {
+  animation: blog-leave 0.14s ease forwards;
+}
+
+/* ---------- 减少动态效果 / 打印 ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  [data-parallax] {
+    transform: none;
+    will-change: auto;
+  }
+
+  html.is-leaving body {
+    animation: none;
+  }
+
+  .archive__item-title a,
+  .writing-list a,
+  .journal-topics nav a,
+  .serial-card__title,
+  .serial-card,
+  .category-index__item,
+  .comic-entry {
+    transition: none;
+  }
+}
+
+@media print {
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+
+  .reading-progress {
+    display: none;
+  }
+}
+

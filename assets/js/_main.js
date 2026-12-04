@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Theme scripts, rewritten without jQuery.
+   Theme scripts: vanilla JS, no dependencies.
    ========================================================================== */
 
 (() => {
@@ -7,6 +7,7 @@
 
   const root = document.documentElement;
   const isEnglish = (root.lang || '').toLowerCase().startsWith('en');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const copyLabels = isEnglish
     ? { idle: 'Copy', copied: 'Copied', failed: 'Copy failed', aria: 'Copy code' }
     : { idle: '复制', copied: '已复制', failed: '复制失败', aria: '复制代码' };
@@ -64,10 +65,11 @@
 
   /* Reading time: mixed Chinese/Latin, measured from the rendered article. -- */
 
-  const readingContent = document.querySelector('.page__content');
+  const content = document.querySelector('.page__content');
+
   const readingTime = document.querySelector('.reading-time[data-reading-time]');
-  if (readingContent && readingTime) {
-    const readableCopy = readingContent.cloneNode(true);
+  if (content && readingTime) {
+    const readableCopy = content.cloneNode(true);
     readableCopy.querySelectorAll('pre, code, nav, script, style, mjx-container').forEach((element) => element.remove());
     const readableText = readableCopy.textContent.replace(/\s+/g, ' ').trim();
     const cjkPattern = /[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/g;
@@ -96,12 +98,19 @@
     heading.append(permalink);
   });
 
-  /* Table of contents, built outside the reading column --------------------- */
+  /* Section numbering + table of contents ---------------------------------- */
 
   const pageToc = document.querySelector('[data-page-toc]');
   const pageTocNav = pageToc && pageToc.querySelector('.page__toc-nav');
   const pageTocToggle = pageToc && pageToc.querySelector('.page__toc-toggle');
-  const articleHeadings = Array.from(document.querySelectorAll('.page__content h2[id]'));
+  const articleHeadings = content ? Array.from(content.querySelectorAll('h2[id]')) : [];
+
+  // Number sections only when the author has not already numbered the headings.
+  const hasManualNumbering = articleHeadings.some((heading) =>
+    /^\s*(\d+|[一二三四五六七八九十]+)\s*[.、．)）]/.test(heading.textContent.trim())
+  );
+  const isNumbered = articleHeadings.length > 1 && !hasManualNumbering;
+  if (content && isNumbered) content.classList.add('is-numbered');
 
   if (pageToc && pageTocNav && pageTocToggle && articleHeadings.length > 1) {
     document.querySelectorAll('.page__content > .article-toc').forEach((inlineToc) => inlineToc.remove());
@@ -110,7 +119,7 @@
     tocList.className = 'page__toc-list';
     const tocLinks = new Map();
 
-    articleHeadings.forEach((heading) => {
+    articleHeadings.forEach((heading, index) => {
       const item = document.createElement('li');
       const link = document.createElement('a');
       const headingCopy = heading.cloneNode(true);
@@ -118,8 +127,14 @@
 
       item.className = 'page__toc-item';
       link.href = `#${heading.id}`;
-      link.textContent = headingCopy.textContent.trim();
       link.className = 'page__toc-link';
+      if (isNumbered) {
+        const number = document.createElement('span');
+        number.className = 'page__toc-num';
+        number.textContent = `${index + 1}.`;
+        link.append(number);
+      }
+      link.append(headingCopy.textContent.trim());
       item.append(link);
       tocList.append(item);
       tocLinks.set(heading.id, link);
@@ -242,13 +257,146 @@
 
   /* Article images: keep the first one eager, defer the rest --------------- */
 
-  const articleContent = document.querySelector('.page__content');
-  if (articleContent) {
-    Array.from(articleContent.querySelectorAll('img')).forEach((image, index) => {
+  if (content) {
+    Array.from(content.querySelectorAll('img')).forEach((image, index) => {
       image.decoding = 'async';
       if (index === 0 || image.hasAttribute('loading')) return;
       image.loading = 'lazy';
     });
+  }
+
+  /* Reading progress bar on article pages ---------------------------------- */
+
+  if (document.querySelector('.main--article')) {
+    const bar = document.createElement('div');
+    bar.className = 'reading-progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.append(bar);
+
+    let progressQueued = false;
+    const updateProgress = () => {
+      progressQueued = false;
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
+      bar.style.setProperty('--blog-progress', ratio.toFixed(4));
+    };
+    const queueProgress = () => {
+      if (progressQueued) return;
+      progressQueued = true;
+      window.requestAnimationFrame(updateProgress);
+    };
+
+    window.addEventListener('scroll', queueProgress, { passive: true });
+    window.addEventListener('resize', queueProgress);
+    updateProgress();
+  }
+
+  /* Scroll reveal: sections rise into place once --------------------------- */
+
+  const REVEAL_SELECTORS = [
+    '.journal-latest',
+    '.journal-columns > section',
+    '.journal-serials',
+    '.journal-topics',
+    '.archive__item',
+    '.category-section',
+    '.writing-list > li',
+    '.serial-card',
+    '.novel-feature',
+    '.comic-feature',
+    '.page__content > figure',
+    '.page__content > table',
+    '.page__content > blockquote'
+  ];
+
+  const revealTargets = [];
+  const groupCounts = new Map();
+  REVEAL_SELECTORS.forEach((selector) => {
+    document.querySelectorAll(selector).forEach((element) => {
+      if (element.hasAttribute('data-reveal')) return;
+      element.setAttribute('data-reveal', '');
+      const parent = element.parentElement;
+      const index = groupCounts.get(parent) || 0;
+      groupCounts.set(parent, index + 1);
+      if (index > 0) element.style.setProperty('--blog-reveal-delay', `${Math.min(index, 6) * 60}ms`);
+      revealTargets.push(element);
+    });
+  });
+
+  const revealWhere = (predicate) => {
+    revealTargets.forEach((element) => {
+      if (!element.classList.contains('is-revealed') && predicate(element)) element.classList.add('is-revealed');
+    });
+  };
+
+  if (revealTargets.length) {
+    if (reduceMotion.matches || !('IntersectionObserver' in window)) {
+      revealWhere(() => true);
+    } else {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-revealed');
+          observer.unobserve(entry.target);
+        });
+      }, { rootMargin: '0px 0px -6% 0px', threshold: 0 });
+
+      revealTargets.forEach((element) => observer.observe(element));
+
+      // Safety nets: whatever is already on screen after load, and whatever a fast
+      // jump (scrollbar drag, End key, anchor link) scrolled past, must be visible.
+      const revealOnScreen = () => {
+        revealWhere((element) => element.getBoundingClientRect().top < window.innerHeight);
+      };
+      let revealQueued = false;
+      const queueRevealOnScreen = () => {
+        if (revealQueued) return;
+        revealQueued = true;
+        window.requestAnimationFrame(() => {
+          revealQueued = false;
+          revealOnScreen();
+        });
+      };
+
+      window.addEventListener('load', revealOnScreen);
+      window.addEventListener('scroll', queueRevealOnScreen, { passive: true });
+      window.addEventListener('resize', queueRevealOnScreen);
+      revealOnScreen();
+    }
+  }
+
+  /* Gentle parallax on hero and cover images ------------------------------- */
+
+  const parallaxTargets = Array.from(
+    document.querySelectorAll('.journal-photo img, .novel-cover__art, .comic-feature__cover img')
+  );
+
+  if (parallaxTargets.length && !reduceMotion.matches) {
+    parallaxTargets.forEach((element) => {
+      element.setAttribute('data-parallax', '');
+      element.style.setProperty('--blog-parallax-scale', '1.1');
+    });
+
+    let parallaxQueued = false;
+    const updateParallax = () => {
+      parallaxQueued = false;
+      const middle = window.innerHeight / 2;
+      parallaxTargets.forEach((element) => {
+        const rect = element.getBoundingClientRect();
+        if (rect.bottom < -80 || rect.top > window.innerHeight + 80) return;
+        const offset = Math.max(-8, Math.min(8, -(rect.top + rect.height / 2 - middle) * 0.05));
+        element.style.setProperty('--blog-parallax', `${offset.toFixed(2)}px`);
+      });
+    };
+    const queueParallax = () => {
+      if (parallaxQueued) return;
+      parallaxQueued = true;
+      window.requestAnimationFrame(updateParallax);
+    };
+
+    window.addEventListener('scroll', queueParallax, { passive: true });
+    window.addEventListener('resize', queueParallax);
+    updateParallax();
   }
 
   /* Back to top ------------------------------------------------------------- */
@@ -314,4 +462,43 @@
       window.history.pushState(null, '', link.hash);
     });
   });
+
+  /* Page transition: fade out before same-origin navigation ---------------- */
+
+  if (!reduceMotion.matches) {
+    let leaving = false;
+    const restore = () => {
+      root.classList.remove('is-leaving');
+      leaving = false;
+    };
+
+    document.addEventListener('click', (event) => {
+      if (leaving || event.defaultPrevented || event.button !== 0) return;
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      if (!(event.target instanceof Element)) return;
+
+      const link = event.target.closest('a[href]');
+      if (!link || link.target === '_blank' || link.hasAttribute('download')) return;
+      if (link.getAttribute('href').startsWith('#')) return;
+
+      let url;
+      try {
+        url = new URL(link.href, window.location.href);
+      } catch (error) {
+        return;
+      }
+      if (url.origin !== window.location.origin) return;
+      if (url.protocol !== 'http:' && url.protocol !== 'https:') return;
+      if (url.pathname === window.location.pathname && url.search === window.location.search) return;
+
+      event.preventDefault();
+      leaving = true;
+      root.classList.add('is-leaving');
+      window.setTimeout(() => { window.location.href = url.href; }, 140);
+      // If the navigation never happens, bring the page back.
+      window.setTimeout(restore, 1500);
+    });
+
+    window.addEventListener('pageshow', restore);
+  }
 })();
