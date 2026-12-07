@@ -25,7 +25,7 @@ header:
 > **史料、图片与术语声明：**古典时代没有摄影术。本文所谓“真实图片”，是指真实遗址、出土文物、博物馆藏品与依据学术资料制作的现代地图，**不含 AI 生成图、影视剧照和现代重演照**。斯巴达人自己留下的连续史书极少；我们主要通过泰尔塔约斯诗歌、希罗多德、修昔底德、色诺芬、柏拉图、亚里士多德、普鲁塔克等人的作品，以及考古材料重建其社会。作者年代、立场和写作目的各异，不能把普鲁塔克笔下的一切都无条件投回公元前七世纪。文中年代均为公元前，资料与链接核查截至 **2026 年 8 月 17 日**。[^sources]
 
 <figure class="technical-figure">
-  <img src="/images/sparta/01-ancient-sparta-theatre.jpg" alt="古斯巴达卫城区域和剧场遗址的真实照片" loading="eager">
+  <img src="/images/sparta/01-ancient-sparta-theatre.jpg" alt="古斯巴达卫城区域和剧场遗址的真实照片" loading="eager" width="1920" height="1098">
   <figcaption>图 1｜古斯巴达剧场遗址，背后是今日拉科尼亚山地。现存剧场主体晚于斯巴达霸权时代，但遗址真实显示：古斯巴达不是电影里的单一军营，而是一座拥有宗教、集会、表演与纪念空间的希腊城邦。摄影：Peulle；<a href="https://commons.wikimedia.org/wiki/File:Ancient_Sparta_theatre_overview_(1).jpg">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -103,7 +103,7 @@ header:
 4. **考古与铭文。**圣所、墓葬、陶器、青铜器、铅制奉献物、地形和铭文可校正“斯巴达没有文化”“完全不用货币”等极端说法，但器物本身也不会自动解释政治制度。
 
 <figure class="technical-figure">
-  <img src="/images/sparta/04-laconian-round-dance-skyphos.jpg" alt="出土于阿米克莱翁的拉科尼亚晚期几何风格陶杯残片，画有男性合舞和里拉琴手" loading="lazy">
+  <img src="/images/sparta/04-laconian-round-dance-skyphos.jpg" alt="出土于阿米克莱翁的拉科尼亚晚期几何风格陶杯残片，画有男性合舞和里拉琴手" loading="lazy" width="1280" height="1616">
   <figcaption>图 2｜出土于斯巴达附近阿米克莱翁的陶杯残片，约晚期几何时期，画面有男性圆舞和里拉琴手，现藏雅典国家考古博物馆。它直接反驳“斯巴达从来只有操练、没有音乐艺术”的现代刻板印象；合唱、舞蹈与祭典本来就是公民训练和共同体秩序的一部分。摄影：ArchaiOptix；<a href="https://commons.wikimedia.org/wiki/File:Laconia_-_LG_-_fragment_of_skyphos_-_round_dance_of_men_with_lyra_-_%CE%91%CE%B8%CE%AE%CE%BD%CE%B1_EAM_234.jpg">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -137,7 +137,7 @@ header:
 盟邦通常承诺“与斯巴达拥有相同的朋友和敌人”并出兵，重大行动由盟邦会议与斯巴达内部程序决定。斯巴达没有常设的联盟财政部和统一税制，也不直接任命每个盟邦的全部官员。这种结构成本比领土占领低，能为斯巴达提供远超本国公民数量的重装步兵，又允许盟邦保留地方身份；代价则是科林斯、底比斯等盟友有自身利益，并非永远服从。
 
 <figure class="technical-figure">
-  <img src="/images/sparta/03-peloponnesian-league-506bc.png" alt="约公元前506年伯罗奔尼撒同盟成员和斯巴达势力范围的现代学术地图" loading="lazy">
+  <img src="/images/sparta/03-peloponnesian-league-506bc.png" alt="约公元前506年伯罗奔尼撒同盟成员和斯巴达势力范围的现代学术地图" loading="lazy" width="1600" height="1477">
   <figcaption>图 3｜约前 506 年伯罗奔尼撒同盟的现代重建。深红为拉栖代梦核心，浅红为较可确认成员，粉色区域的早期成员身份存在不同判断。地图依据 G. E. M. de Ste. Croix、Barrington Atlas 及 Hansen 与 Nielsen 的城邦资料制作，不能误读为边界精确的统一“斯巴达领土”。制图：T8612；<a href="https://commons.wikimedia.org/wiki/File:Peloponnesian_League_506_BC.png">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -148,7 +148,7 @@ header:
 把这一变化简单归因于“军事制度禁止艺术”并不稳妥。雅典产品竞争、消费与奉献模式改变、精英文化重组都可能参与其中。更可靠的结论是：后来古典作家所理想化的朴素斯巴达，不能原封不动覆盖更早的古风斯巴达。
 
 <figure class="technical-figure">
-  <img src="/images/sparta/05-artemis-orthia-lead-votives.jpg" alt="斯巴达阿耳忒弥斯奥耳提亚圣所出土的公元前六世纪铅制奉献小像" loading="lazy">
+  <img src="/images/sparta/05-artemis-orthia-lead-votives.jpg" alt="斯巴达阿耳忒弥斯奥耳提亚圣所出土的公元前六世纪铅制奉献小像" loading="lazy" width="1600" height="1066">
   <figcaption>图 4｜阿耳忒弥斯·奥耳提亚圣所出土的前六世纪铅制奉献小像，现藏伦敦大学学院。廉价铅像被大量奉献，形象包括神祇、战士、动物和日常人物，是认识斯巴达宗教与大众物质文化的重要实物。摄影：Zde；<a href="https://commons.wikimedia.org/wiki/File:Lead_votive_figurines,_Sparta,_6th_c_BC,_UCL,_154813.jpg">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -163,7 +163,7 @@ header:
 希罗多德让流亡斯巴达王德马拉托斯对薛西斯说：斯巴达人“虽是自由人，却并非在一切事上自由；**法律是他们的主人**，他们畏惧法律甚于你的臣民畏惧你”。[^lawmaster] 这段话未必是逐字实录，却准确呈现了希腊作者理解斯巴达的核心：自由不是个人摆脱约束，而是公民共同服从自己继承的 *nomos*（法律、习俗、规范）。
 
 <figure class="technical-figure">
-  <img src="/images/sparta/02-hoplite-known-as-leonidas.jpg" alt="斯巴达卫城出土的公元前480至470年戴科林斯式头盔的重装步兵雕像头像" loading="lazy">
+  <img src="/images/sparta/02-hoplite-known-as-leonidas.jpg" alt="斯巴达卫城出土的公元前480至470年戴科林斯式头盔的重装步兵雕像头像" loading="lazy" width="1202" height="1600">
   <figcaption>图 5｜斯巴达卫城雅典娜·铜屋女神圣所出土的重装步兵雕像头像，约前 480—470 年，常被称为“列奥尼达”，现藏斯巴达考古博物馆。它的年代接近希波战争，但没有铭文证明人物就是列奥尼达本人，所以严谨图注只能说“传统上称为列奥尼达的重装步兵像”。摄影：Mary Harrsch；<a href="https://commons.wikimedia.org/wiki/File:Statue_of_a_hoplite_known_as_Leonidas_480-470_BCE_Sparta_Acropolis_Sanctuary_of_Athena_Chalkioikos_01.jpg">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -194,7 +194,7 @@ header:
 这件事震撼希腊世界，因为斯巴达人的名声预设他们宁死不降。雅典以俘虏威慑伯罗奔尼撒年度入侵。它同时证明，声望是一种真实军事资产，却不是生物学能力；当补给、地形、轻装部队和战略目标改变时，斯巴达人也会投降。
 
 <figure class="technical-figure">
-  <img src="/images/sparta/06-spartan-shield-pylos.jpg" alt="雅典古市集博物馆所藏公元前425年皮洛斯战役缴获的斯巴达青铜盾面" loading="lazy">
+  <img src="/images/sparta/06-spartan-shield-pylos.jpg" alt="雅典古市集博物馆所藏公元前425年皮洛斯战役缴获的斯巴达青铜盾面" loading="lazy" width="1280" height="1441">
   <figcaption>图 6｜雅典人在前 425 年皮洛斯—斯法克特里亚战事中缴获的拉栖代梦盾牌青铜包面，现藏雅典古市集博物馆。盾上铭文大意为“雅典人从皮洛斯的拉栖代梦人处取得，献给雅典娜”。它不是复原道具，而是斯巴达军队失败、投降与雅典宣传的同时代物证。摄影：Dorieo；<a href="https://commons.wikimedia.org/wiki/File:Bronze_spartan_shield-loot_from_the_Battle_of_Pylos_(425_BC)._Ancient_Agora_Museum_of_Athens.jpg">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -233,7 +233,7 @@ header:
 战术创新固然重要，但战役之所以致命，是因为斯巴达早已无法轻易补充 400 名完整公民。更深的打击发生在前 370/369 年：伊巴密浓达入侵伯罗奔尼撒，支持重建美塞尼亚国家与麦西尼城，并推动阿卡狄亚联盟和梅格洛波利斯。斯巴达失去西部土地、贡纳和黑劳士劳动基础，也失去数百年来“我们有权统治美塞尼亚”的地缘秩序。
 
 <figure class="technical-figure">
-  <img src="/images/sparta/07-leuctra-tropaion.jpg" alt="希腊留克特拉战场公元前四世纪胜利纪念碑修复遗存的真实照片" loading="lazy">
+  <img src="/images/sparta/07-leuctra-tropaion.jpg" alt="希腊留克特拉战场公元前四世纪胜利纪念碑修复遗存的真实照片" loading="lazy" width="1920" height="1217">
   <figcaption>图 7｜留克特拉战场的胜利纪念碑遗存与现代修复，纪念底比斯在前 371 年击败斯巴达。斯巴达并未在这一天“灭亡”，但其方阵不可战胜的威慑、公民兵核心和盟友信心同时受创。摄影：George E. Koronaios；<a href="https://commons.wikimedia.org/wiki/File:The_back_side_of_the_restored_victory_monument_(tropaion)_of_the_Battle_of_Leuctra.jpg">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -256,7 +256,7 @@ header:
 罗马时代的斯巴达仍是有人居住、享有名望的城市。游客观看被包装成古老传统的少年耐力竞赛，精英以“吕库古制度”展示地方身份。斯巴达从军事霸主变成承载古典记忆的文化景点——某种意义上，“斯巴达幻象”正是在真实权力衰退后获得了更长生命。
 
 <figure class="technical-figure">
-  <img src="/images/sparta/08-menelaion-ruins.jpg" alt="斯巴达附近墨涅拉翁圣所遗址与拉科尼亚地貌的真实照片" loading="lazy">
+  <img src="/images/sparta/08-menelaion-ruins.jpg" alt="斯巴达附近墨涅拉翁圣所遗址与拉科尼亚地貌的真实照片" loading="lazy" width="1920" height="1280">
   <figcaption>图 8｜斯巴达城东墨涅拉翁圣所遗址，崇拜与墨涅拉奥斯、海伦有关的英雄传统。现存台基经历多个时期。这类遗址提醒我们：斯巴达人的公共生活不仅围绕军队，也围绕神祇、英雄、节庆、祖先记忆与地方景观。摄影：George E. Koronaios；<a href="https://commons.wikimedia.org/wiki/File:The_ruins_of_the_Menelaion_(Sanctuary_of_Menelaus_and_Helen)_in_Sparta.jpg">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 

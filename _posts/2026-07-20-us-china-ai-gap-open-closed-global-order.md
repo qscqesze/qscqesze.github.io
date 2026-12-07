@@ -72,7 +72,7 @@ $$
 ## 二、最容易被误读的事实：模型能力接近了，体系能力仍不相等
 
 <figure>
-  <img src="/images/us-china-ai-gap/three-gaps.svg" alt="中美人工智能在前沿模型性能、重要模型数量和私人投资上的三种差距" loading="eager">
+  <img src="/images/us-china-ai-gap/three-gaps.svg" alt="中美人工智能在前沿模型性能、重要模型数量和私人投资上的三种差距" loading="eager" width="1200" height="690">
   <figcaption>图 1｜截至 2026 年，前沿能力差距已很小，但重要模型产出和私人资本差距仍大。三个指标单位不同，不能相加成综合排名。数据来源：Stanford HAI《2026 年人工智能指数报告》。[^1][^2][^3]</figcaption>
 </figure>
 

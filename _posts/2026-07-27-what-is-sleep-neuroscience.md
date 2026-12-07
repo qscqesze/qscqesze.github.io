@@ -32,7 +32,7 @@ header:
 </nav>
 
 <figure>
-  <img src="/images/sleep-science/01-sleeping-human.jpg" alt="一名正在睡眠的人类的真实摄影" loading="eager">
+  <img src="/images/sleep-science/01-sleeping-human.jpg" alt="一名正在睡眠的人类的真实摄影" loading="eager" width="1800" height="1194">
   <figcaption>图 1｜睡眠首先是一种可以观察、可以打断、也会反弹的生物状态，但闭眼和静止本身并不足以定义睡眠。摄影：Sasha Kargaltsev，经 <a href="https://commons.wikimedia.org/wiki/File:Sleeping_(10765632993).jpg">Wikimedia Commons</a>；CC BY 2.0；本文缩放。</figcaption>
 </figure>
 
@@ -104,7 +104,7 @@ header:
 ## 三、怎样看见睡眠：多导睡眠图和真实数据
 
 <figure>
-  <img src="/images/sleep-science/02-polysomnography.jpg" alt="接受多导睡眠检查的受试者及身体传感器的真实照片" loading="lazy">
+  <img src="/images/sleep-science/02-polysomnography.jpg" alt="接受多导睡眠检查的受试者及身体传感器的真实照片" loading="lazy" width="1800" height="1585">
   <figcaption>图 2｜真实多导睡眠检查场景。临床 PSG 同步记录 EEG、EOG、颏下 EMG，并可加入气流、胸腹运动、血氧、心电和肢体肌电。摄影：邱钰锋，经 <a href="https://commons.wikimedia.org/wiki/File:Polysomnography_tester.jpg">Wikimedia Commons</a>；CC BY-SA 4.0；本文缩放。</figcaption>
 </figure>
 
@@ -119,14 +119,14 @@ header:
 下列四张数据图均来自 PhysioNet Sleep-EDF Expanded 的匿名记录 **SC4001E0-PSG.edf** 与人工 hypnogram **SC4001EC-Hypnogram.edf**。该库包含整夜 EEG、EOG、EMG 等信号，采用 Open Data Commons Attribution 1.0；原研究与数据集说明见 Kemp 等及 PhysioNet。[^2][^3] 原标注使用 Rechtschaffen–Kales 体系，本文将 Stage 3 与 Stage 4 合并为现代 N3，未用生成式模型补画波形。
 
 <figure>
-  <img src="/images/sleep-science/03-real-night-hypnogram.png" alt="Sleep-EDF真实整夜睡眠分期图与慢波功率" loading="lazy">
+  <img src="/images/sleep-science/03-real-night-hypnogram.png" alt="Sleep-EDF真实整夜睡眠分期图与慢波功率" loading="lazy" width="2520" height="1350">
   <figcaption>图 3｜真实整夜 hypnogram 与逐 30 秒计算的 0.5–4 Hz EEG 功率。可以看到前半夜 N3 和慢波功率较高，后半夜 REM 与清醒片段增多。单个受试者只用于展示结构，不代表群体平均。数据：<a href="https://physionet.org/content/sleep-edfx/1.0.0/">PhysioNet Sleep-EDF Expanded</a>；ODC Attribution 1.0；本文重绘。</figcaption>
 </figure>
 
 “每个周期固定 90 分钟”是教学近似，不是定律。健康成人的周期长度会在夜内和个体间变化；有的转换经过 N2，有的插入 N1 或短暂觉醒。前半夜慢波活动通常更强，是因为刚入睡时过程 S 较高；后半夜 REM 倾向延长，既涉及睡眠内部动力学，也受到昼夜相位影响。
 
 <figure>
-  <img src="/images/sleep-science/04-real-stage-epochs.png" alt="清醒、N1、N2、N3和REM的真实EEG EOG EMG信号" loading="lazy">
+  <img src="/images/sleep-science/04-real-stage-epochs.png" alt="清醒、N1、N2、N3和REM的真实EEG EOG EMG信号" loading="lazy" width="2520" height="1800">
   <figcaption>图 4｜同一受试者 W、N1、N2、N3、REM 的真实 30 秒 EEG、EOG 与 EMG 片段。N3 的慢波、REM 的成簇眼动与低肌张力是统计上清楚、但在单 epoch 中仍有噪声的特征。数据与许可同图 3；本文重绘。</figcaption>
 </figure>
 
@@ -141,12 +141,12 @@ $$
 N3 中 δ 范围功率显著升高；闭目清醒常有 α 峰；N2 可见 σ 范围的纺锤活动。但频带边界是约定，功率又受导联、参考方式、滤波、年龄、颅骨传导和伪迹影响。同一算法在 Fpz–Cz 与枕区导联得到的谱不应直接当成同一种组织量。
 
 <figure>
-  <img src="/images/sleep-science/05-real-eeg-spectra.png" alt="Sleep-EDF不同睡眠阶段的真实EEG功率谱" loading="lazy">
+  <img src="/images/sleep-science/05-real-eeg-spectra.png" alt="Sleep-EDF不同睡眠阶段的真实EEG功率谱" loading="lazy" width="2250" height="1296">
   <figcaption>图 5｜同一夜各阶段 30 秒 epoch 的 Fpz–Cz 功率谱中位数，阴影为四分位距。N3 的低频功率最大，N2 在约 13 Hz 附近出现纺锤相关峰。曲线是实际数据统计，不是理想化教科书曲线。数据与许可同图 3；本文重绘。</figcaption>
 </figure>
 
 <figure>
-  <img src="/images/sleep-science/06-real-rem-transition.png" alt="真实多导睡眠记录中从NREM向REM转换的七分钟信号" loading="lazy">
+  <img src="/images/sleep-science/06-real-rem-transition.png" alt="真实多导睡眠记录中从NREM向REM转换的七分钟信号" loading="lazy" width="2520" height="1474">
   <figcaption>图 6｜一段从浅 NREM 转入 REM 的 7 分钟真实记录。REM 开始后 EOG 眼动更成簇，颏下 EMG 维持低水平；状态边界由 30 秒规则给出，底层生理却是多变量逐步重构。数据与许可同图 3；本文重绘。</figcaption>
 </figure>
 
@@ -317,14 +317,14 @@ NREM 通常伴随交感活动、心率和血压下降，呼吸更规则；REM �
 ## 十一、跨物种演化：动物不是不睡，而是想办法安全地睡
 
 <figure>
-  <img src="/images/sleep-science/07-drosophila.jpg" alt="黑腹果蝇真实微距照片" loading="lazy">
+  <img src="/images/sleep-science/07-drosophila.jpg" alt="黑腹果蝇真实微距照片" loading="lazy" width="1800" height="1350">
   <figcaption>图 7｜黑腹果蝇（<em>Drosophila melanogaster</em>）真实照片。果蝇研究把睡眠从哺乳动物 EEG 问题扩展为可遗传操纵的细胞与行为问题。此照片用于展示物种，不是文中实验个体。摄影：Alexis Tinker-Tsavalas，经 <a href="https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_53362116.jpg">Wikimedia Commons / iNaturalist</a>；CC BY 4.0；本文缩放。</figcaption>
 </figure>
 
 2000 年前后，两组研究者证明果蝇的长时间静止具有固定姿势、反应阈值提高、咖啡因敏感和剥夺后反弹等特征，建立了现代果蝇睡眠模型。[^39][^40] 此后，昼夜钟基因、离子通道、神经肽、胶质细胞和代谢通路得以用高通量遗传学研究。果蝇的“睡眠”按连续不动 5 分钟等行为规则定义，与人类 PSG 分期不同；模型的力量来自可检验机制，而非表面相似。
 
 <figure>
-  <img src="/images/sleep-science/08-cassiopea.jpg" alt="倒立水母Cassiopea xamachana真实水下照片" loading="lazy">
+  <img src="/images/sleep-science/08-cassiopea.jpg" alt="倒立水母Cassiopea xamachana真实水下照片" loading="lazy" width="1800" height="1200">
   <figcaption>图 8｜倒立水母 <em>Cassiopea xamachana</em> 真实照片。该属没有中央化大脑，却表现出可逆静止、反应阈值升高和剥夺后补偿，提示睡眠样状态在动物演化中非常古老。照片不是实验个体。摄影：Marco Almbauer，经 <a href="https://commons.wikimedia.org/wiki/File:Upside-down_jellyfish_(Cassiopea_xamachana).jpg">Wikimedia Commons</a>；作者释入公共领域；本文缩放。</figcaption>
 </figure>
 
@@ -333,7 +333,7 @@ NREM 通常伴随交感活动、心率和血压下降，呼吸更规则；REM �
 ### （一）飞着睡：军舰鸟把睡眠压到生态允许的缝隙里
 
 <figure>
-  <img src="/images/sleep-science/09-frigatebird.jpg" alt="飞行中的丽色军舰鸟真实照片" loading="lazy">
+  <img src="/images/sleep-science/09-frigatebird.jpg" alt="飞行中的丽色军舰鸟真实照片" loading="lazy" width="1800" height="1360">
   <figcaption>图 9｜飞行中的丽色军舰鸟（<em>Fregata magnificens</em>）真实照片，用于展示军舰鸟的飞行生态。脑电实验研究的是近缘大军舰鸟（<em>F. minor</em>），并非此照片个体。摄影：Jongleur100，经 <a href="https://commons.wikimedia.org/wiki/File:FrigateBird.jpg">Wikimedia Commons</a>；作者释入公共领域；本文缩放。</figcaption>
 </figure>
 
@@ -342,7 +342,7 @@ NREM 通常伴随交感活动、心率和血压下降，呼吸更规则；REM �
 ### （二）潜水中睡：象海豹把风险、氧气和睡眠放进同一个轨迹
 
 <figure>
-  <img src="/images/sleep-science/10-elephant-seal.jpg" alt="海岸上睡眠的北象海豹真实照片" loading="lazy">
+  <img src="/images/sleep-science/10-elephant-seal.jpg" alt="海岸上睡眠的北象海豹真实照片" loading="lazy" width="1800" height="1180">
   <figcaption>图 10｜海岸上睡眠的北象海豹（<em>Mirounga angustirostris</em>）真实照片。野外 EEG 研究发现，该物种可在深潜中以不足 20 分钟的短周期睡眠；此照片不是论文中的带记录器个体。摄影：Robert Schwemmer / NOAA，经 <a href="https://commons.wikimedia.org/wiki/File:Northern_elephant_seal_sleeping.PNG">Wikimedia Commons</a>；美国政府作品，公共领域；本文放大转为 JPEG。</figcaption>
 </figure>
 
@@ -351,7 +351,7 @@ NREM 通常伴随交感活动、心率和血压下降，呼吸更规则；REM �
 ### （三）长睡者与短睡者都不是反例
 
 <figure>
-  <img src="/images/sleep-science/11-sleeping-bat.jpg" alt="倒挂睡眠的蝙蝠真实照片" loading="lazy">
+  <img src="/images/sleep-science/11-sleeping-bat.jpg" alt="倒挂睡眠的蝙蝠真实照片" loading="lazy" width="1201" height="1800">
   <figcaption>图 11｜倒挂睡眠的蝙蝠真实照片。许多蝙蝠表现出很长的静息/睡眠时间，但物种估计高度受记录方法、圈养环境、温度和静息误判影响；照片只展示真实姿势。摄影：Agravanteflav，经 <a href="https://commons.wikimedia.org/wiki/File:Bat_sleeping.jpg">Wikimedia Commons</a>；CC0 1.0；本文缩放。</figcaption>
 </figure>
 
@@ -430,7 +430,7 @@ REM 梦报告更频繁、更生动，但 NREM 也有梦。梦的出现与后部�
 ## 十五、太空站的夜晚：当环境不再替时钟报时
 
 <figure>
-  <img src="/images/sleep-science/12-iss-night.jpg" alt="国际空间站乘员睡眠时舱内的真实照片" loading="lazy">
+  <img src="/images/sleep-science/12-iss-night.jpg" alt="国际空间站乘员睡眠时舱内的真实照片" loading="lazy" width="1800" height="1197">
   <figcaption>图 12｜国际空间站第 38 远征队乘员睡眠时的舱内真实场景，摄于 2013 年 11 月 20 日。微重力、人工照明、任务排程与快速明暗变化把睡眠调控中的环境因素放大。摄影：NASA，照片编号 ISS038-E-006151，经 <a href="https://commons.wikimedia.org/wiki/File:ISS-38_Space_Station_while_the_crew_is_asleep.jpg">Wikimedia Commons</a>；美国政府作品，公共领域；本文缩放。</figcaption>
 </figure>
 

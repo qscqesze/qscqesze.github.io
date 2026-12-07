@@ -17,7 +17,7 @@ header:
 > **证据范围：**本文讨论以自回归 Transformer 为主的大语言模型预训练、mid-training 与数据工程，证据检索截至 **2026 年 7 月 17 日**。文中明确区分同行评审论文、技术报告和最新预印本；不同 tokenizer、架构、语料与评测体系下的数值不能无条件外推。
 
 <figure>
-  <img src="/images/llm-data-scaling/scale-law-map.svg" alt="参数量、训练 token、训练计算量和数据质量共同决定大语言模型性能的 Scaling Law 总图" loading="eager">
+  <img src="/images/llm-data-scaling/scale-law-map.svg" alt="参数量、训练 token、训练计算量和数据质量共同决定大语言模型性能的 Scaling Law 总图" loading="eager" width="1600" height="920">
   <figcaption>图 1｜大模型扩展不是单变量竞赛。参数、数据、计算和数据效用共同决定损失；训练成本最优与全生命周期成本最优并不是同一个问题。</figcaption>
 </figure>
 
@@ -123,7 +123,7 @@ Gadre 等人在从计算最优到 32 倍过训练的实验中发现，验证损�
 ## 三、数据量多大才算大：没有绝对值，但有可计算的相对尺度
 
 <figure>
-  <img src="/images/llm-data-scaling/how-much-data.svg" alt="不同参数规模的 Chinchilla 参照 token 数以及 GPT-3、Llama 3、DeepSeek V3 和 Qwen3 的 token 参数比" loading="lazy">
+  <img src="/images/llm-data-scaling/how-much-data.svg" alt="不同参数规模的 Chinchilla 参照 token 数以及 GPT-3、Llama 3、DeepSeek V3 和 Qwen3 的 token 参数比" loading="lazy" width="1600" height="940">
   <figcaption>图 2｜“大”是相对于模型规模和目标函数而言的。表中 FLOPs 仅按 dense 模型 $6ND$ 估算；MoE 必须同时报告总参数和激活参数口径。</figcaption>
 </figure>
 
@@ -180,7 +180,7 @@ DataComp-LM 提供了一个 240T-token 的 Common Crawl 原始池，但其 DCLM-
 这个问题必须先拆成三个不同问题：全球每年发生多少数字数据活动、其中有多少是可获取的人类文本、模型实际读取了多少训练 token。若把三者混在一起，会得到一个看似精确、实际上没有统计意义的“AI 已使用世界数据百分比”。
 
 <figure>
-  <img src="/images/llm-data-scaling/world-data-layers.svg" alt="全球年度数据活动量、互联网流量、公开网页、有效人类文本与前沿模型训练 token 的分层比较" loading="lazy">
+  <img src="/images/llm-data-scaling/world-data-layers.svg" alt="全球年度数据活动量、互联网流量、公开网页、有效人类文本与前沿模型训练 token 的分层比较" loading="lazy" width="1600" height="1040">
   <figcaption>图 3｜从全球 ZB 到模型 token 不是简单漏斗。上层是年度字节活动或网络流量，下层才逐渐接近可训练文本；模型公开的 token 数又通常是训练曝光量，而非唯一语料覆盖量。</figcaption>
 </figure>
 
@@ -246,7 +246,7 @@ $$
 ### 2. 八个可操作维度
 
 <figure>
-  <img src="/images/llm-data-scaling/effective-data-pipeline.svg" alt="从原始数据池经抽取、治理、去重、质量评估、混合和去污染形成有效训练 token 的流程" loading="lazy">
+  <img src="/images/llm-data-scaling/effective-data-pipeline.svg" alt="从原始数据池经抽取、治理、去重、质量评估、混合和去污染形成有效训练 token 的流程" loading="lazy" width="1600" height="1080">
   <figcaption>图 4｜数据质量是一条生产管线。仅报告最终保留率无法复现数据，也无法判断性能提升来自抽取、过滤、混合还是测试污染。</figcaption>
 </figure>
 

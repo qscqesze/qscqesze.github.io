@@ -25,7 +25,7 @@ header:
 > **证据与图片声明：**本文所称“青霉素”依语境分别指 1929 年的含活性物质霉菌培养滤液、天然青霉素化合物或青霉素类药物家族；三者不能混为一谈。全文以原始论文、牛津大学档案、诺贝尔奖资料、美国农业部与 WHO 报告为主要证据，核查截至 **2026 年 8 月 20 日**。文中共收录 **16 张真实历史照片、实物照片、培养物照片或显微图像**，没有 AI 生成图；每张图均标明来源与许可。现代培养皿和显微照片只展示相应生物学对象，**不是**冒充 1928 年的原始培养皿。
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/01-fleming-at-desk.jpg" alt="Alexander Fleming 身穿白大褂坐在堆满培养皿的实验台前的历史照片" loading="eager">
+  <img src="/images/penicillin-history-mechanism/01-fleming-at-desk.jpg" alt="Alexander Fleming 身穿白大褂坐在堆满培养皿的实验台前的历史照片" loading="eager" width="1800" height="1406">
   <figcaption>图 1｜Alexander Fleming 与他的培养皿。青霉素史最常被压缩成“一个人、一个脏培养皿、一次偶然”，但一盘出现抑菌圈的培养基还不是药物。照片：美国海军医学档案，经 <a href="https://commons.wikimedia.org/wiki/File:Alexander_Fleming_at_his_desk_in_a_white_lab_coat_with_penicillin_mold_in_petrie_dishes_around_him.jpg">Wikimedia Commons</a>；无已知使用限制。</figcaption>
 </figure>
 
@@ -88,7 +88,7 @@ Fleming 先把霉菌转种，再让它在肉汤中生长，过滤掉菌丝，然
 这些结果使“霉菌附近细菌少”从一张逸闻照片变成了**可转种、可过滤、可比较、具有选择性的实验对象**。Fleming 为避免反复写“mould broth filtrate”，把这种滤液称为 *penicillin*。[^fleming1929]
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/02-fleming-1929-paper.jpg" alt="Fleming 1929年青霉素论文首页的历史扫描图" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/02-fleming-1929-paper.jpg" alt="Fleming 1929年青霉素论文首页的历史扫描图" loading="lazy" width="1364" height="1800">
   <figcaption>图 2｜1929 年论文首页。标题把当时最现实的用途写得很清楚：利用选择性抑菌作用，从混合培养物中分离 <em>B. influenzae</em>。原件：Wellcome Collection，经 <a href="https://commons.wikimedia.org/wiki/File:First_page_of_Alexander_Fleming%27s_paper_on_penicillin_Wellcome_L0007150.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
 </figure>
 
@@ -105,7 +105,7 @@ Fleming 的论文题为 *On the Antibacterial Action of Cultures of a Penicilliu
 第三，他没有得到足以支持全身治疗的化学制剂。滤液效价低、批间差异大、热不稳定，活性物质无法结晶，体内又会很快排出。Frederick Ridley 与 Stuart Craddock 曾协助尝试萃取，但没有跨过稳定纯化这道门槛。**一个低毒的体外抑菌滤液，并不必然是一个有用的系统药物。**
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/05-fleming-mould-sample-1935.jpg" alt="Fleming于1935年赠送给Douglas Macleod的青霉菌样本实物照片" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/05-fleming-mould-sample-1935.jpg" alt="Fleming于1935年赠送给Douglas Macleod的青霉菌样本实物照片" loading="lazy" width="1800" height="1458">
   <figcaption>图 3｜Fleming 1935 年赠给 Douglas Macleod 的青霉菌样本。保留和分发菌株，使后来的研究者能够从同一生物材料继续工作；这是可重复性基础设施的一部分。藏品：Science Museum London，经 <a href="https://commons.wikimedia.org/wiki/File:Sample_of_penicillin_mould_presented_by_Alexander_Fleming_to_Douglas_Macleod,_1935_(9672239344).jpg">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -118,12 +118,12 @@ Fleming 的学生 Cecil George Paine 把霉菌滤液带到 Sheffield。保存下
 历史文献先后把 Fleming 菌株称为 *Penicillium rubrum*、*P. notatum*、*P. chrysogenum*。2011 年，多位点系统发育和次生代谢物分析把 Fleming 原始菌株重新鉴定为 **Penicillium rubens**。工业生产菌株的命名在文献中仍常沿用 *P. chrysogenum*，所以读者会看到不同名称。讨论历史时最好注明“按当时命名”，讨论现行分类时则使用 *P. rubens*。[^taxonomy]
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/06-penicillium-petri-dish.jpg" alt="培养皿中生长的Penicillium commune和Penicillium chrysogenum真实菌落照片" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/06-penicillium-petri-dish.jpg" alt="培养皿中生长的Penicillium commune和Penicillium chrysogenum真实菌落照片" loading="lazy" width="1685" height="1800">
   <figcaption>图 4｜现代培养皿中的 <em>Penicillium commune</em> 与 <em>P. chrysogenum</em> 菌落。不同菌株的产物谱和产量可相差巨大，不能从“长得像青霉”推出“适合制药”。这不是 1928 年原皿。摄影：Convallaria majalis，经 <a href="https://commons.wikimedia.org/wiki/File:Penicillia_on_Petri_dish.jpg">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/07-penicillium-microscopy.png" alt="染色后青霉分生孢子梗和孢子的真实显微图像" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/07-penicillium-microscopy.png" alt="染色后青霉分生孢子梗和孢子的真实显微图像" loading="lazy" width="1333" height="1877">
   <figcaption>图 5｜来源页面按旧名标注为 <em>Penicillium notatum</em> 的染色显微图像。青霉属的分生孢子梗末端呈“毛笔”样分枝，属名 <em>Penicillium</em> 也源于拉丁语“小刷子”。图像不代表 Fleming 原始菌株的分子鉴定。Louis Bontemps，经 <a href="https://commons.wikimedia.org/wiki/File:Penicillium_notatum.png">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
 </figure>
 
@@ -142,12 +142,12 @@ Fleming 的学生 Cecil George Paine 把霉菌滤液带到 Sheffield。保存下
 真正的转折发生在 1938—1939 年。Oxford 的 Ernst Chain 系统重访天然抗菌物质，Howard Florey 组织跨学科项目；他们选择青霉素，一方面因为它对葡萄球菌有效，另一方面正因为其不稳定性构成了值得解决的生化问题。[^oxfordhistory]
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/03-fleming-laboratory.jpg" alt="二战期间Fleming在St Mary's Hospital实验室工作的真实照片" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/03-fleming-laboratory.jpg" alt="二战期间Fleming在St Mary's Hospital实验室工作的真实照片" loading="lazy" width="1772" height="1844">
   <figcaption>图 6｜二战期间 Fleming 仍在 St Mary’s Hospital 研究青霉素对细菌的作用。发现者并未在 1929 年后完全停止研究；更准确的判断是，他的团队没有建立出可放大的稳定纯化与全身治疗系统。英国信息部照片 D17801，经 <a href="https://commons.wikimedia.org/wiki/File:Professor_Alexander_Fleming_at_work_in_his_laboratory_at_St_Mary%27s_Hospital,_London,_during_the_Second_World_War._D17801.jpg">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/04-howard-florey.jpg" alt="Howard Florey前往中东讲授青霉素时的历史肖像" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/04-howard-florey.jpg" alt="Howard Florey前往中东讲授青霉素时的历史肖像" loading="lazy" width="1468" height="1804">
   <figcaption>图 7｜Howard Florey。把青霉素开发写成“Fleming 对 Florey”之间的署名竞争，会再次抹去团队与制度。Florey 的关键贡献是设定研究问题、组织药理—病理—生化—临床协作，并持续寻找生产资源。摄影：Sidney Smith / Wellcome Collection，经 <a href="https://commons.wikimedia.org/wiki/File:Howard_Florey.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
 </figure>
 
@@ -166,7 +166,7 @@ $$
 Heatley 还发展了 Oxford cup-plate assay：在接种指示菌的琼脂上放置小杯，加入未知样品和标准样品，根据抑菌圈尺寸估算效价。它把“看起来更清”转化成可以跨批次比较的生物测量，使培养条件、萃取步骤和剂量可以共同优化。由于早期样品不纯，**单位效价比毫克质量更有意义**。[^heatley]
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/08-heatley-apparatus.jpg" alt="Norman Heatley收藏中用于早期青霉素生产的装置真实历史照片" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/08-heatley-apparatus.jpg" alt="Norman Heatley收藏中用于早期青霉素生产的装置真实历史照片" loading="lazy" width="1714" height="1244">
   <figcaption>图 8｜Norman Heatley 收藏中的早期青霉素生产装置。牛津团队使用过便盆、饼干罐、奶桶，并委托陶器厂制造可堆叠培养容器；“简陋”不等于“没有工程设计”。Wellcome Collection，经 <a href="https://commons.wikimedia.org/wiki/File:PENICILLIN;_apparatus_used_in_the_production_Wellcome_L0032175.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
 </figure>
 
@@ -181,7 +181,7 @@ Heatley 还发展了 Oxford cup-plate assay：在接种指示菌的琼脂上放�
 1940 年 5 月的著名预实验给 8 只小鼠注入致死量链球菌，4 只接受青霉素，4 只作为对照；次日对照组死亡，而治疗组存活。随后更大规模实验扩展到链球菌、葡萄球菌和产气荚膜相关感染，结果发表于 1940 年 8 月 24 日的 *The Lancet*。这一步首次有力证明：部分纯化的青霉素在完整动物体内能达到有效暴露，并且样品杂质没有立刻造成压倒性的毒性。[^chain1940]
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/09-mouse-experiment-1943.jpg" alt="1943年研究人员在青霉素研究中给小鼠注射的真实历史照片" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/09-mouse-experiment-1943.jpg" alt="1943年研究人员在青霉素研究中给小鼠注射的真实历史照片" loading="lazy" width="752" height="800">
   <figcaption>图 9｜1943 年英、美、加联合研究中的小鼠给药。此照不是 1940 年最初 8 只小鼠的现场记录，但真实呈现了战时动物药理流程。英国信息部照片 D16963，经 <a href="https://commons.wikimedia.org/wiki/File:Penicillin_Past,_Present_and_Future-_the_Development_and_Production_of_Penicillin,_England,_1943_D16963.jpg">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
@@ -194,7 +194,7 @@ Heatley 还发展了 Oxford cup-plate assay：在接种指示菌的琼脂上放�
 1941 年 8 月的 *Further Observations on Penicillin* 报告了 5 名接受静脉治疗的严重感染患者以及局部眼科病例。后续病例出现显著改善，多名患者康复；一名病人在感染基本控制后死于霉菌性动脉瘤破裂。该研究不是现代随机对照试验，样本量小、病例异质、制剂效价也在变化，但疗效幅度之大，结合动物证据和细菌学转阴，使“青霉素可以系统治疗敏感菌感染”成为合理结论。[^clinical1941]
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/15-british-standard-penicillin-vial.jpg" alt="英国标准青霉素玻璃药瓶实物照片" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/15-british-standard-penicillin-vial.jpg" alt="英国标准青霉素玻璃药瓶实物照片" loading="lazy" width="1920" height="1278">
   <figcaption>图 10｜英国标准青霉素玻璃瓶。标准品把不同实验室的“单位”锚定到共同效价；1944 年建立国际标准后，剂量才更能跨地点、跨批次比较。National Institute for Medical Research 藏品 / Wellcome Collection，经 <a href="https://commons.wikimedia.org/wiki/File:Glass_phial_of_British_Standard_penicillin,_London,_England,_Wellcome_L0059573.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
 </figure>
 
@@ -205,7 +205,7 @@ Heatley 还发展了 Oxford cup-plate assay：在接种指示菌的琼脂上放�
 Oxford 的霉菌在液面形成菌毯，氧主要从气液界面进入。要增加产量，只能增加浅容器数量和表面积。实验室逐渐变成一座由数百个陶罐和大量人工维持的微型工厂；约 2,000 L 培养液才足以治疗一个败血症病例。继续堆容器可以线性增加劳动和污染风险，却无法提供战争需要的数量。[^museum]
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/10-surface-flasks-1943.jpg" alt="1943年工作人员检查数千只表面培养青霉菌烧瓶的真实照片" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/10-surface-flasks-1943.jpg" alt="1943年工作人员检查数千只表面培养青霉菌烧瓶的真实照片" loading="lazy" width="607" height="800">
   <figcaption>图 11｜1943 年，工作人员检查 4,000 只装有玉米浆培养基和青霉菌孢子的烧瓶。表面培养可以生产药，却把产量与容器表面积、人工和无菌操作次数锁在一起。Richard Stone，IWM D16958，经 <a href="https://commons.wikimedia.org/wiki/File:Penicillin_Past,_Present_and_Future-_the_Development_and_Production_of_Penicillin,_England,_1943_D16958.jpg">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
@@ -228,17 +228,17 @@ $$
 其中 $k_La$ 是体积氧传质系数，$C^*$ 是饱和溶氧浓度，$C_L$ 是液相溶氧。扩大罐体会改变搅拌功率密度、气泡停留、黏度、菌丝形态、热移除和剪切。增大通气又会造成 corn steep liquor 强烈起泡，需要消泡剂；消泡剂反过来可能改变 $k_La$。这就是为什么“在大桶里多养一些霉菌”不是放大理论。
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/11-filtration-1943.jpg" alt="1943年青霉素生产人员稀释并过滤发酵液的真实照片" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/11-filtration-1943.jpg" alt="1943年青霉素生产人员稀释并过滤发酵液的真实照片" loading="lazy" width="759" height="800">
   <figcaption>图 12｜1943 年的下游处理：稀释棕色培养液、灭菌并通过截留细菌的过滤器。发酵只生成稀溶液；回收、纯化、除菌和稳定化决定最终有多少活性进入药瓶。Richard Stone，IWM D16970，经 <a href="https://commons.wikimedia.org/wiki/File:Penicillin_Past,_Present_and_Future-_the_Development_and_Production_of_Penicillin,_England,_1943_D16970.jpg">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/12-freeze-drying-1943.jpg" alt="1943年工作人员将纯化青霉素分装到药瓶准备冷冻干燥的真实照片" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/12-freeze-drying-1943.jpg" alt="1943年工作人员将纯化青霉素分装到药瓶准备冷冻干燥的真实照片" loading="lazy" width="1251" height="1300">
   <figcaption>图 13｜将纯化青霉素分装后冷冻，并在真空中升华除冰，留下较稳定的粉末。稳定性不是包装末端的小事，而是青霉素能离开实验室的必要条件。Richard Stone，IWM D16959，经 <a href="https://commons.wikimedia.org/wiki/File:Penicillin_Past,_Present_and_Future-_the_Development_and_Production_of_Penicillin,_England,_1943_D16959.jpg">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/13-usda-research-team-1944.webp" alt="1944年美国农业部Peoria青霉素研究团队合影" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/13-usda-research-team-1944.webp" alt="1944年美国农业部Peoria青霉素研究团队合影" loading="lazy" width="660" height="452">
   <figcaption>图 14｜USDA 的青霉素研究团队，1944 年 6 月。照片列出 William Schmidt、Kenneth Raper、Robert Coghill、Andrew Moyer、Dorothy Fennell Alexander、Z. Louise Smith 等十余人，直接反驳“量产只是某家公司灵机一动”的叙事。美国农业部，经 <a href="https://commons.wikimedia.org/wiki/File:The_USDA%27s_penicillin_research_team.webp">Wikimedia Commons</a>；美国政府作品，公有领域。</figcaption>
 </figure>
 
@@ -291,7 +291,7 @@ $$
 药效取决于结合和酰化效率 $k_2/K_D$，也取决于去酰化 $k_3$ 足够慢。Tipper 与 Strominger 在 1965 年提出青霉素与 acyl-D-Ala-D-Ala 的结构相似性解释，给出了今天教科书机制的概念核心；后来的结构生物学又表明，“相似”不是简单二维形状复制，而是反应几何、过渡态和活性位点网络共同造成的化学拟态。[^tipper]
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/14-hodgkin-penicillin-model.jpeg" alt="Dorothy Hodgkin根据X射线晶体学制作的青霉素电子密度模型实物照片" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/14-hodgkin-penicillin-model.jpeg" alt="Dorothy Hodgkin根据X射线晶体学制作的青霉素电子密度模型实物照片" loading="lazy" width="1920" height="1590">
   <figcaption>图 15｜Dorothy Hodgkin 团队约 1945 年的青霉素结构模型：多层透明板上的等高线表示电子密度。Edward Abraham 较早提出含 β-内酰胺的正确结构，Hodgkin 与 Barbara Low 等的 X 射线晶体学解决了当时激烈争议。Museum of the History of Science, Oxford，经 <a href="https://commons.wikimedia.org/wiki/File:Model_of_the_Structure_of_Penicillin,_by_Dorothy_Hodgkin,_Oxford,_c.1945.jpeg">Wikimedia Commons</a>，CC BY-SA 3.0。</figcaption>
 </figure>
 
@@ -339,7 +339,7 @@ Park 与 Johnson 1949 年发现，青霉素处理的 *S. aureus* 积累酸溶性
 4. **改变生理状态**：慢生长、生物膜、持留细胞和自溶网络改变造成耐受；MIC 可能不变，杀灭速度却显著下降。
 
 <figure class="technical-figure">
-  <img src="/images/penicillin-history-mechanism/16-mrsa-sem.jpg" alt="耐甲氧西林金黄色葡萄球菌与细胞碎片的彩色扫描电镜图" loading="lazy">
+  <img src="/images/penicillin-history-mechanism/16-mrsa-sem.jpg" alt="耐甲氧西林金黄色葡萄球菌与细胞碎片的彩色扫描电镜图" loading="lazy" width="640" height="402">
   <figcaption>图 16｜耐甲氧西林金黄色葡萄球菌（MRSA，棕色）及细胞碎片的彩色扫描电镜图。甲氧西林本来就是为抵抗葡萄球菌青霉素酶而设计的半合成 β-内酰胺；PBP2a 随后让细菌绕开了这次化学修补，展示了药物创新与进化响应的循环。NIAID/NIH，经 <a href="https://commons.wikimedia.org/wiki/File:Methicillin-resistant_Staphylococcus_aureus_(MRSA)_Bacteria.jpg">Wikimedia Commons</a>；美国政府作品，公有领域。</figcaption>
 </figure>
 

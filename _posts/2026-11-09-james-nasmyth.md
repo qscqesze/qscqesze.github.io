@@ -31,7 +31,7 @@ header:
 这时的他尚不是晚年肖像里那位安居肯特郡、向朋友赠送月球图册的老人。他在英国工业城市之间跑订单，在工场安排人手，给客户画图说明。制造一台机器，只是这些工作中的一部分。
 
 <figure class="technical-figure">
-  <img src="/images/nasmyth-2026-11/portrait.jpg" alt="希尔与亚当森拍摄的纳斯密斯肖像" loading="lazy">
+  <img src="/images/nasmyth-2026-11/portrait.jpg" alt="希尔与亚当森拍摄的纳斯密斯肖像" loading="lazy" width="849" height="1200">
   <figcaption>纳斯密斯，1843—1847年，希尔与亚当森摄影，纸负片盐纸印相。纽约大都会艺术博物馆藏，37.98.2.126，公版。</figcaption>
 </figure>
 
@@ -367,7 +367,7 @@ header:
 哥白尼坑的图版便可让人看出这种追求。坑内中央高地、阶梯般的壁面、四周较小坑穴，都被安排在强烈明暗之中。图下尺度提示读者，它要表现的是巨大地形，却以桌上能够处理的物质做成。未经说明便把这张图标成十九世纪拍下的月球近景，会把最有意思的一层制作史抹掉。
 
 <figure class="technical-figure">
-  <img src="/images/nasmyth-2026-11/copernicus.jpg" alt="1874年《月球》第八图版，哥白尼坑模型的摄影图像" loading="lazy">
+  <img src="/images/nasmyth-2026-11/copernicus.jpg" alt="1874年《月球》第八图版，哥白尼坑模型的摄影图像" loading="lazy" width="600" height="873">
   <figcaption>《月球》1874年版，第VIII图版“哥白尼”。根据观察绘图制成模型后摄影，非直接摄月；纳斯密斯与卡彭特著，公版，扫描源Project Gutenberg。</figcaption>
 </figure>
 
@@ -386,7 +386,7 @@ header:
 但从铁到岩石、从浇包到月球，尺度与物质都变了。某种类比可以帮助提出问题，不能仅凭外观相似就把相同机制确定下来。纳斯密斯对火山成因的信心，部分来自这种熟悉：他知道热物质能冷却、凝固，也见过表层被内部力量破坏，因而倾向于用相近过程解释月面的大批环形坑。
 
 <figure class="technical-figure">
-  <img src="/images/nasmyth-2026-11/hand-apple.jpg" alt="手背与干缩苹果的并列照片" loading="lazy">
+  <img src="/images/nasmyth-2026-11/hand-apple.jpg" alt="手背与干缩苹果的并列照片" loading="lazy" width="800" height="530">
   <figcaption>《月球》1874年版，第II图版。手背与干缩苹果被用于解释收缩和起皱，是作者论证中的类比图；历史解释，公版，扫描源Project Gutenberg。</figcaption>
 </figure>
 
@@ -395,7 +395,7 @@ header:
 他们不满足于说两张图相像，进而提出月壳内部压力使之开裂、熔融物沿裂隙涌出的解释。可是同样放射状的图形可以由不同过程产生，玻璃实验也没有把月球上的成分、重力、热史和撞击条件一起重现。后来对月球的研究将大量环形坑归于撞击，明亮辐射纹主要与抛出的物质有关；照片保留下来，书里的成因解释却不能照旧作为定论。[^61]
 
 <figure class="technical-figure">
-  <img src="/images/nasmyth-2026-11/cracked-globe.jpg" alt="内压破裂后的玻璃球历史照片" loading="lazy">
+  <img src="/images/nasmyth-2026-11/cracked-globe.jpg" alt="内压破裂后的玻璃球历史照片" loading="lazy" width="545" height="671">
   <figcaption>《月球》1874年版，第XIX图版“被内部压力裂开的玻璃球”。用于模拟放射裂纹，非月面照片；公版，扫描源Project Gutenberg。</figcaption>
 </figure>
 

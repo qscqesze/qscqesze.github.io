@@ -27,7 +27,7 @@ related: false
 
 第一次去巴黎，最推荐把塞纳河留给傍晚。坐船看一圈，比急着爬上某个高处更容易理解巴黎：铁塔、桥、河岸、博物馆和教堂沿着水面展开，城市不是一张平面地图，而是一条慢慢移动的时间线。
 
-![塞纳河与远处的埃菲尔铁塔](/images/europe-journey/01-paris-seine-eiffel.jpg){: .travel-photo .travel-photo--landscape width="420" loading="lazy" }
+![塞纳河与远处的埃菲尔铁塔](/images/europe-journey/01-paris-seine-eiffel.jpg){: .travel-photo .travel-photo--landscape width="420" loading="lazy" height="280"}
 *塞纳河把巴黎的桥、博物馆和铁塔串在一起，傍晚看更像一条城市时间线。*
 {: .image-caption}
 
@@ -37,7 +37,7 @@ related: false
 
 巴黎还很推荐把巴黎圣母院、圣礼拜堂和西岱岛放在一起看。圣母院在 2019 年大火后修复，已经重新开放；圣礼拜堂则以 13 世纪的彩色玻璃闻名，官方介绍说那里有 1113 扇玻璃窗。一个是城市记忆，一个是中世纪宗教美学的极致。它们离得很近，却能让你同时看到巴黎的创伤、修复和辉煌。
 
-![卢浮宫玻璃金字塔与庭院](/images/europe-journey/02-paris-louvre.jpg){: .travel-photo .travel-photo--landscape width="420" loading="lazy" }
+![卢浮宫玻璃金字塔与庭院](/images/europe-journey/02-paris-louvre.jpg){: .travel-photo .travel-photo--landscape width="420" loading="lazy" height="315"}
 *卢浮宫从王宫变成公共博物馆，玻璃金字塔像后来者放进旧历史里的一个标点。*
 {: .image-caption}
 
@@ -49,7 +49,7 @@ related: false
 
 瑞士这一段最核心的体验是少女峰。它不是单纯去看雪山，而是去看人类怎么把铁路修进山体。少女峰铁路 1896 年开工，1912 年通车，终点 Jungfraujoch 海拔 3454 米，中间有很长一段穿过艾格峰和僧侣峰内部。坐在车厢里往上走，窗外从草地、瀑布变成岩石、雪和云，感觉像被一台巨大的机器慢慢送进冰雪世界。
 
-![少女峰与瑞士阿尔卑斯雪景](/images/europe-journey/03-jungfrau.jpg){: .travel-photo .travel-photo--landscape width="420" loading="lazy" }
+![少女峰与瑞士阿尔卑斯雪景](/images/europe-journey/03-jungfrau.jpg){: .travel-photo .travel-photo--landscape width="420" loading="lazy" height="316"}
 *少女峰最打动人的地方，不只是雪，而是铁路和隧道把人送到雪线之上的那种工程感。*
 {: .image-caption}
 
@@ -65,7 +65,7 @@ related: false
 
 威尼斯是这条路线里最不像现实城市的一站。火车到 Santa Lucia 一带，走出车站，面前不是马路，而是水。其他城市会先把你交给交通灯、人行道和车流，威尼斯直接把你交给运河。
 
-![威尼斯大运河与里亚托桥](/images/europe-journey/04-venice-rialto.jpg){: .travel-photo .travel-photo--landscape width="420" loading="lazy" }
+![威尼斯大运河与里亚托桥](/images/europe-journey/04-venice-rialto.jpg){: .travel-photo .travel-photo--landscape width="420" loading="lazy" height="300"}
 *大运河不是风景背景，而是威尼斯真正的主街；桥、船、仓库和市场都围着水路展开。*
 {: .image-caption}
 
@@ -83,7 +83,7 @@ related: false
 
 罗马和巴黎、威尼斯都不一样。巴黎把历史整理成大道、博物馆和纪念碑；威尼斯把历史藏进水路；罗马则像没有把历史收拾完。古墙、广场、教堂、喷泉、遗址和现代街道混在一起。你可能刚从地铁口出来，就看见一段两千年前的石头。
 
-![罗马斗兽场外观](/images/europe-journey/05-rome-colosseum.jpg){: .travel-photo .travel-photo--landscape width="420" loading="lazy" }
+![罗马斗兽场外观](/images/europe-journey/05-rome-colosseum.jpg){: .travel-photo .travel-photo--landscape width="420" loading="lazy" height="224"}
 *斗兽场看起来像废墟，但它仍然保留着古罗马把权力变成公共观看的能力。*
 {: .image-caption}
 
@@ -95,7 +95,7 @@ related: false
 
 梵蒂冈则是另一条线。圣彼得广场、大教堂、梵蒂冈博物馆和西斯廷礼拜堂，讲的是宗教、艺术和政治如何纠缠在一起。梵蒂冈博物馆关于西斯廷礼拜堂的介绍里提到，它的名字来自 15 世纪的教皇西斯都四世，旧礼拜堂在 1477 到 1480 年间被修复。后来米开朗基罗的天顶画和《最后的审判》又让这里成为文艺复兴艺术最重要的现场之一。
 
-![梵蒂冈圣彼得大教堂穹顶](/images/europe-journey/06-vatican-dome.jpg){: .travel-photo .travel-photo--landscape width="420" loading="lazy" }
+![梵蒂冈圣彼得大教堂穹顶](/images/europe-journey/06-vatican-dome.jpg){: .travel-photo .travel-photo--landscape width="420" loading="lazy" height="276"}
 *圣彼得大教堂的穹顶把城市尺度、宗教象征和文艺复兴工程压在同一个圆弧里。*
 {: .image-caption}
 

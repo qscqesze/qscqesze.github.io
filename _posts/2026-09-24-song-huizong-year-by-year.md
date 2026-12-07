@@ -26,7 +26,7 @@ header:
 宋徽宗赵佶生于1082年，1100年即位，宣和七年末传位于赵桓，1127年被金人俘走，1135年死于五国城。他的统治留下两组同样重要的史实：书画、礼乐、医学与宫廷收藏的扩张；党禁、额外征敛、对辽战争及首都防御的失败。解释他的一生，需要考察这两组事实如何在同一套皇权运作中相互联系。
 
 <figure class="technical-figure">
-  <a href="/images/song-huizong/01-portrait.jpg"><img src="/images/song-huizong/01-portrait.jpg" alt="宋徽宗坐像，赵佶身着红袍、头戴幞头坐于椅上" loading="eager" style="max-height:720px;width:auto;display:block;margin:auto"></a>
+  <a href="/images/song-huizong/01-portrait.jpg"><img src="/images/song-huizong/01-portrait.jpg" alt="宋徽宗坐像，赵佶身着红袍、头戴幞头坐于椅上" loading="eager" style="max-height:720px;width:auto;display:block;margin:auto" width="1967" height="2624"></a>
   <figcaption>图1｜《宋徽宗坐像》，绢本设色，作者未详，国立故宫博物院藏，文物编号中画000307N000000000。馆方将其解释为表现徽宗早年形貌的帝王肖像；它属于传世宫廷肖像资料，具体制作过程与写生关系仍须另行考证。<a href="https://digitalarchive.npm.gov.tw/Collection/Detail/1869?dep=P">馆藏记录</a>；图像取自<a href="https://commons.wikimedia.org/wiki/File:Huizong.jpg">Wikimedia Commons</a>，标注为公有领域复制图。</figcaption>
 </figure>
 
@@ -115,7 +115,7 @@ header:
 上海博物馆藏《楷书千字文》作于这一年，卷末明书受赐者童贯。它把徽宗书法与近臣关系留在同一件原物上：童贯既参与宫廷文化物品的搜访，又日益获得军事职权。[^qianzi]
 
 <figure class="technical-figure">
-  <a href="/images/song-huizong/02-thousand-character-classic.jpg"><img src="/images/song-huizong/02-thousand-character-classic.jpg" alt="赵佶1104年楷书千字文长卷，卷末有赐童贯款" loading="lazy"></a>
+  <a href="/images/song-huizong/02-thousand-character-classic.jpg"><img src="/images/song-huizong/02-thousand-character-classic.jpg" alt="赵佶1104年楷书千字文长卷，卷末有赐童贯款" loading="lazy" width="3840" height="368"></a>
   <figcaption>图2｜赵佶《楷书千字文》卷，崇宁三年（1104），上海博物馆藏。长卷可点击放大，右起阅读，左端为赐童贯款。<a href="https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000521">馆藏说明</a>；<a href="https://commons.wikimedia.org/wiki/File:赵佶_楷书千字文卷.jpg">图像来源及公有领域标识</a>。</figcaption>
 </figure>
 
@@ -200,7 +200,7 @@ header:
 这些活动把官制、礼制、宫殿、祥瑞联系起来。徽宗期望通过可见的仪物、可听的音乐、可读的御文，建立一套以自身为中心的秩序。它既推动艺术生产，也使对政治现实的认识容易受庆瑞叙述支配。
 
 <figure class="technical-figure">
-  <a href="/images/song-huizong/03-auspicious-cranes.jpg"><img src="/images/song-huizong/03-auspicious-cranes.jpg" alt="瑞鹤图完整长卷，右侧群鹤飞于宫门上空，左侧为宋徽宗题记和诗" loading="lazy"></a>
+  <a href="/images/song-huizong/03-auspicious-cranes.jpg"><img src="/images/song-huizong/03-auspicious-cranes.jpg" alt="瑞鹤图完整长卷，右侧群鹤飞于宫门上空，左侧为宋徽宗题记和诗" loading="lazy" width="3840" height="781"></a>
   <figcaption>图3｜《瑞鹤图》卷，题记纪年1112，辽宁省博物馆藏。右为绘画，左为瘦金书题记、诗及署款。图片保留题字，便于核读作品自身的主张。<a href="https://commons.wikimedia.org/wiki/File:Songhuizong5.jpg">图像来源及公有领域标识</a>。作品署“御制御画并书”，此为原件的作者声明；徽宗名下绘画的制作分工与鉴定问题须逐件讨论。</figcaption>
 </figure>
 
@@ -463,7 +463,7 @@ header:
 绘画的作者归属更复杂。皇帝本人作画、参与构思、题诗署款，以及画院画家承担制作，是不同层次的创作活动。《听琴图》既有徽宗题字、署押，也有蔡京题诗；究竟为亲笔、御题院画还是涉及更多分工，现代鉴定家有不同意见。评价时应逐件说明，避免将所有御题作品合算为他的个人产量。[^tingqin]
 
 <figure class="technical-figure">
-  <a href="/images/song-huizong/04-listening-to-qin.png"><img src="/images/song-huizong/04-listening-to-qin.png" alt="传赵佶听琴图轴，松下人物抚琴，画上有蔡京题诗和徽宗题字" loading="lazy" style="max-height:800px;width:auto;display:block;margin:auto"></a>
+  <a href="/images/song-huizong/04-listening-to-qin.png"><img src="/images/song-huizong/04-listening-to-qin.png" alt="传赵佶听琴图轴，松下人物抚琴，画上有蔡京题诗和徽宗题字" loading="lazy" style="max-height:800px;width:auto;display:block;margin:auto" width="960" height="2551"></a>
   <figcaption>图4｜《听琴图》轴，北宋，故宫博物院藏，文物号故00005873。徽宗题字与画作的笔墨作者归属须区分；抚琴者是否即徽宗，也属于解释而非已经确认的写生身份。<a href="https://digicol.dpm.org.cn/cultural/detail?id=7ee196ae6e4d4a1e81f9fb46731ba009&amp;page=1&amp;source=1">馆藏记录</a>；<a href="https://commons.wikimedia.org/wiki/File:赵佶听琴图轴.png">图像来源及授权记录</a>。</figcaption>
 </figure>
 

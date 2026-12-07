@@ -17,7 +17,7 @@ header:
 > **证据范围与适用人群：**本文主要讨论成人代谢功能障碍相关脂肪性肝病（metabolic dysfunction-associated steatotic liver disease，MASLD），证据检索截至 **2026 年 7 月 16 日**。儿童、妊娠、肝移植后及罕见遗传性脂肪性肝病需要另外的专科路径。本文用于学术教育，不能代替对具体患者的诊断、处方或随访。
 
 <figure>
-  <img src="/images/masld-review/masld-liver-spectrum.png" alt="从健康肝组织到脂肪变、脂肪性肝炎和早期纤维化的医学概念图" loading="eager">
+  <img src="/images/masld-review/masld-liver-spectrum.png" alt="从健康肝组织到脂肪变、脂肪性肝炎和早期纤维化的医学概念图" loading="eager" width="1672" height="941">
   <figcaption>图 1｜脂肪性肝病的组织学连续谱。原创医学概念图，用于解释病理过程；不是患者影像或组织切片。</figcaption>
 </figure>
 
@@ -75,7 +75,7 @@ header:
 ## 二、从脂肪变到肝硬化：病理活动与纤维化是两条相关但不同的轴
 
 <figure>
-  <img src="/images/masld-review/disease-spectrum.svg" alt="MASLD 从单纯脂肪变、MASH、F1 到 F3 纤维化进展至 F4 肝硬化的疾病谱示意图" loading="lazy">
+  <img src="/images/masld-review/disease-spectrum.svg" alt="MASLD 从单纯脂肪变、MASH、F1 到 F3 纤维化进展至 F4 肝硬化的疾病谱示意图" loading="lazy" width="1600" height="760">
   <figcaption>图 2｜MASLD 是可进展、可稳定、也可部分回退的疾病谱。“脂肪多”不等于“肝损伤重”；纤维化分期对预后更关键。</figcaption>
 </figure>
 
@@ -112,7 +112,7 @@ MASH 是组织学诊断。中国 2024 指南将其表述为至少 5% 大泡性�
 ## 四、前因后果：从能量过剩到脂毒性、炎症与纤维化
 
 <figure>
-  <img src="/images/masld-review/pathogenesis.svg" alt="从能量过剩、脂肪组织胰岛素抵抗和遗传易感，到肝脂肪蓄积、脂毒性、炎症及纤维化的机制图" loading="lazy">
+  <img src="/images/masld-review/pathogenesis.svg" alt="从能量过剩、脂肪组织胰岛素抵抗和遗传易感，到肝脂肪蓄积、脂毒性、炎症及纤维化的机制图" loading="lazy" width="1600" height="1040">
   <figcaption>图 3｜MASLD/MASH 的机制整合。箭头表示主要因果方向，并非唯一通路；疾病由多重驱动和修饰因素共同塑造。</figcaption>
 </figure>
 
@@ -168,7 +168,7 @@ PNPLA3、TM6SF2、MBOAT7、GCKR 和 HSD17B13 等遗传变异会改变脂滴重�
 ## 六、诊断路径：先确认表型与病因，再分层纤维化
 
 <figure>
-  <img src="/images/masld-review/clinical-algorithm.svg" alt="以 FIB-4 和 VCTE 为核心的成人 MASLD 进展期纤维化临床分层算法" loading="lazy">
+  <img src="/images/masld-review/clinical-algorithm.svg" alt="以 FIB-4 和 VCTE 为核心的成人 MASLD 进展期纤维化临床分层算法" loading="lazy" width="1600" height="1120">
   <figcaption>图 4｜成人、非妊娠场景的简化分层路径。阈值须结合年龄、急性炎症、设备、当地指南和前验概率解释；不能脱离临床背景机械套用。</figcaption>
 </figure>
 

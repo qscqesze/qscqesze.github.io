@@ -24,7 +24,7 @@ header:
 > **史料与图片说明：**本文所说的“蒋介石日记”，包括现存手稿原本、由他命人照原本格式誊录并亲自校订的抄本，以及已经出版的校订本；三者并不总能互相替代。日记原本于 2006 年起在斯坦福大学胡佛研究所分批开放，2023 年运返台湾，由国史馆整理；自 **2026 年 1 月 1 日**起，已经数字化的《蒋中正日记》影像可在线免费阅览、下载。本文引文尽量核到原本或可信的学术转引，原文没有标点处沿用整理者标点；无法确认的网传“名句”不采用。文中共 **11 张真实图片**，没有 AI 生成图；其中一张为国史馆日记原件扫描，其余为当时历史照片，图注附来源与授权。资料核查截至 2026 年 8 月 31 日。[^archive]
 
 <figure class="technical-figure">
-  <img src="/images/chiang-kai-shek-diaries/01-chiang-1943-portrait.jpg" alt="1943年身着大礼服的蒋介石官方肖像" loading="eager">
+  <img src="/images/chiang-kai-shek-diaries/01-chiang-1943-portrait.jpg" alt="1943年身着大礼服的蒋介石官方肖像" loading="eager" width="1920" height="2541">
   <figcaption>图 1｜1943 年的蒋介石官方肖像：勋章、绶带、礼服、佩剑，把一个政治人物压缩成了国家权力的符号。日记的价值恰在于拆开这张照片，让人看见礼服里面那个会发怒、失眠、害怕、得意、好色、祷告，也会替自己辩护的人。原照经 <a href="https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -88,7 +88,7 @@ header:
 真正改变公共阅读条件的是 2026 年。蒋介石去世满五十年后，相关著作财产权届满，国史馆宣布：自 2026 年 1 月 1 日起，已经完成整编和数字化的《蒋中正日记》图档可以免费在线阅览和下载。历史研究当然不会因此变得容易，至少“原页长什么样”不再只属于少数进入档案馆的人。[^open]
 
 <figure class="technical-figure">
-  <img src="/images/chiang-kai-shek-diaries/02-diary-1947-feb28-reflection.jpg" alt="蒋介石1947年2月25日至3月1日星期反省录原件" loading="lazy">
+  <img src="/images/chiang-kai-shek-diaries/02-diary-1947-feb28-reflection.jpg" alt="蒋介石1947年2月25日至3月1日星期反省录原件" loading="lazy" width="734" height="1086">
   <figcaption>图 2｜1947 年 2 月 25 日至 3 月 1 日“上星期反省录”原件，右侧题为“问题仍须忧虑而未能解决者”。页面能看出印刷栏位、正文、页边补记和不同笔画密度。其间把二二八事件理解为台湾群众反对纸烟专卖，继而“仇杀内地各省在台之同胞”；这既是决策者收到的信息，也是他的观察框架。典藏号 002-150101-00037-085，<a href="https://www.drnh.gov.tw/p/405-1003-16256,c152.php?Lang=zh-tw">国史馆</a>，政府资料开放使用。</figcaption>
 </figure>
 
@@ -233,7 +233,7 @@ header:
 1927 年 12 月 1 日，蒋介石与宋美龄在上海结婚。这桩婚姻当然有政治和社会资本：宋家与孔家的人脉、财力、英语能力和国际联系，给正在争夺全国领袖地位的蒋介石带来巨大帮助。日记却从未认真讨论这层动机。若只读他的文字，会看见追求、思念、家庭温暖和基督教影响，很难看见联姻的结构收益。这正是日记“真”与“不全”的典型。
 
 <figure class="technical-figure">
-  <img src="/images/chiang-kai-shek-diaries/04-chiang-soong-wedding-1927.jpg" alt="1927年12月1日蒋介石与宋美龄结婚照" loading="lazy">
+  <img src="/images/chiang-kai-shek-diaries/04-chiang-soong-wedding-1927.jpg" alt="1927年12月1日蒋介石与宋美龄结婚照" loading="lazy" width="600" height="784">
   <figcaption>图 3｜1927 年 12 月 1 日，蒋介石与宋美龄在上海举行婚礼。把它只称为爱情或只称为政治交易都太简单：宋家的社会资本真实存在，两人后来形成的感情与政治伙伴关系也同样真实。摄影者不详，经 <a href="https://commons.wikimedia.org/wiki/File:1927_Chiang_Soong_wedding_photo1.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -326,7 +326,7 @@ header:
 1924 年，蒋介石任黄埔军校校长。周恩来后来担任政治部主任，苏联顾问参与建校，国共两党人在同一机构工作。几年后互相厮杀的人，此时站在同一张照片里。
 
 <figure class="technical-figure">
-  <img src="/images/chiang-kai-shek-diaries/03-whampoa-chiang-zhou.jpg" alt="黄埔军校时期蒋介石、周恩来与学员合影" loading="lazy">
+  <img src="/images/chiang-kai-shek-diaries/03-whampoa-chiang-zhou.jpg" alt="黄埔军校时期蒋介石、周恩来与学员合影" loading="lazy" width="640" height="1137">
   <figcaption>图 4｜约 1924 年，黄埔军校时期的蒋介石、周恩来与学员。黄埔既是国共合作的产物，也是蒋介石此后权力网络的核心：校长—学生关系把政治认同、军队组织和个人忠诚叠在一起。摄影者不详，经 <a href="https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_and_Zhou_Enlai_with_cadets_at_Whampoa_Military_Academy.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -427,7 +427,7 @@ header:
 1936 年 12 月 12 日凌晨，张学良、杨虎城发动兵谏。蒋介石听见枪声，从临潼华清池住处逃向骊山，仓促间摔伤，躲在山石间，最后被东北军士兵发现。一个刚接受全国祝寿、自觉站上“绝顶阶梯”的领袖，转眼被自己的将领拘押。这种落差足以解释他为什么把此事称作“奇耻”。
 
 <figure class="technical-figure">
-  <img src="/images/chiang-kai-shek-diaries/05-after-xian-incident-1936.jpg" alt="西安事变结束后蒋介石与宋美龄等人抵达南京" loading="lazy">
+  <img src="/images/chiang-kai-shek-diaries/05-after-xian-incident-1936.jpg" alt="西安事变结束后蒋介石与宋美龄等人抵达南京" loading="lazy" width="900" height="568">
   <figcaption>图 5｜1936 年 12 月 26 日，西安事变结束后，蒋介石与宋美龄等人回到南京。画面中央背向镜头者为蒋，左侧戴帽者为宋美龄。照片记录的是“平安归来”的公开时刻；日记保存的则是被扣期间的屈辱、恐惧、宗教信念和夫妻重逢。摄影者不详，经 <a href="https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_after_Xi%27an_incident.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -498,7 +498,7 @@ header:
 两条之间隔了两年，怨气的对象已由含混的“同盟互助”具体化为美国对国共关系和中国军队指挥权的要求。要注意，史迪威那句著名的“花生米”出自**史迪威自己的日记**；若把两人的狠话混在一起，读者会连谁在骂谁都分不清。[^stilwell]
 
 <figure class="technical-figure">
-  <img src="/images/chiang-kai-shek-diaries/06-chiang-soong-stilwell-1942.jpg" alt="1942年缅甸眉苗的蒋介石、宋美龄与史迪威" loading="lazy">
+  <img src="/images/chiang-kai-shek-diaries/06-chiang-soong-stilwell-1942.jpg" alt="1942年缅甸眉苗的蒋介石、宋美龄与史迪威" loading="lazy" width="1920" height="1463">
   <figcaption>图 6｜1942 年 4 月 19 日，缅甸眉苗。前排左起为宋美龄、蒋介石与史迪威。合影看起来是标准盟友阵容，双方日记却充满轻蔑和愤怒。摄影：Fred L. Eldridge，美国国防部；NARA 531135，经 <a href="https://commons.wikimedia.org/wiki/File:Chiang_Kai_Shek_and_wife_with_Lieutenant_General_Stilwell.jpg">Wikimedia Commons</a>，美国联邦政府作品，公有领域。</figcaption>
 </figure>
 
@@ -511,7 +511,7 @@ header:
 1943 年 11 月，蒋介石与宋美龄赴开罗，同罗斯福、丘吉尔会谈。照片中，中国领袖与美英领袖并排而坐；《开罗宣言》涉及日本侵占中国领土的归还。这是近代中国长期受列强支配后极具象征意义的时刻，也是蒋介石政治生涯真正的高峰。
 
 <figure class="technical-figure">
-  <img src="/images/chiang-kai-shek-diaries/07-cairo-conference-1943.jpg" alt="1943年开罗会议上的蒋介石、罗斯福与丘吉尔" loading="lazy">
+  <img src="/images/chiang-kai-shek-diaries/07-cairo-conference-1943.jpg" alt="1943年开罗会议上的蒋介石、罗斯福与丘吉尔" loading="lazy" width="1920" height="1485">
   <figcaption>图 7｜1943 年 11 月 25 日，开罗会议。左起蒋介石、罗斯福、丘吉尔。中国的国际地位提升不是一张照片凭空创造的，它以长期抗战和巨大牺牲为基础；照片也容易掩盖同盟内部真实的权力差距。美国国家档案馆 NAID 196609，经 <a href="https://commons.wikimedia.org/wiki/File:Cairo_conference.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -538,7 +538,7 @@ header:
 当天，他又着手电邀毛泽东到重庆共商大计。邀请既回应国内外和平压力，也有政治计算：如果毛不来，可以指责共产党拒绝和平；如果来，则尝试在中央框架内谈判、争取时间接收沦陷区。共产党同样把谈判视为政治与军事斗争的一部分。双方都说和平，也都没有放弃战争准备。
 
 <figure class="technical-figure">
-  <img src="/images/chiang-kai-shek-diaries/08-mao-chiang-chongqing-1945.jpg" alt="1945年重庆谈判期间毛泽东与蒋介石举杯" loading="lazy">
+  <img src="/images/chiang-kai-shek-diaries/08-mao-chiang-chongqing-1945.jpg" alt="1945年重庆谈判期间毛泽东与蒋介石举杯" loading="lazy" width="1920" height="1385">
   <figcaption>图 8｜1945 年 9 月重庆谈判期间，毛泽东与蒋介石举杯。照片常被用于表现短暂和平希望；两边内部文件和日记显示，双方都在谈，也都把最坏情况当作现实准备。原照为 Bettmann Archive 历史照片，经 <a href="https://commons.wikimedia.org/wiki/File:1945_Mao_and_Chiang.jpg">Wikimedia Commons</a>，按中国旧摄影作品规则标示为公有领域。</figcaption>
 </figure>
 
@@ -599,7 +599,7 @@ header:
 1947 年《中华民国宪法》施行，1948 年国民大会选举蒋介石为行宪后第一任总统。从制度时间表看，这是从训政进入宪政的重要一步。选举中也并非毫无竞争，居正获相当票数；副总统选举里，蒋偏好的孙科输给李宗仁，说明国民党内仍有派系与程序空间。
 
 <figure class="technical-figure">
-  <img src="/images/chiang-kai-shek-diaries/09-chiang-voting-1948.jpg" alt="1948年国民大会期间蒋介石投票" loading="lazy">
+  <img src="/images/chiang-kai-shek-diaries/09-chiang-voting-1948.jpg" alt="1948年国民大会期间蒋介石投票" loading="lazy" width="1920" height="1526">
   <figcaption>图 9｜1948 年国民大会期间，蒋介石以代表身份投票。纸面上的宪政程序真实存在，却与动员戡乱、新闻控制、内战和党国优势同时存在；不能因战争而说宪法毫无意义，也不能因有投票便称权力已受充分制约。照片出自《国民大会实录》，经 <a href="https://commons.wikimedia.org/wiki/File:Jiangvote.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -612,7 +612,7 @@ header:
 1949 年 1 月，蒋介石宣布下野，回到浙江奉化，名义上由李宗仁代总统主持和谈，实际仍通过党、军、财政和人事影响局势。这个状态也体现他的矛盾：他知道自己的存在妨碍谈判，又不相信别人能替他守住政权；愿意退到幕后，却不愿真正交权。
 
 <figure class="technical-figure">
-  <img src="/images/chiang-kai-shek-diaries/10-chiang-father-son-1949.jpg" alt="1949年奉化的蒋介石与蒋经国" loading="lazy">
+  <img src="/images/chiang-kai-shek-diaries/10-chiang-father-son-1949.jpg" alt="1949年奉化的蒋介石与蒋经国" loading="lazy" width="550" height="401">
   <figcaption>图 10｜1949 年，奉化溪口的蒋介石与蒋经国。大陆政权崩溃之际，父子在故乡一起整理撤退资源、军政人事与台湾布局。照片由中华民国政府拍摄，经 <a href="https://commons.wikimedia.org/wiki/File:Jan_1949_Chiang_father_and_son_in_Fenghua.jpg">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -703,7 +703,7 @@ header:
 与此同时，他没有放弃儒家修身、祖先祭祀和民族正统。晚年国家典礼中，他仍以领袖身份主持遥祭、祭陵和纪念仪式。基督徒蒋介石、读王阳明的蒋介石、祭祖的蒋介石，并非三个互相排斥的人；他把它们组合成一套个人政治神学：上帝赋予使命，中华传统提供伦理，国民革命完成历史。
 
 <figure class="technical-figure">
-  <img src="/images/chiang-kai-shek-diaries/11-chiang-worship-rite-1971.jpg" alt="1971年蒋介石主持祭祀典礼" loading="lazy">
+  <img src="/images/chiang-kai-shek-diaries/11-chiang-worship-rite-1971.jpg" alt="1971年蒋介石主持祭祀典礼" loading="lazy" width="400" height="300">
   <figcaption>图 11｜1971 年，蒋介石主持祭祀典礼。晚年的他同时是基督徒、儒家式修身者和中华民国正统的象征承担者；三种身份在其日记与政治仪式中相互支撑。中华民国国防部后备指挥部资料，经 <a href="https://commons.wikimedia.org/wiki/File:President_Chiang_Kai-Shek_presided_over_the_1971_Worship_Rite.jpg">Wikimedia Commons</a>，政府网站资料开放授权。</figcaption>
 </figure>
 

@@ -41,7 +41,7 @@ translate: false
 
 ## 二、选择北岸，也就选择了穿过浅滩
 
-![塔拉瓦环礁历史地图，标示贝蒂奥、拜里基与布阿里基](/assets/images/tarawa/map-2.jpg)
+![塔拉瓦环礁历史地图，标示贝蒂奥、拜里基与布阿里基](/assets/images/tarawa/map-2.jpg){: width="800" height="1074"}
 
 *图1：美国陆战队官方战史《Central Pacific Drive》地图2，1943年11月塔拉瓦环礁。沿用原图比例尺，单位为码；Betio为贝蒂奥，Bairiki为拜里基，Buariki为布阿里基。[原图](https://www.ibiblio.org/hyperwar/USMC/III/maps/USMC-III-2.jpg)。美国政府战史图版，公共领域。*
 
@@ -215,7 +215,7 @@ translate: false
 
 ## 七、22日：完整营向东推进，我终于登上贝蒂奥
 
-![贝蒂奥11月21日与22日傍晚的美军位置对照图](/assets/images/tarawa/map-3.jpg)
+![贝蒂奥11月21日与22日傍晚的美军位置对照图](/assets/images/tarawa/map-3.jpg){: width="800" height="598"}
 
 *图2：同书地图3，21日与22日18时位置对照；短线齿状边界表示21日，圆点边界表示22日。原图带英尺比例尺，中央长码头在上方，岛西端在左侧。[原图](https://www.ibiblio.org/hyperwar/USMC/III/maps/USMC-III-3.jpg)。美国政府战史图版，公共领域。*
 

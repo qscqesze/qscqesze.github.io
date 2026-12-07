@@ -25,7 +25,7 @@ header:
 > **资料与图片说明：**本文说的“美国运动员制度”，主要指美国田径运动员从青少年阶段到成年精英赛场的培养、参赛、国家队选拔、收入与退役机制。美国各项目的国家单项协会都有自己的选拔细则，田径内部的个人项目、接力和马拉松也不完全相同，不能拿一套规则机械套用。文中所有制度信息均核对 USATF、USOPC、USADA、NCAA、NFHS 与 World Athletics 的公开文件；涉及具体成绩和选拔结果，以 2024 巴黎奥运周期为例。**6 张配图都是真实赛事或校园体育照片，没有使用 AI 生成图**，来源和授权逐张标明。资料核查截至 **2026 年 9 月 3 日**。
 
 <figure class="technical-figure">
-  <img src="/images/american-athlete-system/2024-us-olympic-trials-sprint.jpg" alt="2024年美国奥运田径选拔赛男子短跑比赛，诺亚·莱尔斯等运动员正在冲刺" loading="eager">
+  <img src="/images/american-athlete-system/2024-us-olympic-trials-sprint.jpg" alt="2024年美国奥运田径选拔赛男子短跑比赛，诺亚·莱尔斯等运动员正在冲刺" loading="eager" width="1280" height="853">
   <figcaption>图 1｜2024 年美国奥运田径选拔赛男子短跑赛场，画面中包括身穿红色比赛服的诺亚·莱尔斯（Noah Lyles）以及肯尼·贝德纳雷克等人。蓝色围挡上的“U.S. Olympic Team Trials”说明了这场比赛的性质：它不是一场普通全国锦标赛，而是美国田径奥运名单最重要的现场考试。照片：<a href="https://commons.wikimedia.org/wiki/File:2024_United_States_Olympic_trials_(track_and_field)_(53812892467).jpg">jenaragon94 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>。</figcaption>
 </figure>
 
@@ -80,7 +80,7 @@ USOPC 自称是美国唯一不接受传统联邦拨款的国家奥委会之一�
 这条路的好处是入口分散：一个地方教练、一场周末比赛就能让孩子开始。代价也很现实。会费、钉鞋、跨州交通、酒店和家长时间往往由家庭承担，资源丰富的郊区俱乐部与偏远地区之间差距明显。
 
 <figure class="technical-figure">
-  <img src="/images/american-athlete-system/high-school-track-long-jump.jpg" alt="美国高中田径比赛中的女子跳远选手" loading="lazy">
+  <img src="/images/american-athlete-system/high-school-track-long-jump.jpg" alt="美国高中田径比赛中的女子跳远选手" loading="lazy" width="604" height="402">
   <figcaption>图 2｜美国高中田径比赛中的跳远项目。对大多数运动员来说，最常见的起点不是国家训练中心，而是校队：放学训练、周中双边赛、周末邀请赛，再到地区或州锦标赛。照片：<a href="https://commons.wikimedia.org/wiki/File:Track08.jpg">Bcorson / Wikimedia Commons</a>，作者释入公有领域。</figcaption>
 </figure>
 
@@ -101,7 +101,7 @@ USOPC 自称是美国唯一不接受传统联邦拨款的国家奥委会之一�
 不过，NCAA 不是代表美国参赛的必经路。诺亚·莱尔斯 2016 年高中毕业后没有进入大学校队，而是直接和 Adidas 签约成为职业运动员；Sydney McLaughlin-Levrone 选择了肯塔基大学，只跑了一个 NCAA 赛季便转为职业选手；也有人读完四年，甚至换学校、读研究生后才进入职业训练组。[^routes]
 
 <figure class="technical-figure">
-  <img src="/images/american-athlete-system/rai-benjamin-2018-ncaa.jpg" alt="2018年NCAA田径锦标赛中身穿南加州大学队服的莱·本杰明" loading="lazy">
+  <img src="/images/american-athlete-system/rai-benjamin-2018-ncaa.jpg" alt="2018年NCAA田径锦标赛中身穿南加州大学队服的莱·本杰明" loading="lazy" width="1280" height="1828">
   <figcaption>图 3｜2018 年 NCAA 室外田径锦标赛，身穿南加州大学队服的 400 米栏运动员莱·本杰明（Rai Benjamin）。他在那届比赛跑出 47 秒 02 的大学纪录，之后进入职业赛场。大学队服、品牌队服和美国队服，是三种不同身份。照片：<a href="https://commons.wikimedia.org/wiki/File:2018_NCAA_Division_I_Outdoor_Track_and_Field_Championships_(28886958248).jpg">jenaragon94 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>。</figcaption>
 </figure>
 
@@ -142,7 +142,7 @@ USOPC 自称是美国唯一不接受传统联邦拨款的国家奥委会之一�
 美国把决定权尽量放在赛场上，好处是透明。教练个人偏好、媒体名气和往届冠军很难取代终点顺序。坏处也同样明显：感冒、伤病、抢跑或一次碰撞，可能把四年准备全部结束。Athing Mu 的那一跤不是制度故障；在现行规则里，那正是制度本身愿意承担的残酷结果。
 
 <figure class="technical-figure">
-  <img src="/images/american-athlete-system/athing-mu-2019.jpg" alt="2019年美国室内田径锦标赛上的阿辛·穆" loading="lazy">
+  <img src="/images/american-athlete-system/athing-mu-2019.jpg" alt="2019年美国室内田径锦标赛上的阿辛·穆" loading="lazy" width="904" height="1050">
   <figcaption>图 4｜2019 年的 Athing Mu，当时还未满十七岁。她后来成为东京奥运会女子 800 米冠军，却在 2024 年美国奥运选拔赛决赛摔倒、排名第九，未能参加巴黎奥运会。照片：<a href="https://commons.wikimedia.org/wiki/File:Athing_Mu_(USA)_2019.jpg">jenaragon94 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>。</figcaption>
 </figure>
 
@@ -192,7 +192,7 @@ Quincy Wilson 的经历把这条例外讲得很清楚。
 2024 年 USOPC 的财务数据可以帮助理解规模：当年与运动员竞技表现相关的投入为 2.34 亿美元，其中向运动员和单项协会发放的资助约 1.39 亿美元；直接津贴约 1700 万美元，覆盖 1436 名运动员；医疗福利约 1700 万美元，覆盖 1429 名运动员。钱不少，但它分布在几十个奥运与残奥项目、训练中心、科学支持、单项协会和上千名运动员之间，不能简单除成一份“国家队年薪”。[^funding]
 
 <figure class="technical-figure">
-  <img src="/images/american-athlete-system/sydney-mclaughlin-levrone-paris-2024.jpg" alt="悉尼·麦克劳克林-莱弗隆在巴黎奥运会夺冠后身披美国国旗庆祝" loading="lazy">
+  <img src="/images/american-athlete-system/sydney-mclaughlin-levrone-paris-2024.jpg" alt="悉尼·麦克劳克林-莱弗隆在巴黎奥运会夺冠后身披美国国旗庆祝" loading="lazy" width="1280" height="960">
   <figcaption>图 5｜巴黎奥运会女子 400 米栏决赛后，Sydney McLaughlin-Levrone 身披国旗庆祝。她以 50 秒 37 打破世界纪录并夺冠。她曾在肯塔基大学参加 NCAA，完成一个大学赛季后转职业；奥运会上的美国队身份，只是其全年职业生涯的一部分。照片：<a href="https://commons.wikimedia.org/wiki/File:Sydney_McLaughlin-Levrone_Paris_2024.jpg">LeeMNichols / Wikimedia Commons</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>。</figcaption>
 </figure>
 
@@ -258,7 +258,7 @@ USOPC 近年提供的支持更像一组过渡工具：符合条件的 Team USA �
 参加多届可以逐届累积。它很重要，却仍不等于一份马上发到手的“国家队退休金”：保障有资格条件，领取时间被推迟，也不是对历史上所有美国奥运选手追溯补发。对未来参加 2028 洛杉矶奥运会的田径运动员来说，这会成为新的安全垫；对 2022 年以前已经结束奥运生涯的人，则不能倒推适用。[^stevens]
 
 <figure class="technical-figure">
-  <img src="/images/american-athlete-system/allyson-felix-2021.jpg" alt="阿利森·菲利克斯在2021年美国奥运田径选拔赛女子400米比赛中" loading="lazy">
+  <img src="/images/american-athlete-system/allyson-felix-2021.jpg" alt="阿利森·菲利克斯在2021年美国奥运田径选拔赛女子400米比赛中" loading="lazy" width="1280" height="1920">
   <figcaption>图 6｜2021 年比赛中的 Allyson Felix。2022 年，她提前宣布那将是自己的最后一个赛季，在美国锦标赛女子 400 米获得第六，随后先以混合 4×400 米接力成员身份在世锦赛拿到铜牌，又被临时召回参加女子 4×400 米预赛，最终随队取得金牌。她的退役是本人规划的一段职业转向，不是协会把她“安置”到另一个岗位。照片：<a href="https://commons.wikimedia.org/wiki/File:Allyson_Felix_(51919408315).jpg">jenaragon94 / Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>。</figcaption>
 </figure>
 

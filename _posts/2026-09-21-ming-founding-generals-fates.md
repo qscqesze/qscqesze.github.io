@@ -31,7 +31,7 @@ header:
 真正值得追问的，是一套曾经以出生入死、共享富贵维系的君臣关系，为何在胜利之后变成高度不安全的政治关系；以及在这种关系中，怎样同时承认将领的功绩、追究他们的暴行，并审查朝廷对他们的罪名。
 
 <figure class="technical-figure">
-  <img src="/images/ming-founders/02-xu-da-scenic.jpg" alt="南京徐达墓现存石刻，前景为龟趺，后方可见石马与树木" loading="eager">
+  <img src="/images/ming-founders/02-xu-da-scenic.jpg" alt="南京徐达墓现存石刻，前景为龟趺，后方可见石马与树木" loading="eager" width="1280" height="853">
   <figcaption>图 1｜南京徐达墓实景。墓葬、神道与诏敕所构成的纪念秩序，是功臣政治的一部分：皇帝既授予荣誉，也掌握取消荣誉的权力。摄影：xiquinhosilva，2024 年；<a href="https://commons.wikimedia.org/wiki/File:Tomb_of_Xu_Da_-_54418763819.jpg">原图与授权</a>，<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>。照片展示现存墓区，不据此推断每一处建筑均为洪武原状。</figcaption>
 </figure>
 
@@ -191,7 +191,7 @@ John D. Langlois 对洪武统治的研究，在公开可读的导论中强调了
 **评价：常遇春是卓越的进攻型将领，同时负有严重杀降责任；常茂属于承受高额政治遗产、但可见军政表现不足以匹配其爵位的人物。两人必须分别评价。**
 
 <figure class="technical-figure">
-  <img src="/images/ming-founders/03-chang-yuchun-armour.jpg" alt="南京常遇春墓神道武将石像背部的铠甲雕刻细节" loading="lazy">
+  <img src="/images/ming-founders/03-chang-yuchun-armour.jpg" alt="南京常遇春墓神道武将石像背部的铠甲雕刻细节" loading="lazy" width="1920" height="1440">
   <figcaption>图 2｜常遇春墓神道武将石像的背甲细节。这是仪仗石刻，不是常遇春本人所穿铠甲的实物，更不是其战场照片。摄影：猫猫的日记本，2013 年；<a href="https://commons.wikimedia.org/wiki/File:Tomb_of_Chang_Yuchun_23_2013-05.jpg">原图与授权</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>。</figcaption>
 </figure>
 
@@ -206,7 +206,7 @@ John D. Langlois 对洪武统治的研究，在公开可读的导论中强调了
 **评价：李文忠兼有勇略、组织能力和一定的人道约束，属于优秀的方面统帅；他也体现了宗亲身份的双面性——它能提供晋升和保护，却不能消除进谏的风险，更不能阻止皇权将一个人的病亡变成其他家庭的灾难。**
 
 <figure class="technical-figure">
-  <img src="/images/ming-founders/04-li-wenzhong-spirit-way.jpg" alt="南京李文忠墓神道，石望柱与石马等造像分列两侧" loading="lazy">
+  <img src="/images/ming-founders/04-li-wenzhong-spirit-way.jpg" alt="南京李文忠墓神道，石望柱与石马等造像分列两侧" loading="lazy" width="1920" height="1440">
   <figcaption>图 3｜李文忠墓神道实景。纪念设施可用于研究荣典与墓葬制度；它们不能单独证明传记中的全部性格评价。摄影：猫猫的日记本，2013 年；<a href="https://commons.wikimedia.org/wiki/File:Tomb_of_Li_Wenzhong_10_2013-05.JPG">原图与授权</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>。</figcaption>
 </figure>
 
@@ -263,7 +263,7 @@ John D. Langlois 对洪武统治的研究，在公开可读的导论中强调了
 **评价：汤和是功劳与能力相称的重要统帅和防务组织者，晚年政治判断出色；他并非军事无能才得以存活，也非唯一寿终的功臣。他的安全是一组条件共同作用的结果。**
 
 <figure class="technical-figure">
-  <img src="/images/ming-founders/05-tang-he-stele.jpg" alt="安徽蚌埠汤和墓前龟趺石碑现状，碑身可见裂缝与修缮痕迹" loading="lazy" style="max-height:760px;width:auto;max-width:100%;display:block;margin:auto;">
+  <img src="/images/ming-founders/05-tang-he-stele.jpg" alt="安徽蚌埠汤和墓前龟趺石碑现状，碑身可见裂缝与修缮痕迹" loading="lazy" style="max-height:760px;width:auto;max-width:100%;display:block;margin:auto;" width="1920" height="3413">
   <figcaption>图 4｜汤和墓前石碑实景。现状中的裂缝、修缮和周边设施也属于遗存的后续历史，不能把整幅画面当作十四世纪景观。摄影：王煜，2017 年；<a href="https://commons.wikimedia.org/wiki/File:CNAH-552-001汤和墓前巨型石碑1-09-23-2017.jpg">原图与授权</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</figcaption>
 </figure>
 
@@ -594,7 +594,7 @@ John D. Langlois 对洪武统治的研究，在公开可读的导论中强调了
 ## 十、为何走向清洗：五种解释及其限度
 
 <figure class="technical-figure">
-  <img src="/images/ming-founders/01-hongwu-portrait.jpg" alt="明代佚名画家所绘朱元璋坐像，身着黄色龙袍端坐" loading="lazy" style="max-height:760px;width:auto;max-width:100%;margin:0 auto;display:block;">
+  <img src="/images/ming-founders/01-hongwu-portrait.jpg" alt="明代佚名画家所绘朱元璋坐像，身着黄色龙袍端坐" loading="lazy" style="max-height:760px;width:auto;max-width:100%;margin:0 auto;display:block;" width="1280" height="2084">
   <figcaption>图 5｜《明太祖坐像》，明代佚名画家作品，台北故宫博物院藏。<a href="https://commons.wikimedia.org/wiki/File:A_Seated_Portrait_of_Ming_Emperor_Taizu.jpg">复制图与出处</a>；古代原作及此忠实复制图在 Commons 标示为公有领域。帝王像呈现经过礼制塑造的权威形象，不是可以据以诊断人物性格的“心理照片”。</figcaption>
 </figure>
 
@@ -648,7 +648,7 @@ John D. Langlois 对洪武统治的研究，在公开可读的导论中强调了
 封爵、婚姻、祠庙和墓碑给予功臣家族尊荣，同时又将尊荣的确认权集中于皇帝。常茂与康铎因父功封侯封公，说明功劳能够家族化；顾敬、邓镇因父辈或姻亲关系受难，又说明风险也能家族化。奖励与惩罚，都跨越了个人。
 
 <figure class="technical-figure">
-  <img src="/images/ming-founders/06-hongwu-hand-edict.jpg" alt="无锡博物院藏朱元璋吴王时期手谕的展览照片，可见敕左相国徐达知会等字样" loading="lazy">
+  <img src="/images/ming-founders/06-hongwu-hand-edict.jpg" alt="无锡博物院藏朱元璋吴王时期手谕的展览照片，可见敕左相国徐达知会等字样" loading="lazy" width="1920" height="1440">
   <figcaption>图 6｜无锡博物院藏朱元璋《吴王手谕》展览照片，内容涉及向徐达传达军中处置命令。原作：朱元璋；摄影：Jia Menglong，2018 年；<a href="https://commons.wikimedia.org/wiki/File:Manuscript_of_Zhu_Yuanzhang,_Collection_of_the_Wuxi_Museum.jpg">原图与授权</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。藏品身份参见<a href="https://www.wxmuseum.cn/News/Details/5326f137-f5a4-49f2-b2b7-e0335d6de852">无锡博物院展览说明</a>。图片呈现古代文书实物，本文不据局部照片擅作整件释文。</figcaption>
 </figure>
 

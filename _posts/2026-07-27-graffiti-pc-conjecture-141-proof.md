@@ -28,7 +28,7 @@ header:
 **证明与形式化：**[GitHub 仓库](https://github.com/qscqesze/graffiti-pc-conjecture-141) · [Zenodo v1.0.0](https://doi.org/10.5281/zenodo.21621181)
 
 <figure>
-  <img src="/images/graffiti-pc-141/induced-star-geodesic-hero.jpg" alt="一颗诱导星的一条星枝向外延长成测地路的概念插画" loading="eager">
+  <img src="/images/graffiti-pc-141/induced-star-geodesic-hero.jpg" alt="一颗诱导星的一条星枝向外延长成测地路的概念插画" loading="eager" width="1600" height="900">
   <figcaption>图 1｜整个证明的画面感很强：先保留星心周围的全部叶子，再沿其中一条星枝向外走一段最短路。难点是证明这组顶点之间不会偷偷多出别的边。</figcaption>
 </figure>
 
@@ -89,7 +89,7 @@ $\lfloor g(G)/2\rfloor-1$ 步。广度优先生成树保证路能走得足够远
 例如，三个顶点在原图中组成三角形。虽然删掉一条边就能得到一条三顶点路径，但这条被删掉的边在原图中真实存在，所以这三个顶点诱导出的仍是三角形，不是诱导树。
 
 <figure>
-  <img src="/images/graffiti-pc-141/induced-tree-basics.svg" alt="诱导树与任意选择边形成普通子图的区别">
+  <img src="/images/graffiti-pc-141/induced-tree-basics.svg" alt="诱导树与任意选择边形成普通子图的区别" width="1600" height="900">
   <figcaption>图 2｜诱导子图由顶点集合唯一决定。左边的红边不能假装不存在；右边所选顶点之间的全部原有边恰好连通且无圈，才得到一棵诱导树。</figcaption>
 </figure>
 
@@ -201,7 +201,7 @@ $$
 因为 $G$ 含圈，而 $T$ 是树，所以 $G$ 至少有一条没有被 $T$ 收进去的边，记作 $xy$。树中 $x$ 到 $y$ 有唯一一条路；把非树边 $xy$ 加回去，就闭合出一个圈。
 
 <figure>
-  <img src="/images/graffiti-pc-141/bfs-short-cycle.svg" alt="广度优先生成树中的非树边与树路径闭合出一个短圈">
+  <img src="/images/graffiti-pc-141/bfs-short-cycle.svg" alt="广度优先生成树中的非树边与树路径闭合出一个短圈" width="1600" height="900">
   <figcaption>图 3｜如果所有顶点都在根 $v$ 的 $r-1$ 步以内，任意非树边 $xy$ 都会和树中的唯一路径组成一个过短的圈。</figcaption>
 </figure>
 
@@ -238,7 +238,7 @@ $$
 之所以从 $x_2$ 开始加，是因为 $x_1$ 已经属于 $N(v)$。这组顶点看起来像一颗星，其中经过 $x_1$ 的那条星枝继续延长到 $x_r$。
 
 <figure>
-  <img src="/images/graffiti-pc-141/star-geodesic-construction.svg" alt="保留最大度顶点的全部邻点并沿一条测地路延长星枝">
+  <img src="/images/graffiti-pc-141/star-geodesic-construction.svg" alt="保留最大度顶点的全部邻点并沿一条测地路延长星枝" width="1600" height="900">
   <figcaption>图 4｜候选诱导树。金色是整颗星，蓝色是延长的测地路。红色虚线代表最危险的额外边；围长条件恰好排除了它。</figcaption>
 </figure>
 

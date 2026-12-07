@@ -1,7 +1,12 @@
 {% include base_path %}
 
 {% assign post_teaser = post.header.teaser %}
-{% assign teaser = post_teaser | default: site.teaser %}
+{% comment %}require_teaser 让调用方只显示文章自己的封面，不回退到全站默认图。{% endcomment %}
+{% if include.require_teaser %}
+  {% assign teaser = post_teaser %}
+{% else %}
+  {% assign teaser = post_teaser | default: site.teaser %}
+{% endif %}
 {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
 {% assign post_lang = post.lang | default: site.locale %}
 {% assign t = site.data.i18n[post_lang] %}

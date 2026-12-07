@@ -26,7 +26,7 @@ header:
 **作者：qscqesze**　｜　**稿件类型：经济史 / 技术史 / 劳动史 / AI 政治经济学**
 
 <figure class="technical-figure">
-  <img src="/images/industrial-revolutions-ai/01-coalbrookdale-night.jpg" alt="1801年油画煤溪谷之夜，炼铁炉火照亮夜空，烟雾笼罩河谷" loading="eager">
+  <img src="/images/industrial-revolutions-ai/01-coalbrookdale-night.jpg" alt="1801年油画煤溪谷之夜，炼铁炉火照亮夜空，烟雾笼罩河谷" loading="eager" width="1207" height="770">
   <figcaption>图 1｜菲利普·詹姆斯·德·卢瑟堡《煤溪谷之夜》，1801 年，伦敦科学博物馆藏。火光、煤烟、昼夜不停的高炉和仍在前景生活的人，共同构成工业化早期最准确的视觉隐喻：新能源提高了可支配功率，也把污染、危险和新的时间秩序带进社会。图像据 <a href="https://commons.wikimedia.org/wiki/File:Philipp_Jakob_Loutherbourg_d._J._-_Coalbrookdale_by_Night_-_WGA13730.jpg">Wikimedia Commons</a> 馆藏复制，公有领域。</figcaption>
 </figure>
 
@@ -114,7 +114,7 @@ header:
 这些发明很少是孤独天才从无到有的创造。阿克赖特整合了此前的滚轴纺纱原理、工匠技能、专利与资本，并把它们放进克罗姆福德的大型水力工厂。其历史意义不只是一台机器，而是一套可复制的商业系统：固定动力、成组设备、纪律化劳动、维护体系、原料采购与市场销售集中在同一组织内。科学与工业博物馆对阿克赖特的评价十分准确——他把机械原理变成了持续生产、能够盈利的工业机器。[^6]
 
 <figure class="technical-figure">
-  <img src="/images/industrial-revolutions-ai/02-powerloom-1835.jpg" alt="1835年动力织机车间版画，多排女工在由中央动力带动的织机旁工作" loading="lazy">
+  <img src="/images/industrial-revolutions-ai/02-powerloom-1835.jpg" alt="1835年动力织机车间版画，多排女工在由中央动力带动的织机旁工作" loading="lazy" width="1920" height="1240">
   <figcaption>图 2｜动力织机车间，收录于爱德华·贝恩斯 1835 年《大不列颠棉纺制造史》。机器已不是单独工具：数排织机、传动结构、女工和监督空间组成一个系统。原画 T. Allom，雕版 J. Tingle；据 <a href="https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg">Wikimedia Commons</a> 高分辨率扫描，公有领域。</figcaption>
 </figure>
 
@@ -163,7 +163,7 @@ header:
 1825 年斯托克顿—达灵顿铁路投入运营，1830 年利物浦—曼彻斯特铁路开通。后者不是一条供矿井内部使用的轨道，而是连接港口与工业城市、同时经营客货运输的定期铁路。机车、铁轨、信号、车站、时刻表、维修与融资必须共同可靠，铁路因此是一套“系统技术”。
 
 <figure class="technical-figure">
-  <img src="/images/industrial-revolutions-ai/03-liverpool-manchester-railway.jpg" alt="1830年利物浦至曼彻斯特铁路开通典礼版画，列车和人群聚集在车站拱门前" loading="lazy">
+  <img src="/images/industrial-revolutions-ai/03-liverpool-manchester-railway.jpg" alt="1830年利物浦至曼彻斯特铁路开通典礼版画，列车和人群聚集在车站拱门前" loading="lazy" width="972" height="707">
   <figcaption>图 3｜艾萨克·肖绘制的利物浦—曼彻斯特铁路开通场景，1830 年。铁路的革命性不只在机车速度，而在固定线路、统一时刻、车站、维修、资本和安全规则组成的网络。图像对应英国科学博物馆馆藏版画；据 <a href="https://commons.wikimedia.org/wiki/File:Opening_of_the_Liverpool_and_Manchester_Railway.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -222,7 +222,7 @@ header:
 童工也不是工业革命凭空发明的，农业、家内制和学徒制早已使用儿童劳动。工厂和矿井改变的是规模、可见性、纪律与危险类型：长工时、移动机器、棉尘、黑暗矿道和家庭监督缺失，使儿童处境成为全国政治问题。
 
 <figure class="technical-figure">
-  <img src="/images/industrial-revolutions-ai/04-children-mines-1843.jpg" alt="1843年英国矿井童工调查插图，儿童在狭窄地下巷道拉动煤车" loading="lazy">
+  <img src="/images/industrial-revolutions-ai/04-children-mines-1843.jpg" alt="1843年英国矿井童工调查插图，儿童在狭窄地下巷道拉动煤车" loading="lazy" width="1196" height="1734">
   <figcaption>图 4｜英国儿童就业调查材料中的矿井童工，1843 年。调查图像本身具有政治作用：它把地下、家庭与地方社会中原本不可见的劳动，转化为议会能够立法的公共证据。图像来自 <em>The Physical and Moral Condition of the Children and Young Persons Employed in Mines and Manufactures</em>；Wellcome Collection，经 <a href="https://commons.wikimedia.org/wiki/File:Children_working_in_mines,_1843_Wellcome_L0008350.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
 </figure>
 
@@ -275,7 +275,7 @@ header:
 钢比熟铁更强、更均匀，适用于耐用钢轨、桥梁、船体、锅炉、机器、武器和建筑骨架。它降低大型结构的自重，使摩天楼、电梯城市和远洋钢船成为可能。材料革命的典型特点是“藏在所有产品里面”：消费者未必直接购买一块钢，却通过更便宜的运输、更高的机器转速和更大建筑空间获得其生产率收益。
 
 <figure class="technical-figure">
-  <img src="/images/industrial-revolutions-ai/05-bessemer-converter.jpg" alt="十九世纪末贝塞麦转炉吹炼钢水的真实工业照片，强光和烟雾从转炉口喷出" loading="lazy">
+  <img src="/images/industrial-revolutions-ai/05-bessemer-converter.jpg" alt="十九世纪末贝塞麦转炉吹炼钢水的真实工业照片，强光和烟雾从转炉口喷出" loading="lazy" width="1920" height="1000">
   <figcaption>图 5｜正在吹炼的贝塞麦转炉，约 1895 年后，Science History Institute 馆藏立体照片。转炉把炼钢从小批量、高技能控制推进到大批量流程工业，但成分稳定、炉衬、原料适配和质量检验仍需数十年改良。经 <a href="https://commons.wikimedia.org/wiki/File:Bessemer_converter_in_action_blowing_iron_into_steel_-_DPLA_-_a2d75b092d401f55a0154fcff26d45fe.jpg">Wikimedia Commons</a>；Public Domain Mark。</figcaption>
 </figure>
 
@@ -292,7 +292,7 @@ header:
 发电机、电灯、电动机、变压器和配电系统分别进步，只有连成系统才形成经济价值。1882 年，爱迪生的珍珠街电站向纽约一小片区域提供直流电，证明中央电站、线路、电表、灯具和收费可以作为完整商业系统运转。直流传输距离有限；交流、变压器与多相电机随后使高压远距离输电和工业动力更可行。1895 年尼亚加拉瀑布的大型交流电站向布法罗送电，是集中发电与远距离输电的重要里程碑。[^17]
 
 <figure class="technical-figure">
-  <img src="/images/industrial-revolutions-ai/06-niagara-generators.jpg" alt="1904年尼亚加拉瀑布水电站内部，十台大型西屋交流发电机整齐排列" loading="lazy">
+  <img src="/images/industrial-revolutions-ai/06-niagara-generators.jpg" alt="1904年尼亚加拉瀑布水电站内部，十台大型西屋交流发电机整齐排列" loading="lazy" width="804" height="538">
   <figcaption>图 6｜尼亚加拉瀑布爱德华·迪恩·亚当斯电站的十台 5,000 马力西屋发电机，摄于 1904 年，电站 1895 年投运。与一台孤立发电机相比，规模化电力需要水轮机、交流制式、变压、输电、负荷管理和收费网络共同工作。图片来自美国国会图书馆 Westinghouse Works collection；据 <a href="https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -335,7 +335,7 @@ header:
 互换零件、专用机床、传送设备和流水作业此前已在军械、钟表、缝纫机与屠宰业中发展。福特在 1913 年高地公园工厂把这些做法整合进移动装配线，让产品移动到工人面前，任务被分解、排序和严格计时。福特资料显示，T 型车底盘装配由约 12.5 小时降至约 1.5 小时；价格下降又扩大汽车市场。[^21]
 
 <figure class="technical-figure">
-  <img src="/images/industrial-revolutions-ai/07-ford-assembly-line-1913.jpg" alt="1913年福特高地公园工厂首批移动装配线照片，工人沿传送装置组装汽车部件" loading="lazy">
+  <img src="/images/industrial-revolutions-ai/07-ford-assembly-line-1913.jpg" alt="1913年福特高地公园工厂首批移动装配线照片，工人沿传送装置组装汽车部件" loading="lazy" width="1920" height="1386">
   <figcaption>图 7｜1913 年福特高地公园工厂，工人在早期移动装配线上组装磁电机与飞轮。流水线的生产率来自标准件、工序分解、物料供应、设备节拍和质量控制的共同设计，并不来自传送带本身。档案照片，据 <a href="https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg">Wikimedia Commons</a>，美国公有领域。</figcaption>
 </figure>
 
@@ -431,7 +431,7 @@ header:
 AI 最特殊之处，是它处理的不是一种固定体力，而是语言、图像、代码、预测与部分决策。这些能力横跨多数行业，复制边际成本低，并可能帮助改进 AI 本身。它因而具有通用目的技术的潜力，也具有比传统机器更模糊的能力边界：模型可以写出流畅正确的答案，也能以同样口吻写出错误答案。
 
 <figure class="technical-figure">
-  <img src="/images/industrial-revolutions-ai/09-nvidia-h100.jpg" alt="真实拍摄的英伟达H100人工智能加速卡，黑色散热外壳和金属接口清晰可见" loading="lazy">
+  <img src="/images/industrial-revolutions-ai/09-nvidia-h100.jpg" alt="真实拍摄的英伟达H100人工智能加速卡，黑色散热外壳和金属接口清晰可见" loading="lazy" width="1920" height="1080">
   <figcaption>图 8｜NVIDIA H100 PCIe AI 加速卡实物。AI 常被描述成“无形智能”，其供给却高度依赖先进制程、HBM 存储、封装、网络、电力和冷却。图片截取自极客湾 Geekerwan 实机视频，经 <a href="https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_027.png">Wikimedia Commons</a>，CC BY 3.0；本文转换为 JPEG。</figcaption>
 </figure>
 
@@ -490,7 +490,7 @@ AI 革命并非只有想象。几项设计较严谨的研究已经测得因果�
 ### （四）算力网络必须与能源网络同时扩建
 
 <figure class="technical-figure">
-  <img src="/images/industrial-revolutions-ai/08-data-center-racks.jpg" alt="现代数据中心真实照片，多排服务器机柜和顶部电缆桥架延伸至远处" loading="lazy">
+  <img src="/images/industrial-revolutions-ai/08-data-center-racks.jpg" alt="现代数据中心真实照片，多排服务器机柜和顶部电缆桥架延伸至远处" loading="lazy" width="1920" height="1280">
   <figcaption>图 9｜现代数据中心服务器机柜。模型训练与推理发生在由服务器、存储、网络、供电、备用系统和冷却组成的物理工厂中。摄影 Carl Lender，2015；经 <a href="https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg">Wikimedia Commons</a>，CC BY 2.0；本文缩放。</figcaption>
 </figure>
 

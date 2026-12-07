@@ -30,7 +30,7 @@ translate: false
 > **摘要**　1943年7月5日至8月23日，库尔斯克战场经历了德军“堡垒”攻势、苏军纵深防御，以及奥廖尔和别尔哥罗德—哈尔科夫方向的连续反攻。德军拥有经验丰富的装甲部队，在南翼也取得了多次突破，却始终未能完成南北合围。进攻的延误、苏军的防御组织、两翼推进的失衡与后勤压力，逐步耗去了德军的进攻力量。苏军以高昂代价守住突出部，继而夺回重要城市，将防御成果转化为战略主动权。
 
 <figure>
-  <img src="/assets/images/kursk/01-5478219.jpg" alt="德军装甲车辆在田野中展开，1943年夏。档案题名为“堡垒行动开始”。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/01-5478219.jpg" alt="德军装甲车辆在田野中展开，1943年夏。档案题名为“堡垒行动开始”。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="800" height="518">
   <figcaption>德军装甲车辆在田野中展开，1943年夏。档案题名为“堡垒行动开始”。 摄影：Merz；Bundesarchiv Bild 101III-Merz-014-12A。<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101III-Merz-014-12A,_Russland,_Beginn_Unternehmen_Zitadelle,_Panzer.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a>。</figcaption>
 </figure>
 
@@ -54,7 +54,7 @@ translate: false
 到夏季，双方都已掌握对手的大致意图，围绕库尔斯克展开了准备与部署的竞赛。德国的目标是通过短促合围改变兵力交换与战线形状；苏军的目标是让德国把有限的精锐装甲力量投入其已准备的杀伤区，然后用未投入防御的预备队把局部防御胜利扩展成解放战役。前者需要速度和协调，后者需要时间、纵深和足够的承受力。到了7月，时间显然更有利于后者。
 
 <figure>
-  <img src="/assets/images/kursk/06-5408304.jpg" alt="德军步兵经过铁丝网与建筑残迹，1943年6月。战前照片。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/06-5408304.jpg" alt="德军步兵经过铁丝网与建筑残迹，1943年6月。战前照片。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="511" height="798">
   <figcaption>德军步兵经过铁丝网与建筑残迹，1943年6月。战前照片。 摄影：Kipper；Bundesarchiv Bild 101I-022-2924-31。<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-022-2924-31,_Russland,_Unternehmen_%22Zitadelle%22,_Infanterie.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a>。</figcaption>
 </figure>
 
@@ -63,7 +63,7 @@ translate: false
 库尔斯克地区以开阔起伏的黑土地农业地带为主，间有低矮丘陵、林带、村庄、河谷和支流。开阔地有利于远距离观察和坦克火力，却不意味着装甲可随意横越。夏季田地、沟谷边缘、村庄废墟、铁路路堤和狭窄桥梁会把车辆压缩到少数通路；一处被炸断的桥、一片未清除的雷场，足以使后续纵队堆积，成为炮火和空袭目标。北翼第9集团军正面多为起伏地和沟壑，通向奥利霍瓦特卡、波内里一线的道路有限；南翼别尔哥罗德至奥博扬、普罗霍罗夫卡方向相对开阔，却被普肖尔河、北顿涅茨河支流、铁路堤和村落切割。地图上几十公里的距离，对靠履带、马匹和卡车运输的部队并非一昼夜可以无成本跨越。
 
 <figure>
-  <img src="/assets/images/kursk/03-5408310.jpg" alt="卡车纵队通过木桥，1943年6月。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/03-5408310.jpg" alt="卡车纵队通过木桥，1943年6月。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="794" height="509">
   <figcaption>卡车纵队通过木桥，1943年6月。 摄影：Wolff/Altvater；Bundesarchiv Bild 101I-022-2925-15。<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-022-2925-15,_Russland,_Unternehmen_%22Zitadelle%22,_Lkw-_Kolonne.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a>。</figcaption>
 </figure>
 
@@ -74,14 +74,14 @@ translate: false
 后勤约束贯穿整个会战。德国从铁路终点向前线转运时，既要解决轨距和道路容量，又要把汽油、炮弹、备件、口粮和工兵材料送给持续推进的装甲集团。新式豹式坦克的可靠性问题，使“纸面到达”不等于“随时可战”；虎式和斐迪南的重型装备虽有强大火力与装甲，也更依赖桥梁承载、维修车辆和救援牵引。苏军同样并不富裕：防御区需要大量弹药、木材、铁丝、地雷和口粮，反攻时坦克集团军更依赖燃料与道路管制。但苏军是在预先选定的地域构筑阵地，并拥有较短的内线调动条件；德军则必须让补给线随着每公里推进继续向前延伸。这个差异解释了为何德军在战术上打开缺口后，越向前越难把缺口变成速度。
 
 <figure>
-  <img src="/assets/images/kursk/02-5408294.jpg" alt="德军士兵搬运燃料桶，1943年6月。战前后勤照片。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/02-5408294.jpg" alt="德军士兵搬运燃料桶，1943年6月。战前后勤照片。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="509" height="794">
   <figcaption>德军士兵搬运燃料桶，1943年6月。战前后勤照片。 摄影：Kipper；Bundesarchiv Bild 101I-022-2923-27A。<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-022-2923-27A,_Russland,_Treibstoff-Nachschub.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a>。</figcaption>
 </figure>
 
 通信也应从当时条件理解。德国装甲部队普遍拥有较好的车载无线电与战术协同传统，能够较快组织临机火力与局部绕行；苏军的无线电普及和指挥效率在1943年已有显著改善，但仍常依赖有线电话、传令与预先制定的火力计划，前线线路易被炮火切断。苏军把火力区、撤退线和预备队投入条件预先规定得更细，以降低失联对防御行动的影响。德军的优势在突击开始时最明显；随着通路拥塞、工兵伤亡和部队混杂，优势也会被地形与损耗侵蚀。
 
 <figure>
-  <img src="/assets/images/kursk/04-5408300.jpg" alt="佩戴耳机的德军通信兵，1943年6月。战前照片。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/04-5408300.jpg" alt="佩戴耳机的德军通信兵，1943年6月。战前照片。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="511" height="793">
   <figcaption>佩戴耳机的德军通信兵，1943年6月。战前照片。 摄影：Kipper；Bundesarchiv Bild 101I-022-2924-11。<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-022-2924-11,_Russland,_Unternehmen_%22Zitadelle%22,_Funker.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a>。</figcaption>
 </figure>
 
@@ -104,7 +104,7 @@ translate: false
 各类装甲车辆的作用受到火力、可靠性和保障条件的共同影响。虎式重型坦克和88毫米炮可以在良好观察条件下远距离击毁多数苏军坦克；豹式中型坦克在纸面上兼具火力、装甲与机动性，但首批大规模实战前机械可靠性不足；斐迪南火力强、正面装甲厚，却缺乏近距离自卫能力，受地雷、近战步兵和机动限制，且维修困难。苏军T-34并非在每一性能指标上压倒对方，轻型坦克更难正面抗衡重型装备；苏军优势在于数量、简化维护、火炮和反坦克体系的组合，以及把坦克用于反突击和后续突破的组织能力。装备的作战效果，取决于侦察、工兵、步兵、炮兵、航空、补给和指挥之间的协同。
 
 <figure>
-  <img src="/assets/images/kursk/11-15579442.jpg" alt="库尔斯克突出部的苏军反坦克步枪射手，1943年7月20日。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/11-15579442.jpg" alt="库尔斯克突出部的苏军反坦克步枪射手，1943年7月20日。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="500" height="328">
   <figcaption>库尔斯克突出部的苏军反坦克步枪射手，1943年7月20日。 摄影：Natalia Bode；RIA Novosti档案，影像4408。<a href="https://commons.wikimedia.org/wiki/File:RIAN_archive_4408_Armor_piercers_on_the_Kursk_Bulge.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>。</figcaption>
 </figure>
 
@@ -113,7 +113,7 @@ translate: false
 希特勒最终决定发动“堡垒”，但作战并非由他直接在前沿操控。陆军总司令部负责总体筹划，蔡茨勒推动迅速进攻；中央与南方两集团军群分别控制北、南钳。莫德尔擅长防御和危机处理，对第9集团军实力与北翼苏军阵地的忧虑有充分现实基础；霍特是经验丰富的装甲指挥官，南翼主攻由其第4装甲集团军承担；曼施坦因作为南方集团军群司令，拥有较强的作战判断力，却也受制于相邻部队、兵力调拨和最高统帅部对战略预备的控制。霍特、党卫军装甲军与肯普夫部队分别承担具体推进任务，而两个集团军群之间缺乏可自由调换的大预备队，限制了曼施坦因调整战局的空间。
 
 <figure>
-  <img src="/assets/images/kursk/05-5408323.jpg" alt="肯普夫等德军军官会商，1943年6月21日。左起为沙勒·德·博略、布赖特和肯普夫。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/05-5408323.jpg" alt="肯普夫等德军军官会商，1943年6月21日。左起为沙勒·德·博略、布赖特和肯普夫。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="796" height="510">
   <figcaption>肯普夫等德军军官会商，1943年6月21日。左起为沙勒·德·博略、布赖特和肯普夫。 摄影：Mittelstaedt, Heinz；Bundesarchiv Bild 101I-022-2929-01。<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-022-2929-01,_Russland,_Gener%C3%A4le_bei_Besprechung.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a>。</figcaption>
 </figure>
 
@@ -151,14 +151,14 @@ translate: false
 南翼的情况更复杂也更危险。霍特第4装甲集团军的第48装甲军与党卫军第2装甲军在强大炮兵、航空和工兵支援下攻击沃罗涅日方面军防线；肯普夫集团军支队在其东侧行动，预定保障右翼并向北推进。南翼的德军在部分方向有更好的装甲集中和地形通路，因而第一天的渗透比北翼深。推进中的德军随后遇到了新的阻力：苏军各防御带之间的距离、侧翼火力与后方预备队仍在发挥作用，德军须反复清理据点和雷场。
 
 <figure>
-  <img src="/assets/images/kursk/14-58496787.jpg" alt="苏军第7近卫集团军士兵在别尔哥罗德附近渡过顿涅茨河，1943年7月。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/14-58496787.jpg" alt="苏军第7近卫集团军士兵在别尔哥罗德附近渡过顿涅茨河，1943年7月。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="500" height="283">
   <figcaption>苏军第7近卫集团军士兵在别尔哥罗德附近渡过顿涅茨河，1943年7月。 摄影：摄影者未署名；俄罗斯国防部（Mil.ru），经Wikimedia Commons。<a href="https://commons.wikimedia.org/wiki/File:Troops_of_the_7th_Guards_Army_crossing_the_Donets_at_Belgorod_July_1943.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>。</figcaption>
 </figure>
 
 空中支援也影响着地面突击的节奏。双方在会战初期都集中大量航空兵，德军空军仍能在局部为装甲突击提供近距支援，苏军航空兵的规模、对地支援与防空能力也显著增长。航空兵无法单独解决雷场、壕沟和步兵据点；它的效果取决于能否及时发现目标、与地面部队联络、在强防空和敌机干扰下重复出动。地面战的节奏最终仍由工兵清障、炮火压制与步坦协同决定。
 
 <figure>
-  <img src="/assets/images/kursk/09-15577237.jpg" alt="伊尔-2攻击机，沃罗涅日方面军、库尔斯克突出部方向，1943年7月。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/09-15577237.jpg" alt="伊尔-2攻击机，沃罗涅日方面军、库尔斯克突出部方向，1943年7月。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="500" height="345">
   <figcaption>伊尔-2攻击机，沃罗涅日方面军、库尔斯克突出部方向，1943年7月。 摄影：Fyodor Levshin / Фёдор Левшин；RIA Novosti档案，影像225。<a href="https://commons.wikimedia.org/wiki/File:RIAN_archive_225_IL-2_attacking.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>。</figcaption>
 </figure>
 
@@ -171,7 +171,7 @@ translate: false
 波内里附近的争夺尤其显示“据点战”如何吞噬机动力。铁路、车站、村庄、林带和高地使双方难以绕过对方；一处据点被夺后，另一方可利用炮火和夜间调动发动反击。德军拥有经验丰富的突击部队，也使用包括重型装甲在内的装备，但重装备在被地雷、反坦克炮和近距离步兵火力切割的地形中，很难像开阔战场那样自由转向。苏军防御并非静止挨打：前沿部队后撤或被压迫时，后方火力与预备队接替，局部坦克反击试图堵住通路。这样的战斗往往造成双方高损失，却不一定带来地图上的大箭头。
 
 <figure>
-  <img src="/assets/images/kursk/10-151163713.jpg" alt="波内里附近阵地上的苏军45毫米53-K反坦克炮与炮组，1943年7月。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/10-151163713.jpg" alt="波内里附近阵地上的苏军45毫米53-K反坦克炮与炮组，1943年7月。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="500" height="281">
   <figcaption>波内里附近阵地上的苏军45毫米53-K反坦克炮与炮组，1943年7月。 摄影：Pavel Troshkin；Wikimedia Commons／Waralbum。<a href="https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82_%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BE%D1%80%D1%83%D0%B4%D0%B8%D1%8F_53-%D0%9A_%D0%B2_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B5_%D0%9F%D0%BE%D0%BD%D1%8B%D1%80%D0%B5%D0%B9.jpg">原始图档</a> · 公有领域。</figcaption>
 </figure>
 
@@ -186,7 +186,7 @@ translate: false
 南翼是“堡垒”攻势推进最深的方向。第4装甲集团军在7月6日以后继续穿透沃罗涅日方面军防御，党卫军第2装甲军沿其轴线推进，第48装甲军在西侧作战；肯普夫集团军支队负责东侧推进与侧翼掩护。德军的战术方法是典型的联合兵种突破：炮兵压制、航空支援、工兵排雷和架桥、步兵清除据点、装甲部队向可能的缺口突入。苏军则以多层防御、炮兵火力、反坦克炮和局部坦克反击拖慢推进，并不断从后方调兵。
 
 <figure>
-  <img src="/assets/images/kursk/08-5410450.jpg" alt="波克罗夫卡附近的“黄蜂”自行榴弹炮，档案标注为1943年6月。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/08-5410450.jpg" alt="波克罗夫卡附近的“黄蜂”自行榴弹炮，档案标注为1943年6月。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="500" height="318">
   <figcaption>波克罗夫卡附近的“黄蜂”自行榴弹炮，档案标注为1943年6月。 摄影：Lutz Koch；Bundesarchiv Bild 101I-219-0553A-15。<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-219-0553A-15,_Russland,_bei_Pokrowka,_Panzerhaubitze_%27Wespe%27.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a>。</figcaption>
 </figure>
 
@@ -223,7 +223,7 @@ translate: false
 苏军反攻同样遭遇了有组织的抵抗。奥廖尔方向防御坚固，德国利用预设阵地、炮兵和撤退行动减缓苏军；苏军在推进中暴露出协同、补给和伤亡问题。区别在于，苏军能以更大纵深与连续梯队把一次受阻的攻击重新组织，而德国则必须在越来越长的前线上填补缺口。到7月下旬，德国从奥廖尔突出部撤退已成必然，苏军于8月初进入奥廖尔。这个撤退缩短了德国战线，却是在敌方压力下丢失交通枢纽和既设阵地，并非“堡垒”预期获得的主动缩线。
 
 <figure>
-  <img src="/assets/images/kursk/13-151164128.jpg" alt="苏军人员检查奥廖尔方向被击毁的“斐迪南”自行反坦克炮，1943年7月。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/13-151164128.jpg" alt="苏军人员检查奥廖尔方向被击毁的“斐迪南”自行反坦克炮，1943年7月。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="500" height="281">
   <figcaption>苏军人员检查奥廖尔方向被击毁的“斐迪南”自行反坦克炮，1943年7月。 摄影：Pavel Troshkin；Wikimedia Commons／Waralbum。<a href="https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B5_%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5_%D0%BE%D1%81%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D0%B2%D0%B0%D1%8E%D1%82_%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B8%D0%B5_%D0%A1%D0%90%D0%A3_%C2%AB%D0%A4%D0%B5%D1%80%D0%B4%D0%B8%D0%BD%D0%B0%D0%BD%D0%B4%C2%BB,_%D0%BF%D0%BE%D0%B4%D0%B1%D0%B8%D1%82%D1%8B%D0%B5_%D0%BD%D0%B0_%D0%9E%D1%80%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%BC_%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BA%D0%B5.jpg">原始图档</a> · 公有领域。</figcaption>
 </figure>
 
@@ -236,7 +236,7 @@ translate: false
 哈尔科夫的争夺有特别的军事与政治意义。该城是铁路和工业中心，也是1941—1943年东线反复易手的象征。德军守军和机动部队试图利用城郊、道路与反击争取时间；苏军则避免把全部力量耗在正面城市攻坚，结合外围推进威胁其退路。8月23日苏军占领哈尔科夫，通常被视为库尔斯克战略会战的结束日期。哈尔科夫周边的后卫战和后续防御仍在持续，苏军则已完成从守住突出部到夺取主要城市的转换。
 
 <figure>
-  <img src="/assets/images/kursk/15-58496625.jpg" alt="第89近卫步兵师官兵在收复后的别尔哥罗德，1943年8月5日。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/15-58496625.jpg" alt="第89近卫步兵师官兵在收复后的别尔哥罗德，1943年8月5日。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="500" height="367">
   <figcaption>第89近卫步兵师官兵在收复后的别尔哥罗德，1943年8月5日。 摄影：摄影者未署名；俄罗斯国防部（Mil.ru），经Wikimedia Commons。<a href="https://commons.wikimedia.org/wiki/File:89th_Guards_Rifle_Division_troops_in_Belgorod_5_August_1943.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>。</figcaption>
 </figure>
 
@@ -287,7 +287,7 @@ translate: false
 在装备损失的战略意义上，修复能力比单日残骸数量更重要。苏军固然损失了大量T-34、轻型坦克与自行火炮，并非可以无代价替换；但其工业体系、修理组织和新建部队能较快补充。德国的豹式可靠性问题、重型装备维修困难和熟练车组损耗，使同样的“损坏”在持续作战中更难恢复为可用于下一场突击的力量。同时受损的还有发动进攻所需的工兵、步兵、炮兵观察员、车组与指挥骨干。
 
 <figure>
-  <img src="/assets/images/kursk/12-5410458.jpg" alt="波克罗夫卡附近的一辆T-34，1943年。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/12-5410458.jpg" alt="波克罗夫卡附近的一辆T-34，1943年。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="500" height="312">
   <figcaption>波克罗夫卡附近的一辆T-34，1943年。 摄影：Lutz Koch；Bundesarchiv Bild 101I-219-0553A-36。<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-219-0553A-36,_Russland,_bei_Pokrowka,_russischer_Panzer_T34.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a>。</figcaption>
 </figure>
 
@@ -341,7 +341,7 @@ translate: false
 库尔斯克在大众记忆中被称为坦克会战，但坦克之所以能在战场上出现和移动，首先取决于炮兵、工兵与航空兵。炮兵是双方防御和进攻的时间工具。进攻方用炮火压制已知火力点、切断电话线、掩护工兵；防御方用炮火打击出发线、通路、集结地和暴露的装甲纵队。苏军在战前以大量火炮、迫击炮和火箭炮组织分层火力，既有反准备，也有预定阻拦射击。德军炮兵则在较短的攻击正面集中支援突击师。某一侧“炮更多”不能直接推出效果，因为观察、弹药供应、通信和目标识别决定火力是否在正确时刻落到正确地点。
 
 <figure>
-  <img src="/assets/images/kursk/07-5408342.jpg" alt="德军炮组操作“烟雾发射器”多管火箭炮，1943年6月。战前照片。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/07-5408342.jpg" alt="德军炮组操作“烟雾发射器”多管火箭炮，1943年6月。战前照片。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="797" height="512">
   <figcaption>德军炮组操作“烟雾发射器”多管火箭炮，1943年6月。战前照片。 摄影：Harschneck；Bundesarchiv Bild 101I-022-2943-15。<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-022-2943-15,_Russland,_Nebelwerfer.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a>。</figcaption>
 </figure>
 
@@ -356,7 +356,7 @@ translate: false
 炮兵、航空兵与工兵还决定了伤员和车辆的后送。装甲部队往前推进时，卫生队和维修队必须穿过同一条拥堵道路到达前沿，再把伤员和损坏车辆向后转运；道路被炮火切断或被撤退部队占用时，前线部队会迅速失去“可持续性”。苏军在防御阶段有预先准备的后送路线和阵地，德军则随着推进把后送线拉长。后送效率决定了一个师能否在第二天继续保持进攻能力。
 
 <figure>
-  <img src="/assets/images/kursk/16-5408352.jpg" alt="德军装甲兵准备食物，1943年6月。战前生活照片。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;">
+  <img src="/assets/images/kursk/16-5408352.jpg" alt="德军装甲兵准备食物，1943年6月。战前生活照片。" loading="lazy" style="display:block;max-width:100%;height:auto;max-height:680px;width:auto;margin:auto;" width="500" height="778">
   <figcaption>德军装甲兵准备食物，1943年6月。战前生活照片。 摄影：Wolff, Paul Dr.；Bundesarchiv Bild 101I-022-2948-30。<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-022-2948-30,_Russland,_Verpflegung_der_Panzersoldaten.jpg">原始图档</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a>。</figcaption>
 </figure>
 

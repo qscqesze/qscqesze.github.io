@@ -24,7 +24,7 @@ header:
 > **写作、隐私与图片说明：**本文所说的“成名史”或俗称的“发家史”，指的是景甜如何进入演艺行业、获得项目、建立公众知名度并调整职业路线，**不把财富来源、私人关系或所谓“后台”传闻写成既定事实**。文章依据本人公开采访、影片和剧集资料、主流媒体同期报道、片方页面及行政机关公开通报写作；没有可靠证据的说法会明确标成“无法证实”，不会用小说化对白或心理活动冒充自述。景甜公开使用的出生日期为 **1988 年 7 月 21 日**；少数早年报道曾写成 1989 年，本文以当前本人资料页、播出平台和长期通行资料一致采用的 1988 年为准。文中共 **24 张真实图片**，没有 AI 生成图：人物照是新闻现场、采访画面或官方物料，建筑与实景照来自 Wikimedia Commons；版权图片仅缩小后用于人物史与作品评论，权利归摄影者、媒体、片方或平台，图注均附原始来源。资料核查截至 **2026 年 8 月 28 日**。[^scope]
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/10-2021-interview-portrait.jpg" alt="2021年接受《新京报》采访时的景甜肖像" loading="eager">
+  <img src="/images/jing-tian-biography/10-2021-interview-portrait.jpg" alt="2021年接受《新京报》采访时的景甜肖像" loading="eager" width="600" height="898">
   <figcaption>图 1｜2021 年《司藤》播出期间的景甜。照片来自<a href="https://www.xinhuanet.com/culturepro/2021-04/01/c_1127281103.htm">新华社转载的《新京报》专访</a>。它适合作为本文封面，不是因为 2021 年才是她的事业起点，而是因为这一年公众终于把注意力从“她为什么总能演大片”转向“她把一个角色演成了什么”。版权归原摄影者或原媒体所有。</figcaption>
 </figure>
 
@@ -93,7 +93,7 @@ header:
 公开资料中，景甜出生于陕西西安。她在 2011 年接受《羊城晚报》采访时提到，自己刚出生后生过一场大病，四五岁以前身体一直不好，母亲常带她去儿童医院。家人后来让她接触舞蹈，最初并不是设计一条明星路线，而有让身体变强、让孩子有一项长期训练的现实考虑。她进入陕西省小天鹅艺术团，在那里接受儿童舞蹈训练，也参加过演出。[^early]
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/14-xian-bell-tower.jpg" alt="夜色中的西安钟楼实景" loading="lazy">
+  <img src="/images/jing-tian-biography/14-xian-bell-tower.jpg" alt="夜色中的西安钟楼实景" loading="lazy" width="1600" height="1200">
   <figcaption>图 2｜景甜出生、度过童年的西安。图为 2007 年拍摄的钟楼实景，用于交代城市背景，不表示她本人曾在此处拍摄。摄影：danmairen；经 <a href="https://commons.wikimedia.org/wiki/File:Xi%27an,_Bell_Tower_-_panoramio.jpg">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh-hans">CC BY-SA 3.0</a>。</figcaption>
 </figure>
 
@@ -114,7 +114,7 @@ header:
 2000 年，十二岁的景甜进入北京舞蹈学院附中，学习中国民族民间舞。她从西安来到北京，住校、上早功、练基本功。多年后谈到这段时期，她最常提到的不是舞台灯光，而是清晨跑步、体重压力、老师用小鞭子纠正动作，以及为了争取独舞在晚上继续训练。她说自己直到成年，闭上眼仍能回到那种持续“紧绷”的身体状态。[^dance]
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/15-beijing-dance-academy.jpg" alt="北京舞蹈学院校园入口实景" loading="lazy">
+  <img src="/images/jing-tian-biography/15-beijing-dance-academy.jpg" alt="北京舞蹈学院校园入口实景" loading="lazy" width="1600" height="1067">
   <figcaption>图 3｜北京舞蹈学院校园。景甜 2000 年进入的是附属中等舞蹈学校民族民间舞专业；今天的建筑并不能完全代表她入学时的校园面貌。摄影：N509FZ，2020；经 <a href="https://commons.wikimedia.org/wiki/File:Beijing_Dance_Academy_(20200908150104).jpg">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a>。</figcaption>
 </figure>
 
@@ -162,12 +162,12 @@ header:
 2007 年，景甜参加高考，进入北京电影学院表演系本科班。9 月开学时，新浪娱乐发布她的校园照片，称她为“清纯才女”；同班同学包括后来成为演员的阚清子、郑爽、柴碧云、卢杉等。[^bfa]
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/16-beijing-film-academy.jpg" alt="北京电影学院旧校门实景" loading="lazy">
+  <img src="/images/jing-tian-biography/16-beijing-film-academy.jpg" alt="北京电影学院旧校门实景" loading="lazy" width="1600" height="1200">
   <figcaption>图 4｜北京电影学院旧校门。景甜于 2007 年进入表演系本科班，2011 年毕业。照片拍摄于 2004 年，接近她入学前后的校园面貌。摄影：Brian Eng；经 <a href="https://commons.wikimedia.org/wiki/File:Beijing_Film_Academy.jpg">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/deed.zh-hans">CC BY-SA 2.0</a>。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/01-2007-bfa-opening.jpg" alt="2007年北京电影学院开学时期的景甜" loading="lazy">
+  <img src="/images/jing-tian-biography/01-2007-bfa-opening.jpg" alt="2007年北京电影学院开学时期的景甜" loading="lazy" width="549" height="402">
   <figcaption>图 5｜2007 年北电开学时期的景甜。同期门户新闻把她包装为刚入学的“清纯才女”，这类校园照片随后在早期社交网络传播。来源：<a href="https://ent.sina.com.cn/s/m/2007-09-17/19581720030.shtml">新浪娱乐，2007 年 9 月 17 日</a>；版权归原摄影者或新浪所有。</figcaption>
 </figure>
 
@@ -192,7 +192,7 @@ header:
 2009 年初，《一个女人的史诗》播出。剧集改编自严歌苓小说，赵薇饰演田苏菲，刘烨饰演欧阳萸；景甜饰演两人的女儿欧阳雪后期阶段，从十几岁演到二十多岁，并演唱片头曲《女人如诗》。这是她第一部播出的电视剧。[^epic]
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/02-2009-womans-epic.jpg" alt="一个女人的史诗拍摄期间景甜赵薇刘烨接受采访" loading="lazy">
+  <img src="/images/jing-tian-biography/02-2009-womans-epic.jpg" alt="一个女人的史诗拍摄期间景甜赵薇刘烨接受采访" loading="lazy" width="500" height="370">
   <figcaption>图 6｜《一个女人的史诗》拍摄期间，景甜与赵薇、刘烨接受媒体采访。她第一次演电视剧，就进入两位成熟演员构成的核心家庭关系。来源：<a href="https://ent.sina.com.cn/v/m/2009-01-24/16192355965.shtml">新浪娱乐，2009 年 1 月 24 日</a>；版权归原摄影者、片方或新浪所有。</figcaption>
 </figure>
 
@@ -207,7 +207,7 @@ header:
 2010 年 7 月，《我的美女老板》上映。影片改编自网络小说，何润东饰演普通职员大雄，景甜一人承担“小爱”与“Emma”两个身份：前者活泼、会捉弄人，后者是冷静强势的企业管理者。无论把它理解为双重身份还是性格反差，电影都要求她用造型、节奏和表情区分同一张脸的两种功能。[^boss]
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/03-2010-my-belle-boss.jpg" alt="2010年景甜何润东印小天做客新浪宣传我的美女老板" loading="lazy">
+  <img src="/images/jing-tian-biography/03-2010-my-belle-boss.jpg" alt="2010年景甜何润东印小天做客新浪宣传我的美女老板" loading="lazy" width="550" height="367">
   <figcaption>图 7｜2010 年 7 月，何润东、景甜、印小天做客新浪宣传《我的美女老板》。这是景甜第一次以院线爱情片核心主演身份进行密集宣传。来源：<a href="https://ent.sina.com.cn/m/c/2010-07-26/19303030004.shtml">新浪娱乐访谈实录</a>；版权归原摄影者或新浪所有。</figcaption>
 </figure>
 
@@ -230,7 +230,7 @@ header:
 影片由金琛执导，以孙膑、庞涓故事为框架。孙红雷、吴镇宇、金喜善、中井贵一、姜武等来自中国内地、香港、韩国和日本的知名演员共同出演，公开宣传称投资约 1.5 亿元。景甜饰演田忌之女田夕，是最明确的女主角之一。影片宣传期，她刚到大学毕业前后，资历与阵容之间的差距极为醒目。媒体直接追问：这么多成熟明星，为什么围绕一名新人展开？[^warring]
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/04-2011-warring-states-interview.jpg" alt="景甜在电影战国中的田夕古装造型" loading="lazy">
+  <img src="/images/jing-tian-biography/04-2011-warring-states-interview.jpg" alt="景甜在电影战国中的田夕古装造型" loading="lazy" width="300" height="187">
   <figcaption>图 8｜《战国》中田夕的宣传造型。影片把刚毕业前后的景甜放在孙红雷、吴镇宇、金喜善、中井贵一、姜武等成熟演员之间，资源配置与表演资历的反差由此成为长期争议。来源：<a href="https://ent.sina.com.cn/m/c/2011-04-20/10543287113.shtml">新浪转载的 2011 年专访</a>；版权归片方或原媒体所有。</figcaption>
 </figure>
 
@@ -261,7 +261,7 @@ header:
 《超时空救兵》以现代人与唐代时空错位制造喜剧，景甜饰演灵芝郡主；《影子爱人》中，她与张柏芝、权相佑等同片；《新妈妈再爱我一次》则借用经典片名的情感记忆，让她与陆毅、童星迷你彬构成家庭关系。后者宣传时，她谈到为了演母亲观察和回忆自己的母亲，也在片场面对儿童演员的即时反应。
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/05-2012-new-mom-premiere.jpg" alt="2012年新妈妈再爱我一次首映礼上的景甜" loading="lazy">
+  <img src="/images/jing-tian-biography/05-2012-new-mom-premiere.jpg" alt="2012年新妈妈再爱我一次首映礼上的景甜" loading="lazy" width="263" height="410">
   <figcaption>图 9｜2012 年《新妈妈再爱我一次》首映活动上的景甜。来源：<a href="https://ent.sina.com.cn/m/c/2012-11-06/17293781332.shtml">新浪娱乐，2012 年 11 月 6 日</a>；版权归摄影者王黎、片方或新浪所有。</figcaption>
 </figure>
 
@@ -290,7 +290,7 @@ header:
 《警察故事2013》由丁晟执导，成龙饰演内地刑警钟文，景甜饰演他的女儿苗苗，刘烨饰演酒吧老板武江。故事把主要人物困在一个封闭酒吧，以绑架、旧案和父女关系推进。苗苗的叛逆、对父亲的怨恨以及危机中的和解，构成影片情感核心。
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/06-2013-police-story-event.jpg" alt="2013年警察故事2013发布会上的成龙景甜和丁晟" loading="lazy">
+  <img src="/images/jing-tian-biography/06-2013-police-story-event.jpg" alt="2013年警察故事2013发布会上的成龙景甜和丁晟" loading="lazy" width="550" height="366">
   <figcaption>图 10｜2013 年 10 月《警察故事2013》发布会，成龙、景甜与导演丁晟启动宣传装置。来源：<a href="https://ent.sina.com.cn/m/c/2013-10-29/23404033010.shtml">新浪娱乐现场报道</a>；版权归原摄影者、片方或新浪所有。</figcaption>
 </figure>
 
@@ -311,7 +311,7 @@ header:
 2014 年春节，《澳门风云》上映。周润发重回“赌片”类型，谢霆锋、景甜等共同主演。景甜饰演内地女警洛欣，既有动作、卧底任务，也被安排与周润发饰演的石一坚产生带喜剧色彩的暧昧互动。影片依靠春节档、周润发品牌和王晶类型片经验取得可观票房，进一步抬高景甜的参演影片累计数字。[^macau]
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/24-2014-macau-still.jpg" alt="电影澳门风云中景甜饰演的洛欣" loading="lazy">
+  <img src="/images/jing-tian-biography/24-2014-macau-still.jpg" alt="电影澳门风云中景甜饰演的洛欣" loading="lazy" width="550" height="366">
   <figcaption>图 11｜《澳门风云》中景甜饰演女警洛欣。影片让她继甄子丹、成龙之后与周润发合作，早期商业片履历至此几乎集齐一代华语动作与类型片巨星。来源：<a href="https://ent.sina.com.cn/m/c/2014-02-05/17254092143.shtml">新浪娱乐／片方物料</a>；版权归电影出品方所有。</figcaption>
 </figure>
 
@@ -336,7 +336,7 @@ header:
 《大玉儿传奇》则要求更大年龄跨度。她从草原少女演到经历清初政治变局的孝庄人物，情绪基调比《班淑传奇》沉重。景甜在宣传中把两部戏的差异概括为：前者拍摄时常处于轻快状态，后者大量哭戏，人物不断被命运推向权力中心。[^2015]
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/07-2015-dayuer.jpg" alt="大玉儿传奇中景甜的大玉儿造型" loading="lazy">
+  <img src="/images/jing-tian-biography/07-2015-dayuer.jpg" alt="大玉儿传奇中景甜的大玉儿造型" loading="lazy" width="300" height="200">
   <figcaption>图 12｜《大玉儿传奇》中的景甜。她要从少女演到年长政治人物，这类长剧经验开始补足电影角色常被压缩的问题。来源：<a href="https://ent.sina.com.cn/v/m/2015-11-20/doc-ifxkwuwx0239048.shtml">新浪娱乐／片方剧照</a>；版权归剧集出品方所有。</figcaption>
 </figure>
 
@@ -359,12 +359,12 @@ header:
 训练内容包括英文台词与情绪表达、刀枪棍棒、骑乘和大量威亚。她不仅要让美国观众听懂英语，还要在非母语里维持指挥官的节奏；不仅要完成动作，还要在张艺谋高度设计化的五军视觉中保持队形和力量感。舞蹈学校留下的身体纪律，在这里被转译为工业片能力。
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/17-great-wall-real.jpg" alt="慕田峪长城实景" loading="lazy">
+  <img src="/images/jing-tian-biography/17-great-wall-real.jpg" alt="慕田峪长城实景" loading="lazy" width="1600" height="1197">
   <figcaption>图 13｜长城实景。《长城》不是历史片，而是把饕餮、五军与城防重新设计成英语奇幻动作片；真实古迹与电影世界必须区分。照片：Velatrix，2006；经 <a href="https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG">Wikimedia Commons</a>，CC0。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/08-2016-great-wall.jpg" alt="2016年长城宣传期景甜接受媒体采访" loading="lazy">
+  <img src="/images/jing-tian-biography/08-2016-great-wall.jpg" alt="2016年长城宣传期景甜接受媒体采访" loading="lazy" width="630" height="424">
   <figcaption>图 14｜2016 年《长城》宣传期，景甜接受媒体采访。她在片中饰演鹤军将领林梅，是马特·达蒙之外戏份最重的角色之一。来源：<a href="https://ent.sina.com.cn/m/f/2016-12-15/doc-ifxytqax6098097.shtml">新浪娱乐专访</a>；版权归原摄影者或新浪所有。</figcaption>
 </figure>
 
@@ -397,7 +397,7 @@ header:
 《金刚：骷髅岛》由 Jordan Vogt-Roberts 执导，汤姆·希德勒斯顿、布丽·拉尔森、塞缪尔·杰克逊、约翰·古德曼等主演。景甜饰演生物学家 San，随考察队进入骷髅岛。她为拍摄进行体能训练，在剧组待了数月，也接受英文采访。
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/18-2017-kong-interview.jpg" alt="景甜为金刚骷髅岛接受华纳兄弟泰国官方采访" loading="lazy">
+  <img src="/images/jing-tian-biography/18-2017-kong-interview.jpg" alt="景甜为金刚骷髅岛接受华纳兄弟泰国官方采访" loading="lazy" width="1280" height="720">
   <figcaption>图 15｜景甜为《金刚：骷髅岛》接受采访，背景是影片在越南取景地貌。画面截自 <a href="https://www.youtube.com/watch?v=5hfVpZFhGjA">Warner Bros. Thailand 官方视频</a>，2017 年 3 月 16 日发布；版权归华纳兄弟及相关权利人所有。</figcaption>
 </figure>
 
@@ -438,7 +438,7 @@ header:
 2017 年接受新浪专访时，她说选戏不只看外界认定是否“适合”，还看自己是否产生创作欲望；拍《金刚》时在剧组等了数月，最终戏份被剪掉不少，她也逐渐理解演员不能控制所有结果。她仍把自己称作表演上的“小学生”。[^2017interview]
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/09-2017-interview.jpg" alt="2017年景甜接受新浪娱乐专访的视频画面" loading="lazy">
+  <img src="/images/jing-tian-biography/09-2017-interview.jpg" alt="2017年景甜接受新浪娱乐专访的视频画面" loading="lazy" width="1024" height="576">
   <figcaption>图 16｜2017 年《青禾男高》宣传期的景甜。她在采访中回看北舞训练、《金刚》的删减、《大唐荣耀》的反馈和公众标签。来源：<a href="https://ent.sina.com.cn/2017-07-18/doc-ifyiakur9177663.shtml">新浪娱乐专访视频</a>；版权归新浪所有。</figcaption>
 </figure>
 
@@ -449,7 +449,7 @@ header:
 2018 年 3 月，《环太平洋：雷霆再起》在中美同步上映。景甜饰演邵氏工业负责人邵丽雯，一个开发无人机甲系统的年轻企业家与技术天才。相较《金刚》中台词有限的 San，邵丽雯有更清晰的剧情功能：她的公司、技术选择与无人机甲危机直接相关，角色也从冷静强势的竞争者转为参与对抗灾难的行动者。
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/19-2018-pacific-rim-interview.jpg" alt="景甜为环太平洋雷霆再起接受英文采访" loading="lazy">
+  <img src="/images/jing-tian-biography/19-2018-pacific-rim-interview.jpg" alt="景甜为环太平洋雷霆再起接受英文采访" loading="lazy" width="1280" height="720">
   <figcaption>图 17｜《环太平洋：雷霆再起》宣传采访中的景甜，背景为片中邵氏工业视觉标识。画面截自 <a href="https://www.youtube.com/watch?v=h5_HoX4ojPU">The Movie Times 采访视频</a>；影片官方资料见 <a href="https://www.universalpicturesathome.com/movies/pacific-rim-uprising">Universal Pictures</a>。版权归采访制作方、环球影业或相关权利人所有。</figcaption>
 </figure>
 
@@ -482,7 +482,7 @@ header:
 2019 年，《一场遇见爱情的旅行》播出。毛卫宁执导，陈晓饰演卧底缉毒警察金小天，景甜饰演因一幅名画卷入案件的白领李心月。剧集将公路、爱情、警匪和悬疑结合，在多地实景中拍摄。她有抓真蛇、房车旅行、追查父亲往事等情节，与过去宫廷或怪兽片相比更接近日常人物。[^journey]
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/23-2019-interview.jpg" alt="2019年接受新京报采访的景甜生活照" loading="lazy">
+  <img src="/images/jing-tian-biography/23-2019-interview.jpg" alt="2019年接受新京报采访的景甜生活照" loading="lazy" width="400" height="532">
   <figcaption>图 18｜2019 年《新京报》采访配图。她在采访里回顾《长城》前的高强度动作训练、《金刚》的体能准备，并说过去对自己过于苛刻，今后要留下喘息空间。来源：<a href="https://ent.sina.cn/star/tv/2019-01-14/detail-ihqhqcis5928125.d.html">新浪转载《新京报》</a>；版权归本人、摄影者或原媒体所有。</figcaption>
 </figure>
 
@@ -512,7 +512,7 @@ header:
 2021 年 3 月，《司藤》播出。它很快因云南、香格里拉等实景、旗袍造型、女强男弱关系与奇幻设定形成讨论。景甜的细眉、盘发、站姿、慢语速和带一点讥诮的眼神成为传播中心。观众给她“人间富贵花”“奇迹藤藤”等昵称；更重要的是，这些称呼指向一个具体角色美学，而不只是明星本人长得漂亮。
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/11-2021-rattan-still.jpg" alt="电视剧司藤中景甜身穿旗袍的剧照" loading="lazy">
+  <img src="/images/jing-tian-biography/11-2021-rattan-still.jpg" alt="电视剧司藤中景甜身穿旗袍的剧照" loading="lazy" width="600" height="399">
   <figcaption>图 19｜《司藤》中身穿旗袍的司藤。造型出圈不是单靠服装：演员收敛动作、摄影偏爱实景自然光、人物拥有决定关系方向的权力，几项因素共同构成“司藤感”。来源：<a href="https://www.xinhuanet.com/culturepro/2021-04/01/c_1127281103.htm">新华社转载专访／片方剧照</a>；版权归剧集出品方所有。</figcaption>
 </figure>
 
@@ -551,7 +551,7 @@ header:
 2022 年 1 月，《流光之城》播出。景甜饰演冯世真，一名为了调查家族仇怨进入容家担任家庭教师的女性。角色表面温和，实际有明确目的和行动能力；许魏洲饰演的容嘉上则从学生、少爷和情感对象多个位置与她拉扯。
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/12-2022-city-of-streamer.jpg" alt="流光之城中许魏洲和景甜的官方宣传照" loading="lazy">
+  <img src="/images/jing-tian-biography/12-2022-city-of-streamer.jpg" alt="流光之城中许魏洲和景甜的官方宣传照" loading="lazy" width="1600" height="1067">
   <figcaption>图 20｜《流光之城》官方宣传照。冯世真延续了《司藤》之后“复古造型 + 有判断力的成年女性”路线，但人物目标、阶级处境与情感关系不同。图片由爱奇艺提供，取自<a href="https://www.mirrormedia.mg/story/20220302ent019">镜周刊报道</a>；版权归爱奇艺及剧集出品方所有。</figcaption>
 </figure>
 
@@ -586,7 +586,7 @@ header:
 《灼灼风流》改编自《曾风流》，景甜饰演慕灼华，一个拒绝把婚姻当作唯一命运、希望通过考试与仕途实现抱负的女性。冯绍峰饰演经历战场创伤的刘衍，两人的关系强调相互理解与共同承担，而不是女主放弃事业换取爱情。
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/20-2023-zhuohua-interview.jpg" alt="景甜为灼灼风流接受官方入戏访谈的画面" loading="lazy">
+  <img src="/images/jing-tian-biography/20-2023-zhuohua-interview.jpg" alt="景甜为灼灼风流接受官方入戏访谈的画面" loading="lazy" width="1280" height="720">
   <figcaption>图 21｜2023 年《灼灼风流》官方“入戏”访谈画面。景甜把慕灼华概括为清醒、向往事业的女性。截自 <a href="https://www.youtube.com/watch?v=9d3WgKOGmzs">腾讯视频／WeTV 官方采访</a>；版权归腾讯视频及剧集出品方所有。</figcaption>
 </figure>
 
@@ -605,12 +605,12 @@ header:
 2024 年，《四海重明》播出，景甜饰演为救母亲踏入仙途的医者南颜，张凌赫饰演隐藏身份的嵇炀。剧集将修仙、医术、母女关系和爱情结合，南颜的能力入口不是天生权位，而是治病与寻找救母方法。
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/21-2024-loves-rebellion.jpg" alt="四海重明官方预告中景甜和张凌赫" loading="lazy">
+  <img src="/images/jing-tian-biography/21-2024-loves-rebellion.jpg" alt="四海重明官方预告中景甜和张凌赫" loading="lazy" width="1280" height="720">
   <figcaption>图 22｜《四海重明》官方预告缩略图，景甜饰演南颜、张凌赫饰演嵇炀。截自 <a href="https://www.youtube.com/watch?v=mNy3DYjt9o8">iQIYI TW 官方预告</a>；版权归爱奇艺及剧集出品方所有。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/13-2024-reborn-for-love.jpg" alt="四海重明中景甜古装造型的授权剧照截图" loading="lazy">
+  <img src="/images/jing-tian-biography/13-2024-reborn-for-love.jpg" alt="四海重明中景甜古装造型的授权剧照截图" loading="lazy" width="585" height="720">
   <figcaption>图 23｜2024 年《四海重明》中的景甜。原图来自爱奇艺 Indonesia 以 Creative Commons 方式发布的视频截图；经 <a href="https://commons.wikimedia.org/wiki/File:Jing_Tian.jpg">Wikimedia Commons</a>，CC BY 3.0。</figcaption>
 </figure>
 
@@ -623,7 +623,7 @@ header:
 2025 年 3 月，《似锦》播出。景甜饰演东平伯府四姑娘姜似，张晚意饰演郁锦。故事从女主前世的死亡开启，她带着记忆回到关键节点，试图改变自己和家人的命运。
 
 <figure class="technical-figure">
-  <img src="/images/jing-tian-biography/22-2025-si-jin.jpg" alt="似锦官方预告中张晚意和景甜的婚礼造型" loading="lazy">
+  <img src="/images/jing-tian-biography/22-2025-si-jin.jpg" alt="似锦官方预告中张晚意和景甜的婚礼造型" loading="lazy" width="1280" height="720">
   <figcaption>图 24｜《似锦》官方海外预告画面，张晚意与景甜以婚礼造型相对。截自 <a href="https://www.youtube.com/watch?v=N794yFTKn_k">官方发行预告</a>；版权归腾讯视频、WeTV 或剧集出品方所有。</figcaption>
 </figure>
 

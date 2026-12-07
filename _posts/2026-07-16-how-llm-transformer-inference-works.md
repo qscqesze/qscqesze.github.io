@@ -16,7 +16,7 @@ header:
 
 > 从一句提示词进入服务器，到屏幕上蹦出第一个字：一篇写给普通人的 Transformer 推理全流程
 
-![大模型推理全流程](/images/llm-transformer-inference/inference-pipeline.png)
+![大模型推理全流程](/images/llm-transformer-inference/inference-pipeline.png){: width="1600" height="900"}
 
 你在聊天框里输入：“小明有 3 个苹果，又买了 2 个，一共有几个？”几秒后，大模型回答：“5 个。”
 
@@ -127,7 +127,7 @@ header:
 
 ## 六、核心车间：一层 Transformer 到底做什么？
 
-![一个 Transformer 块的内部结构](/images/llm-transformer-inference/transformer-block.png)
+![一个 Transformer 块的内部结构](/images/llm-transformer-inference/transformer-block.png){: width="1400" height="900"}
 
 大模型会把输入向量依次送过很多个 Transformer 块。不同模型的细节不同，但一个现代 decoder-only 模型的典型块可以简化为：
 
@@ -151,7 +151,7 @@ y = a + FFN(Norm(a))
 
 ### 1. 自注意力：决定“此刻应该重点看谁”
 
-![Q、K、V 注意力机制示意](/images/llm-transformer-inference/qkv-attention.png)
+![Q、K、V 注意力机制示意](/images/llm-transformer-inference/qkv-attention.png){: width="1600" height="900"}
 
 自注意力是 Transformer 最有代表性的部件。对每个位置的输入向量，模型通过三组学习到的矩阵，算出三个新向量：
 
@@ -221,7 +221,7 @@ Attention(Q, K, V) = softmax(QKᵀ / √d + Mask) · V
 
 ## 八、真正上线时：Prefill、Decode 与 KV Cache
 
-![Prefill、Decode 与 KV Cache](/images/llm-transformer-inference/prefill-decode-kv-cache.png)
+![Prefill、Decode 与 KV Cache](/images/llm-transformer-inference/prefill-decode-kv-cache.png){: width="1600" height="900"}
 
 如果每生成一个新 token，都把之前几千个 token 从头算一遍，成本会非常高。现代推理系统通常把过程分成两个阶段。
 

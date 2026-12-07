@@ -53,7 +53,7 @@ Keywords: planned economy; market economy; mixed economy; shortage economy; mark
 本文回答三个问题：第一，两种机制分别如何处理知识、激励、投资、创新、分配与风险？第二，为什么相同标签下会出现显著不同的历史绩效？第三，怎样将历史经验转化为可检验、可发表的研究议题？文章的中心论点是，制度优劣具有任务依赖性。有效比较的单位不是抽象的“主义”，而是“任务特征—协调机制—治理约束”的匹配关系。
 
 <figure>
-  <img src="/images/planned-market-economies/01_ford_assembly_1913.jpg" alt="1913年美国福特汽车移动装配线上的工人" loading="lazy">
+  <img src="/images/planned-market-economies/01_ford_assembly_1913.jpg" alt="1913年美国福特汽车移动装配线上的工人" loading="lazy" width="1920" height="1386">
   <figcaption>图1｜1913年，美国密歇根州高地公园福特汽车首条移动装配线上的工人。市场企业以价格和竞争连接外部世界，内部却依靠工程标准、层级命令与产量安排协调。作者不详；美国国家档案馆藏，经 <a href="https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg">Wikimedia Commons</a>；美国公共领域。</figcaption>
 </figure>
 
@@ -93,7 +93,7 @@ Keywords: planned economy; market economy; mixed economy; shortage economy; mark
 20世纪20年代末以后，苏联以五年计划、国有企业、统购统销和行政配置推动重工业化。其制度优势是能够在资本稀缺和外部安全压力下，把资源从农业与消费部门迅速转向钢铁、机械、电力和国防。艾伦（Allen, 2003）认为，苏联工业化不能只用低效率概括，其投资动员确实形成了工业能力；但这一过程伴随强制集体化、消费压缩、饥荒与严重的人身代价，且后期增长越来越受到低生产率与创新不足约束。
 
 <figure>
-  <img src="/images/planned-market-economies/02_dnieper_dam_1928_1931.jpg" alt="1928至1931年苏联第聂伯河水电站大坝建设现场" loading="lazy">
+  <img src="/images/planned-market-economies/02_dnieper_dam_1928_1931.jpg" alt="1928至1931年苏联第聂伯河水电站大坝建设现场" loading="lazy" width="600" height="402">
   <figcaption>图2｜1928—1931年，第聂伯河水电站大坝建设。它体现集中计划对长期、大规模基础设施的动员能力，也提醒我们核算被压缩的消费、替代方案与社会成本。作者不详；俄罗斯能源博物馆来源，经 <a href="https://commons.wikimedia.org/wiki/File:Construction_of_the_Dnieper_Hydroelectric_Power_Station_dam.jpg">Wikimedia Commons</a>；公共领域。</figcaption>
 </figure>
 
@@ -106,14 +106,14 @@ Keywords: planned economy; market economy; mixed economy; shortage economy; mark
 19世纪工业资本主义扩展了分工、贸易与技术创新，也带来工伤、贫民化、周期性失业和垄断。1929年后，大萧条使银行倒闭、需求收缩和长期失业相互强化，表明价格与工资下降并不必然快速恢复充分就业。凯恩斯（Keynes, 1936）由此强调总需求不足和预期不稳定，主张财政与货币政策承担宏观稳定责任。
 
 <figure>
-  <img src="/images/planned-market-economies/03_chicago_soup_line_1931.jpg" alt="1931年芝加哥失业者在救济餐点外排队" loading="lazy">
+  <img src="/images/planned-market-economies/03_chicago_soup_line_1931.jpg" alt="1931年芝加哥失业者在救济餐点外排队" loading="lazy" width="1920" height="1563">
   <figcaption>图3｜1931年2月，芝加哥失业者在免费餐点外排队。照片记录金融恐慌、需求坍缩与失业相互强化时的社会后果。作者不详；美国国家档案馆藏，经 <a href="https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927.jpg">Wikimedia Commons</a>；美国公共领域。</figcaption>
 </figure>
 
 1931年芝加哥救济餐点外的失业者队伍记录了市场危机的社会后果。它不能证明市场在常态下无效，却说明当金融恐慌、资产负债表衰退和需求坍缩相互强化时，依赖个体调整可能把私人困境转化为系统性失业。
 
 <figure>
-  <img src="/images/planned-market-economies/04_migrant_mother_1936.jpg" alt="多萝西娅·兰格1936年拍摄的移民母亲及其子女" loading="lazy">
+  <img src="/images/planned-market-economies/04_migrant_mother_1936.jpg" alt="多萝西娅·兰格1936年拍摄的移民母亲及其子女" loading="lazy" width="1920" height="2420">
   <figcaption>图4｜多萝西娅·兰格（Dorothea Lange）1936年的《移民母亲》：弗洛伦斯·欧文斯·汤普森及其子女。照片使抽象的失业与价格崩溃呈现为家庭层面的营养、迁徙和尊严危机。美国国会图书馆与荷兰国立博物馆来源，经 <a href="https://commons.wikimedia.org/wiki/File:Migrant_mother,_1936,_RP-F-F17668.jpg">Wikimedia Commons</a>；CC0 1.0。</figcaption>
 </figure>
 
@@ -122,14 +122,14 @@ Keywords: planned economy; market economy; mixed economy; shortage economy; mark
 新政并非一套单一的“计划经济”方案，而是银行监管、社会保障、农业与劳工政策、公共工程和宏观管理的组合。其历史意义在于重塑市场运行的制度基础，而不是以行政命令取代全部价格。关于新政对复苏速度的净效应，经济史研究仍有争论；较稳妥的结论是，它建立了长期影响深远的金融与社会政策框架，而二战时期的大规模财政动员最终消除了美国的高失业。
 
 <figure>
-  <img src="/images/planned-market-economies/05_wpa_road_workers_1930s.jpg" alt="20世纪30年代美国公共事业振兴署工人在波士顿修路" loading="lazy">
+  <img src="/images/planned-market-economies/05_wpa_road_workers_1930s.jpg" alt="20世纪30年代美国公共事业振兴署工人在波士顿修路" loading="lazy" width="1600" height="1080">
   <figcaption>图5｜20世纪30年代，美国公共事业振兴署（WPA）工人在波士顿多切斯特修路。公共就业把闲置劳动力转向地方基础设施，是混合经济中“公共目标与融资—工程组织与地方知识”结合的实例。摄影：Paul Alciere，经 <a href="https://commons.wikimedia.org/wiki/File:Italian_WPA_workers_doing_roadwork_in_Dorchester_(Boston),_1930s.jpg">Wikimedia Commons</a>；权利继承人释入公共领域。</figcaption>
 </figure>
 
 公共就业项目把失业劳动力用于道路等地方基础设施，展示了混合经济的典型逻辑：政府设定公共目标并融资，具体劳动过程仍依靠工程组织、合同和地方知识。
 
 <figure>
-  <img src="/images/planned-market-economies/06_douglas_dam_1942.jpg" alt="1942年美国田纳西州道格拉斯大坝施工现场" loading="lazy">
+  <img src="/images/planned-market-economies/06_douglas_dam_1942.jpg" alt="1942年美国田纳西州道格拉斯大坝施工现场" loading="lazy" width="1920" height="2508">
   <figcaption>图6｜1942年6月，美国田纳西州道格拉斯大坝早期施工。田纳西河流域管理局同时处理发电、防洪、航运与区域发展目标；大型工程也需要迁移补偿、生态评估和公开监督。摄影：Alfred T. Palmer；美国国会图书馆FSA/OWI档案，经 <a href="https://commons.wikimedia.org/wiki/File:Douglas_Dam_Construction.jpg">Wikimedia Commons</a>；美国公共领域。</figcaption>
 </figure>
 
@@ -140,14 +140,14 @@ Keywords: planned economy; market economy; mixed economy; shortage economy; mark
 战后西欧形成社会市场经济和福利国家：竞争性市场、集体谈判、社会保险、公共教育和宏观管理并存。西德的价格改革、货币稳定、马歇尔计划援助、欧洲市场接入与原有工业能力共同作用，推动“经济奇迹”。东德则在国有制和中央计划下优先恢复工业并提供就业与基本服务，但长期受到消费品选择、创新激励、对外贸易约束和政治封闭的影响。
 
 <figure>
-  <img src="/images/planned-market-economies/07_marshall_plan_west_berlin.jpg" alt="约1949年西柏林重建工人与马歇尔计划援助标识" loading="lazy">
+  <img src="/images/planned-market-economies/07_marshall_plan_west_berlin.jpg" alt="约1949年西柏林重建工人与马歇尔计划援助标识" loading="lazy" width="1849" height="1960">
   <figcaption>图7｜约1949年，西柏林重建工人与马歇尔计划援助标识。市场化重建并非简单的“国家退出”，而是外援、公共投资、货币制度与国际市场准入共同创造私人投资条件。美国国家档案馆NAID 541691，经 <a href="https://commons.wikimedia.org/wiki/File:Marshallplanhilfe.gif">Wikimedia Commons</a>；美国公共领域。</figcaption>
 </figure>
 
 西柏林重建中的马歇尔计划标识提醒我们，市场化重建从来不是“国家退出”：外援、公共投资、货币制度与国际市场准入共同创造了私人投资能够发生的环境。
 
 <figure>
-  <img src="/images/planned-market-economies/08_east_germany_grocery_1980.jpg" alt="1980年东德哈雷的一家食品商店" loading="lazy">
+  <img src="/images/planned-market-economies/08_east_germany_grocery_1980.jpg" alt="1980年东德哈雷的一家食品商店" loading="lazy" width="1920" height="1263">
   <figcaption>图8｜1980年12月，东德哈雷的一家食品商店。评价计划供给不能只看总产量，还应观察可得性、品种、质量、排队时间和非正式交换。摄影：Dietmar Rabich，经 <a href="https://commons.wikimedia.org/wiki/File:Halle_(Saale)_--_1980_--_7.jpg">Wikimedia Commons</a>；CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -158,7 +158,7 @@ Keywords: planned economy; market economy; mixed economy; shortage economy; mark
 20世纪70年代末以来，中国改革采取渐进、试点和双轨方式：家庭联产承包提高农业激励，乡镇企业扩大非国有供给，经济特区引入外资与出口竞争，价格和所有制改革逐步推进。与一次性取消旧制度相比，这一路径保留了部分组织能力和利益补偿空间，同时让市场在边际上扩张。世界银行与国务院发展研究中心的联合研究把长期减贫与农业生产率提高、工业化、城镇化、基础设施、对外开放和有针对性的扶贫共同联系起来（World Bank & DRC, 2022）。
 
 <figure>
-  <img src="/images/planned-market-economies/09_shanghai_market_1980s.jpg" alt="20世纪80年代上海老城巷道与食品小贩" loading="lazy">
+  <img src="/images/planned-market-economies/09_shanghai_market_1980s.jpg" alt="20世纪80年代上海老城巷道与食品小贩" loading="lazy" width="592" height="928">
   <figcaption>图9｜20世纪80年代，上海老城巷道与售卖食品的小贩。改革初期的微型交易允许地方知识、需求变化与个体试错重新进入资源配置。摄影：Marcy Hargan，经 <a href="https://commons.wikimedia.org/wiki/File:China,_1980s_(83586252).jpg">Wikimedia Commons</a>；CC BY 2.0。</figcaption>
 </figure>
 
@@ -169,7 +169,7 @@ Keywords: planned economy; market economy; mixed economy; shortage economy; mark
 东欧和前苏联的转轨进一步表明，价格放开与私有化并不能自动生成竞争市场。市场需要产权登记、可信货币、银行监管、税收能力、破产制度、法院和反垄断规则。卡尔沃与弗伦克尔（Calvo & Frenkel, 1991）强调转轨阶段金融市场与预期管理的重要性；戈多伊和斯蒂格利茨（Godoy & Stiglitz, 2006）则发现，法治制度比私有化速度更稳定地解释增长差异。世界银行1996年报告也把“从计划到市场”界定为制度建设，而非单纯的国家撤退。
 
 <figure>
-  <img src="/images/planned-market-economies/10_berlin_wall_1989.jpg" alt="1989年11月柏林墙开放期间勃兰登堡门附近的人群" loading="lazy">
+  <img src="/images/planned-market-economies/10_berlin_wall_1989.jpg" alt="1989年11月柏林墙开放期间勃兰登堡门附近的人群" loading="lazy" width="1119" height="1663">
   <figcaption>图10｜1989年11月，柏林墙开放期间勃兰登堡门附近的人群。统一后的资本转移、汇率选择、产业重组与人口流动说明，制度切换会产生真实而不均等的过渡成本。摄影：Sue Ream，经 <a href="https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg">Wikimedia Commons</a>；CC BY 3.0。</figcaption>
 </figure>
 
@@ -213,7 +213,7 @@ Keywords: planned economy; market economy; mixed economy; shortage economy; mark
 | 稳定 | 危机动员与战略储备 | 单点决策失误 | 分散替代与局部适应 | 系统性金融风险 |
 
 <figure>
-  <img src="/images/planned-market-economies/11_nyse_trading_floor.jpg" alt="纽约证券交易所交易大厅" loading="lazy">
+  <img src="/images/planned-market-economies/11_nyse_trading_floor.jpg" alt="纽约证券交易所交易大厅" loading="lazy" width="1632" height="2048">
   <figcaption>图11｜纽约证券交易所交易大厅。资本市场能迅速汇集预期、形成价格并交易风险，也可能因杠杆、信息不对称和羊群行为放大波动。摄影：Carol M. Highsmith；美国国会图书馆藏，经 <a href="https://commons.wikimedia.org/wiki/File:No_Known_Restrictions_Trading_Floor,_New_York_Stock_Exchange_(Highsmith_LOC)_(6718386525).jpg">Wikimedia Commons</a>；无已知版权限制／摄影者释入公共领域。</figcaption>
 </figure>
 
@@ -265,7 +265,7 @@ Keywords: planned economy; market economy; mixed economy; shortage economy; mark
 日本、韩国等东亚经济体保留私有企业和国际市场检验，同时由公共机构协调信贷、技术引进、基础设施与出口目标。其关键不是政府“挑选赢家”这一表面动作，而是国家与企业之间既嵌入又相对自主：政府理解产业信息，却能以出口、生产率和偿债等绩效要求撤回支持（Evans, 1995）。若只有补贴而无纪律，产业政策就会退化为寻租。
 
 <figure>
-  <img src="/images/planned-market-economies/13_pohang_korea_nasa_2009.jpg" alt="2009年从国际空间站拍摄的韩国浦项港口和钢铁工业区" loading="lazy">
+  <img src="/images/planned-market-economies/13_pohang_korea_nasa_2009.jpg" alt="2009年从国际空间站拍摄的韩国浦项港口和钢铁工业区" loading="lazy" width="960" height="1440">
   <figcaption>图13｜2009年6月，从国际空间站拍摄的韩国浦项港、钢铁工业区与城市。韩国追赶结合了国家信贷和产业目标，也利用出口市场检验成本与质量。NASA/JSC，第20远征队，经 <a href="https://commons.wikimedia.org/wiki/File:Pohang_Korea_ISS020-E-09011_lrg.jpg">Wikimedia Commons</a>；美国公共领域。</figcaption>
 </figure>
 
@@ -276,7 +276,7 @@ Keywords: planned economy; market economy; mixed economy; shortage economy; mark
 中国改革的早期动力包括生产责任下放、地方试验、非国有部门进入、对外开放和价格逐步放松，同时国家保持基础设施、金融、土地与宏观政策能力。双轨制在一段时期内保护既有承诺并释放边际激励，降低了全面制度断裂的风险；但双轨也可能产生套利和权力租金，因而必须继续推进统一规则、公平竞争和公共服务。
 
 <figure>
-  <img src="/images/planned-market-economies/12_shenzhen_night_street.jpg" alt="深圳市区夜景" loading="lazy">
+  <img src="/images/planned-market-economies/12_shenzhen_night_street.jpg" alt="深圳市区夜景" loading="lazy" width="800" height="600">
   <figcaption>图12｜深圳市区夜景。经济特区、外资、出口制造、基础设施和城市规划共同塑造了这座城市，不能由“市场”或“政府”单独解释。摄影：Joe H.K.，经 <a href="https://commons.wikimedia.org/wiki/File:Shenzhen_night_street.JPG">Wikimedia Commons</a>；作者释入公共领域。</figcaption>
 </figure>
 

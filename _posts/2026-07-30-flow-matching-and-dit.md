@@ -24,7 +24,7 @@ header:
 ---
 
 <figure class="technical-figure">
-  <img src="/images/flow-matching-dit/hero.webp" alt="蓝色噪声粒子沿连续流线逐渐汇聚成一只真实翠鸟的概念图" loading="eager">
+  <img src="/images/flow-matching-dit/hero.webp" alt="蓝色噪声粒子沿连续流线逐渐汇聚成一只真实翠鸟的概念图" loading="eager" width="1536" height="1024">
   <figcaption>如果把生成看成运输，Flow Matching 学的是每时每刻“往哪里走”，DiT 则是计算这个速度的机器。题图为本文原创概念图，不是实验结果。</figcaption>
 </figure>
 
@@ -72,7 +72,7 @@ header:
 | 数值积分 | Euler、Heun、Runge–Kutta 等 | 从随机噪声出发，多次查询速度网络，积分到生成样本 |
 
 <figure class="technical-figure">
-  <img src="/images/flow-matching-dit/dit-flow-stack.svg" alt="VAE、随机插值、DiT 速度网络、时间文本条件和 ODE 采样器组成的完整生成栈" loading="lazy">
+  <img src="/images/flow-matching-dit/dit-flow-stack.svg" alt="VAE、随机插值、DiT 速度网络、时间文本条件和 ODE 采样器组成的完整生成栈" loading="lazy" width="1400" height="820">
   <figcaption>Flow Matching 给出监督信号与连续动力学，DiT 负责拟合速度场；VAE 和 ODE solver 则分别决定表示空间与离散采样过程。</figcaption>
 </figure>
 
@@ -238,7 +238,7 @@ $$
 这是理解 Flow Matching 的分水岭。
 
 <figure class="technical-figure">
-  <img src="/images/flow-matching-dit/conditional-vs-marginal.svg" alt="左侧条件直线桥彼此交叉，右侧条件平均形成单值边缘速度场和弯曲的 ODE 轨迹" loading="lazy">
+  <img src="/images/flow-matching-dit/conditional-vs-marginal.svg" alt="左侧条件直线桥彼此交叉，右侧条件平均形成单值边缘速度场和弯曲的 ODE 轨迹" loading="lazy" width="1400" height="760">
   <figcaption>训练标签来自直线的瞬时速度；网络却不能记住每条配对线，因为推理时输入只有 $(x,t)$。它学到的是所有相容条件速度的后验平均。</figcaption>
 </figure>
 
@@ -379,7 +379,7 @@ $$
 Heun 每步通常需要两次网络评估，所以比较速度时应使用 NFE（number of function evaluations），而不能只报“20 步”。
 
 <figure class="technical-figure">
-  <img src="/images/flow-matching-dit/solver-geometry.svg" alt="弯曲路径的欧拉离散误差与更直路径或二阶求解器的对比" loading="lazy">
+  <img src="/images/flow-matching-dit/solver-geometry.svg" alt="弯曲路径的欧拉离散误差与更直路径或二阶求解器的对比" loading="lazy" width="1400" height="720">
   <figcaption>少步生成取决于整个“场 + 时间参数化 + 求解器”。训练条件线段是直的，只是一个有利起点，不是低 NFE 的充分保证。</figcaption>
 </figure>
 
@@ -495,7 +495,7 @@ Transformer 输出仍是一串 token，需要线性投影回 $p\times p\times C_
 ## 八、真实的 DiT 生成样例，以及它证明不了什么
 
 <figure class="technical-figure">
-  <img src="/images/flow-matching-dit/dit-official-samples.webp" alt="DiT-XL/2 在 ImageNet 上生成的犬、鸟、昆虫、建筑等类别条件样例" loading="lazy">
+  <img src="/images/flow-matching-dit/dit-official-samples.webp" alt="DiT-XL/2 在 ImageNet 上生成的犬、鸟、昆虫、建筑等类别条件样例" loading="lazy" width="1597" height="1064">
   <figcaption>DiT-XL/2 官方项目选取的类别条件样例：上排来自 $512\times512$ 模型，下两排来自 $256\times256$ 模型，并使用 classifier-free guidance。图片来源：<a href="https://www.wpeebles.com/DiT">Peebles 与 Xie 的 DiT 官方项目页</a>，按官方仓库 CC BY-NC 4.0 许可转载并转为 WebP。</figcaption>
 </figure>
 

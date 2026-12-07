@@ -17,7 +17,7 @@ header:
 > **文献范围与证据性质：**本文是一篇批判性叙述综述，资料检索截至 **2026 年 7 月 20 日**。讨论对象主要是沉降到陆坡、深海平原或海沟海底的大型鲸类尸体；浅海鲸尸、人工投放的鲸骨或其他大型脊椎动物尸体可用于机制比较，但不能无条件代表天然深海鲸落。文中的阶段时长是观测范围，不是判定鲸尸死亡时间的固定标尺。
 
 <figure>
-  <img src="/images/whale-fall-ecosystem/succession.svg" alt="深海鲸落从尸体沉降、移动食腐、机会种富集、硫化到可能的礁体阶段的演替示意图" loading="eager">
+  <img src="/images/whale-fall-ecosystem/succession.svg" alt="深海鲸落从尸体沉降、移动食腐、机会种富集、硫化到可能的礁体阶段的演替示意图" loading="eager" width="1600" height="940">
   <figcaption>图 1｜深海鲸落的概念性演替。箭头表示资源与主导过程的变化，而非互不重叠的时间分箱；同一具鲸尸的软组织、骨骼和邻近沉积物可同时处于不同状态。综合 Smith & Baco（2003）、Smith 等（2015）及后续时间序列研究绘制。</figcaption>
 </figure>
 
@@ -120,7 +120,7 @@ $$
 ## 四、微生物是演替的代谢枢纽
 
 <figure>
-  <img src="/images/whale-fall-ecosystem/biogeochemistry.svg" alt="鲸落生态系统中有机质、氧、硫酸盐、硫化氢、甲烷与化能合成生物之间的代谢关系" loading="lazy">
+  <img src="/images/whale-fall-ecosystem/biogeochemistry.svg" alt="鲸落生态系统中有机质、氧、硫酸盐、硫化氢、甲烷与化能合成生物之间的代谢关系" loading="lazy" width="1600" height="960">
   <figcaption>图 2｜鲸落的碳—硫耦合。表层光合作用形成的鲸体有机质在海底被食腐和异养分解；缺氧微环境中的硫酸盐还原与产甲烷产生还原性底物，界面处的化能合成再把部分无机碳转为新生物量。箭头表示主要物质或能量路径，未穷尽氮、铁、锰和磷循环。</figcaption>
 </figure>
 

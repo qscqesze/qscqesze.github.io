@@ -14,7 +14,7 @@ header:
 ---
 
 <figure class="technical-figure">
-  <img src="/images/fields-medal/hero.jpg" alt="金色数学奖章、方格纸与钢笔组成的概念题图">
+  <img src="/images/fields-medal/hero.jpg" alt="金色数学奖章、方格纸与钢笔组成的概念题图" width="1672" height="941">
   <figcaption>题图为数学大奖的概念图，不是菲尔兹奖章实物。</figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ header:
 
 菲尔兹奖的创立者约翰·查尔斯·菲尔兹（John Charles Fields，1863—1932）是加拿大数学家，也是1924年多伦多国际数学家大会的重要组织者。那次大会留下了一笔结余，成为奖章最初的资金来源；菲尔兹去世时又把遗产的一部分留给奖项基金。
 
-![约翰·查尔斯·菲尔兹肖像](/images/fields-medal/john-charles-fields.jpg){: width="260" loading="lazy" }
+![约翰·查尔斯·菲尔兹肖像](/images/fields-medal/john-charles-fields.jpg){: width="260" loading="lazy" height="344"}
 
 *约翰·查尔斯·菲尔兹。图片来自 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:John_charles_fields.jpg)，作者不详，美国公共领域。*
 
@@ -63,8 +63,8 @@ header:
 
 <figure class="technical-figure">
   <div class="fields-medal-image-pair">
-    <img src="/images/fields-medal/medal-front.jpg" alt="菲尔兹奖章正面，刻有阿基米德侧面像">
-    <img src="/images/fields-medal/medal-back.jpg" alt="菲尔兹奖章背面，刻有球体内接圆柱图案">
+    <img src="/images/fields-medal/medal-front.jpg" alt="菲尔兹奖章正面，刻有阿基米德侧面像" width="1600" height="1539">
+    <img src="/images/fields-medal/medal-back.jpg" alt="菲尔兹奖章背面，刻有球体内接圆柱图案" width="1600" height="1575">
   </div>
   <figcaption>菲尔兹奖章正反面。摄影：Stefan Zachow / IMU；图片已由作者释放至公共领域，来源见 Wikimedia Commons 的<a href="https://commons.wikimedia.org/wiki/File:FieldsMedalFront.jpg">正面</a>与<a href="https://commons.wikimedia.org/wiki/File:FieldsMedalBack.jpg">背面</a>页面。</figcaption>
 </figure>
@@ -119,7 +119,7 @@ header:
 {: .award-comparison-table}
 
 <figure class="technical-figure">
-  <img src="/images/fields-medal/career-window.svg" alt="菲尔兹奖、阿贝尔奖、陈省身奖和数学突破奖的职业阶段比较">
+  <img src="/images/fields-medal/career-window.svg" alt="菲尔兹奖、阿贝尔奖、陈省身奖和数学突破奖的职业阶段比较" width="1200" height="660">
   <figcaption>菲尔兹奖最独特的不是奖金，而是窄年龄窗口。阿贝尔奖和陈省身奖更适合评价完整职业生涯。</figcaption>
 </figure>
 
@@ -191,7 +191,7 @@ header:
 2014年，玛丽亚姆·米尔扎哈尼成为首位女性菲尔兹奖得主；2022年，玛丽娜·维亚佐夫斯卡成为第二位。也就是说，截至2022年的64位入选者中只有两位女性。这个数字不能单独证明某一届委员会的动机，却明确提醒人们：教育机会、职业中断、学术网络和历史偏见，会影响哪些人能够在40岁前进入最可见的研究前沿。[^7]
 
 <figure class="technical-figure">
-  <img src="/images/fields-medal/fields-medallists-2014.jpg" alt="2014年四位菲尔兹奖得主与米尔扎哈尼的女儿在首尔合影">
+  <img src="/images/fields-medal/fields-medallists-2014.jpg" alt="2014年四位菲尔兹奖得主与米尔扎哈尼的女儿在首尔合影" width="1600" height="1200">
   <figcaption>2014年四位得主，从左至右为阿图尔·阿维拉、马丁·海雷尔、玛丽亚姆·米尔扎哈尼和曼朱尔·巴尔加瓦；米尔扎哈尼身旁是她的女儿。摄影：Monsoon0，来源：<a href="https://commons.wikimedia.org/wiki/File:Four_Fields_medallists_plus_epsilon.jpg">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。</figcaption>
 </figure>
 

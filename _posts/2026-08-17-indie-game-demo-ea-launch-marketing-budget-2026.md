@@ -28,7 +28,7 @@ header:
 **作者：qscqesze**　｜　**稿件类型：独立游戏发行计划 / 预算模型 / 案例复盘**
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-marketing-2026/steam-next-fest-2026.jpg" alt="Valve 官方发布的 2026 年 10 月 Steam 新品节横幅" loading="eager">
+  <img src="/images/indie-game-marketing-2026/steam-next-fest-2026.jpg" alt="Valve 官方发布的 2026 年 10 月 Steam 新品节横幅" loading="eager" width="1000" height="150">
   <figcaption>图 1｜2026 年 10 月 Steam 新品节官方横幅。活动在太平洋时间 10 月 19 日 10:00 开始；换算为北京时间，是 10 月 20 日 01:00。来源：<a href="https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/2026october?l=schinese">Steamworks 官方文档</a>；版权归 Valve 所有。</figcaption>
 </figure>
 
@@ -80,7 +80,7 @@ Steam 的资格要求里没有“达到多少愿望单才能参加”的门槛�
 ### 2.1 《背包乱斗》：Demo 不是一次性样片，而是持续更新的产品
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-marketing-2026/backpack-battles.jpg" alt="背包乱斗官方 Steam 商店真实游戏截图" loading="lazy">
+  <img src="/images/indie-game-marketing-2026/backpack-battles.jpg" alt="背包乱斗官方 Steam 商店真实游戏截图" loading="lazy" width="1920" height="1080">
   <figcaption>图 2｜《背包乱斗》的卖点能在单张截图里成立：背包空间、物品组合、对手构筑和自动战斗同时可见。图片为<a href="https://store.steampowered.com/app/2427700/Backpack_Battles/">官方 Steam 商店</a>真实游戏截图；版权归 PlayWithFurcifer 与 IndieArk 所有。</figcaption>
 </figure>
 
@@ -93,7 +93,7 @@ Steam 的资格要求里没有“达到多少愿望单才能参加”的门槛�
 ### 2.2 《Tiny Glade》：先让视觉卖点在社交平台成立
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-marketing-2026/tiny-glade.jpg" alt="Tiny Glade 官方 Steam 商店真实游戏截图" loading="lazy">
+  <img src="/images/indie-game-marketing-2026/tiny-glade.jpg" alt="Tiny Glade 官方 Steam 商店真实游戏截图" loading="lazy" width="1920" height="1080">
   <figcaption>图 3｜《Tiny Glade》几乎不需要文字解释，建筑形变、柔和光照和舒适氛围本身就是可传播内容。图片为<a href="https://store.steampowered.com/app/2198150/Tiny_Glade/">官方 Steam 商店</a>真实游戏截图；版权归 Pounce Light 与 Amplifier Studios 所有。</figcaption>
 </figure>
 
@@ -104,7 +104,7 @@ Steam 的资格要求里没有“达到多少愿望单才能参加”的门槛�
 ### 2.3 《庄园领主》：一次 Demo 可以制造长尾，但长空窗极难复制
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-marketing-2026/manor-lords.jpg" alt="庄园领主官方 Steam 商店真实游戏截图" loading="lazy">
+  <img src="/images/indie-game-marketing-2026/manor-lords.jpg" alt="庄园领主官方 Steam 商店真实游戏截图" loading="lazy" width="1920" height="1080">
   <figcaption>图 4｜《庄园领主》用高辨识度的中世纪聚落与大规模战斗同时满足城市建设和策略玩家。图片为<a href="https://store.steampowered.com/app/1363080/Manor_Lords/">官方 Steam 商店</a>真实游戏截图；版权归 Slavic Magic 与 Hooded Horse 所有。</figcaption>
 </figure>
 
@@ -115,7 +115,7 @@ Steam 的资格要求里没有“达到多少愿望单才能参加”的门槛�
 ### 2.4 《小丑牌》：多轮 Demo，让最后一次节日紧贴发售
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-marketing-2026/balatro.jpg" alt="小丑牌官方 Steam 商店真实游戏截图" loading="lazy">
+  <img src="/images/indie-game-marketing-2026/balatro.jpg" alt="小丑牌官方 Steam 商店真实游戏截图" loading="lazy" width="1920" height="1080">
   <figcaption>图 5｜《小丑牌》的卡牌、倍率、筹码和小丑牌效果构成非常清楚的直播画面，观众能迅速理解一次高分爆发。图片为<a href="https://store.steampowered.com/app/2379780/Balatro/">官方 Steam 商店</a>真实游戏截图；版权归 LocalThunk 与 Playstack 所有。</figcaption>
 </figure>
 
@@ -126,7 +126,7 @@ Steam 的资格要求里没有“达到多少愿望单才能参加”的门槛�
 ### 2.5 《杀戮公主》：把已有社群集中在同一天点燃
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-marketing-2026/slay-the-princess.jpg" alt="杀戮公主官方 Steam 商店真实游戏截图" loading="lazy">
+  <img src="/images/indie-game-marketing-2026/slay-the-princess.jpg" alt="杀戮公主官方 Steam 商店真实游戏截图" loading="lazy" width="1920" height="1078">
   <figcaption>图 6｜《杀戮公主》以鲜明手绘风格和一句高概念命题建立记忆点，非常适合剧情主播制造选择与反应。图片为<a href="https://store.steampowered.com/app/1989270/Slay_the_Princess/">官方 Steam 商店</a>真实游戏截图；版权归 Black Tabby Games 与 Serenity Forge 所有。</figcaption>
 </figure>
 
@@ -137,7 +137,7 @@ Black Tabby Games 在复盘中披露，《杀戮公主》于 2022 年 7 月 25 �
 ### 2.6 《王座陨落》：Demo 与 EA 只隔七周
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-marketing-2026/thronefall.jpg" alt="王座陨落官方 Steam 商店真实游戏截图" loading="lazy">
+  <img src="/images/indie-game-marketing-2026/thronefall.jpg" alt="王座陨落官方 Steam 商店真实游戏截图" loading="lazy" width="1920" height="1080">
   <figcaption>图 7｜《王座陨落》以极简画面呈现建造、防守和骑乘战斗，观看门槛很低。图片为<a href="https://store.steampowered.com/app/2239150/Thronefall/">官方 Steam 商店</a>真实游戏截图；版权归 GrizzlyGames 与 Doghowl Games 所有。</figcaption>
 </figure>
 
@@ -148,7 +148,7 @@ Black Tabby Games 在复盘中披露，《杀戮公主》于 2022 年 7 月 25 �
 ### 2.7 《风暴之城》：EA 的每次更新都应该是一次小型宣发
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-marketing-2026/against-the-storm.jpg" alt="风暴之城官方 Steam 商店真实游戏截图" loading="lazy">
+  <img src="/images/indie-game-marketing-2026/against-the-storm.jpg" alt="风暴之城官方 Steam 商店真实游戏截图" loading="lazy" width="1920" height="1080">
   <figcaption>图 8｜《风暴之城》把城市建造与 Roguelite 周期结合，天然适合用版本更新讲述新机制。图片为<a href="https://store.steampowered.com/app/1336490/Against_the_Storm/">官方 Steam 商店</a>真实游戏截图；版权归 Eremite Games 与 Hooded Horse 所有。</figcaption>
 </figure>
 

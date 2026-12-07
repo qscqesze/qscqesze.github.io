@@ -25,7 +25,7 @@ header:
 > **图片、术语与证据声明：**封面为依据 CFA、GCCF 品种描述生成的 AI 科普示意图，不代表某一真实个体，也不作为品种鉴定证据；毛干图为本文绘制；1889 年历史图来自 Harrison Weir 的公版著作。文中“英短银渐层”指英国短毛猫（British Shorthair）中的银色渐层表型，**不是一个独立猫种**。“银渐层”“银点”“金渐层”等中文商业名称并不总与 CFA、FIFe、GCCF 的登记类别一一对应。遗传学、协会规则与链接核查截至 **2026 年 8 月 19 日**。[^scope]
 
 <figure class="technical-figure">
-  <img src="/images/british-shorthair-silver-shaded/hero-silver-shaded-british-shorthair.jpg" alt="黑银渐层英国短毛猫的专业自然史风格生成示意图" loading="eager">
+  <img src="/images/british-shorthair-silver-shaded/hero-silver-shaded-british-shorthair.jpg" alt="黑银渐层英国短毛猫的专业自然史风格生成示意图" loading="eager" width="1672" height="941">
   <figcaption>图 1｜黑银渐层英国短毛猫的理想化外观：圆而宽的头部、结实紧凑的躯体、短而高密度的被毛、淡银底色与均匀深色毛尖。AI 生成科普示意图，不是赛级判定模板；真实猫的毛色、骨量、眼色与成熟速度存在连续变异。</figcaption>
 </figure>
 
@@ -110,7 +110,7 @@ De Martino 等人在 2025 年发表于 *Science* 的研究分析了 87 个古代
 Weir 在书中称赞繁育者已经培育出“*some of the finest silver tabby short-haired Cats as yet seen*”——他所见过最出色的一批短毛银虎斑。[^weir] 这句话证明 19 世纪末银色短毛猫已进入有组织的猫展，却不能证明今天的银渐层已经以完全相同的标准独立成型。历史上的 silver tabby 有清楚斑纹；现代 shaded/shell 的目标恰恰是让深色主要限制在毛尖，整体纹路退居次要。
 
 <figure class="technical-figure">
-  <img src="/images/british-shorthair-silver-shaded/weir-1889-spotted-silver-tabby.jpg" alt="Harrison Weir 1889年著作中巴布先生获奖短毛斑点银虎斑猫的历史图版" loading="lazy">
+  <img src="/images/british-shorthair-silver-shaded/weir-1889-spotted-silver-tabby.jpg" alt="Harrison Weir 1889年著作中巴布先生获奖短毛斑点银虎斑猫的历史图版" loading="lazy" width="600" height="396">
   <figcaption>图 2｜Harrison Weir 1889 年著作中的“Mr. Babb’s Spotted Silver Tabby”。原书称这只母猫在 1888 年水晶宫猫展赢得组别第一、银牌，并成为最佳短毛猫。它是银色短毛猫进入早期猫展制度的直接图像证据，但花纹和体型都不应被倒读成当代 <code>BSH ns 11</code> 标准。来源：<a href="https://www.gutenberg.org/cache/epub/35450/pg35450-images.html#Page_133">Project Gutenberg, <em>Our Cats and All About Them</em></a>；公有领域。</figcaption>
 </figure>
 
@@ -150,7 +150,7 @@ Weir 在书中称赞繁育者已经培育出“*some of the finest silver tabby 
 因此，银色猫可以是银虎斑、银渐层、银点色或烟色；渐层也可以是非银的金色。把两者合并成一个万能“银渐层基因”，会混淆至少两个发育过程。
 
 <figure class="technical-figure">
-  <img src="/images/british-shorthair-silver-shaded/hair-pigment-model.svg" alt="非银野鼠色、银虎斑、黑银渐层和黑银点色的猫毛色带对比示意图" loading="lazy">
+  <img src="/images/british-shorthair-silver-shaded/hair-pigment-model.svg" alt="非银野鼠色、银虎斑、黑银渐层和黑银点色的猫毛色带对比示意图" loading="lazy" width="1200" height="690">
   <figcaption>图 3｜毛干色带概念模型。CFA 用约 1/3 与 1/8 着色毛尖区分 shaded 和 chinchilla/shell；真实被毛由护毛、芒毛、绒毛及不同身体区域的连续分布组成，赛场判断看的是整体均匀度与视觉效果，而不是抽一根毛作二元分类。本文绘制，CC BY 4.0。</figcaption>
 </figure>
 

@@ -25,7 +25,7 @@ header:
 **作者：qscqesze**　｜　**稿件类型：神学方法论 / 思想史 / 学科导论**
 
 <figure class="technical-figure">
-  <img src="/images/theology-study/01-disputa-raphael.jpg" alt="拉斐尔1509年湿壁画圣礼的争辩全景，地上人物围绕祭坛讨论，天上人物环绕基督" loading="eager">
+  <img src="/images/theology-study/01-disputa-raphael.jpg" alt="拉斐尔1509年湿壁画圣礼的争辩全景，地上人物围绕祭坛讨论，天上人物环绕基督" loading="eager" width="1800" height="1297">
   <figcaption>图 1｜拉斐尔《圣礼的争辩》（通常称 <em>Disputa</em>），1509—1510 年，梵蒂冈宗座宫签字厅湿壁画。画面把经卷、祭坛、教父、经院学者、诗人和教会权威放在同一空间，恰好显示神学不是孤立命题的堆积，而是文本、礼仪、共同体、论证与权力的交汇。图像据 <a href="https://commons.wikimedia.org/wiki/File:Disputa_del_Sacramento_(Rafael).jpg">Wikimedia Commons</a> 馆藏复制，公有领域；本文缩放。</figcaption>
 </figure>
 
@@ -127,7 +127,7 @@ header:
 ### （二）经典研究首先是物质工作
 
 <figure class="technical-figure">
-  <img src="/images/theology-study/02-codex-sinaiticus.jpg" alt="大英图书馆展柜中的四世纪希腊文西奈抄本真实照片" loading="lazy">
+  <img src="/images/theology-study/02-codex-sinaiticus.jpg" alt="大英图书馆展柜中的四世纪希腊文西奈抄本真实照片" loading="lazy" width="1800" height="1350">
   <figcaption>图 2｜大英图书馆展出的《西奈抄本》真实照片。这部四世纪希腊文羊皮纸抄本保存希腊文旧约大部和完整新约，是文本批判的核心见证之一。研究者面对的不是从天而降的现代排印本，而是有涂改、异文、缺页、装订与流传史的物质对象。摄影：PotatoCow25，2026；经 <a href="https://commons.wikimedia.org/wiki/File:Codex_Sinaiticus.jpg">Wikimedia Commons</a>，CC0；本文缩放。</figcaption>
 </figure>
 
@@ -148,7 +148,7 @@ header:
 有效论证至少要求前提可见、推论有效、关键词稳定、反例得到回应。一个论证可以逻辑有效却有争议前提，也可以结论真实却论证无效。神学家必须区分“我所在传统承认 P”“P 有独立哲学理由”“若 P 则 Q”三个层次。阿奎那《神学大全》的“异议—反证—回答—逐项答复”结构之所以仍值得学习，不是因为其答案不可更动，而是它迫使作者先把强反对意见写出来。
 
 <figure class="technical-figure">
-  <img src="/images/theology-study/03-thomas-aquinas.jpg" alt="卡洛克里韦利1476年木板蛋彩画中的托马斯阿奎那，手持书籍" loading="lazy">
+  <img src="/images/theology-study/03-thomas-aquinas.jpg" alt="卡洛克里韦利1476年木板蛋彩画中的托马斯阿奎那，手持书籍" loading="lazy" width="1291" height="1600">
   <figcaption>图 3｜卡洛·克里韦利《圣托马斯·阿奎那》，1476 年，杨木板蛋彩，伦敦国家美术馆藏。画中书籍象征其注释、争辩与综合工作；真实的阿奎那研究则必须进入十三世纪大学制度、亚里士多德译介和托钵修会争论，不能只摘录“五路证明”。图像据 <a href="https://commons.wikimedia.org/wiki/File:Thomas_Aquinas_by_Carlo_Crivelli.png">Wikimedia Commons</a> 馆藏复制，公有领域；本文转换为 JPEG 并缩放。</figcaption>
 </figure>
 
@@ -254,7 +254,7 @@ header:
 早期基督教没有一本现成《系统神学》。其核心语言来自犹太经典、耶稣传统、使徒书信、礼仪和希腊—罗马哲学环境。护教士要回答基督徒是否无神、是否威胁帝国；爱任纽反驳诺斯替派时把创造、道成肉身与救赎连为一体；俄利根发展系统注释；亚他那修与加帕多家教父在阿里乌争论中精炼本体与位格语言；奥古斯丁又把三一、恩典、时间、欲望和教会放入拉丁神学的长时段结构。[^17]
 
 <figure class="technical-figure">
-  <img src="/images/theology-study/04-nag-hammadi-codex.jpg" alt="四世纪科普特文拿戈玛第抄本第二号第32页，包含约翰密传结尾和多马福音开头" loading="lazy">
+  <img src="/images/theology-study/04-nag-hammadi-codex.jpg" alt="四世纪科普特文拿戈玛第抄本第二号第32页，包含约翰密传结尾和多马福音开头" loading="lazy" width="1025" height="1800">
   <figcaption>图 4｜四世纪《拿戈玛第文库》第二抄本第 32 页，科普特文《约翰密传》结尾与《多马福音》开头。1945 年发现的抄本使研究者能直接阅读长期主要由反对者转述的早期基督教文本，显著改变对“正统/异端”形成史的研究。文物现藏开罗科普特博物馆；图像经 <a href="https://commons.wikimedia.org/wiki/File:Nag_Hammadi_Codex_II.jpg">Wikimedia Commons</a>，公有领域；本文缩放。</figcaption>
 </figure>
 
@@ -277,7 +277,7 @@ header:
 启蒙批判、自然科学、康德哲学和历史批判改变了问题结构。经典开始被当作与其他古代文献一样分析来源和年代；宗教权威不能仅凭制度地位获得公共服从。康德限制传统形而上学证明，同时把宗教放进实践理性；黑格尔把宗教表象与哲学概念纳入精神历史；施莱尔马赫试图在现代大学里重新说明神学的学术统一。
 
 <figure class="technical-figure">
-  <img src="/images/theology-study/05-schleiermacher.jpg" alt="荷兰国立博物馆藏施莱尔马赫十九世纪点刻肖像版画" loading="lazy">
+  <img src="/images/theology-study/05-schleiermacher.jpg" alt="荷兰国立博物馆藏施莱尔马赫十九世纪点刻肖像版画" loading="lazy" width="1309" height="1800">
   <figcaption>图 5｜弗里德里希·施莱尔马赫肖像，奥古斯特·许瑟纳点刻版画，19 世纪，阿姆斯特丹国立博物馆藏。施莱尔马赫既讲哲学、翻译柏拉图，也教授新约、教义与实践神学；其《神学研究纲要》深刻影响现代大学神学的分科。图像据 <a href="https://commons.wikimedia.org/wiki/File:Portret_van_Friedrich_Schleiermacher,_RP-P-1912-1890.jpg">Wikimedia Commons</a> 馆藏复制，CC0；本文缩放。</figcaption>
 </figure>
 
@@ -290,7 +290,7 @@ header:
 第二次梵蒂冈大公会议是制度性转折之一。它以现代语言重述启示、教会、礼仪、宗教自由、合一与非基督宗教关系；文本由全球主教、神学专家和多轮表决形成，既有妥协也有方向变化。研究梵二不能只摘教宗一句话，必须查草案、会议发言、投票与不同地区的接受史。
 
 <figure class="technical-figure">
-  <img src="/images/theology-study/06-vatican-ii.jpg" alt="1962至1965年间圣伯多禄大殿中第二次梵蒂冈大公会议公开会期黑白照片" loading="lazy">
+  <img src="/images/theology-study/06-vatican-ii.jpg" alt="1962至1965年间圣伯多禄大殿中第二次梵蒂冈大公会议公开会期黑白照片" loading="lazy" width="1500" height="1017">
   <figcaption>图 6｜第二次梵蒂冈大公会议公开会期现场，1962—1965 年，圣伯多禄大殿。电视摄像机、层层席位与全球主教提醒我们：教义文件是经过委员会起草、辩论、修订、表决和接受的历史文本。摄影机构：Catholic Press Photo，摄影者不详；经 <a href="https://commons.wikimedia.org/wiki/File:Vatican_II_in_session.jpg">Wikimedia Commons</a>，意大利及美国公有领域标识；本文缩放。</figcaption>
 </figure>
 
@@ -437,7 +437,7 @@ header:
 ## 十二、研究生与博士生实际上怎样做神学
 
 <figure class="technical-figure">
-  <img src="/images/theology-study/07-theology-library.jpg" alt="科隆总教区与主教座堂图书馆现代阅览室实景照片，书架与阅览桌清晰可见" loading="lazy">
+  <img src="/images/theology-study/07-theology-library.jpg" alt="科隆总教区与主教座堂图书馆现代阅览室实景照片，书架与阅览桌清晰可见" loading="lazy" width="1800" height="1408">
   <figcaption>图 7｜科隆总教区与主教座堂图书馆阅览室实景，2009 年。神学研究的日常主要不是宏大宣告，而是读原文、查版本、做目录、核档案、写论证并接受同行修改。摄影：© Raimond Spekking / <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a>（经 <a href="https://commons.wikimedia.org/wiki/File:Erzbisch%C3%B6fliche_Di%C3%B6zesan-_und_Dombibliothek_K%C3%B6ln_-_Lesesaal_(0126).jpg">Wikimedia Commons</a>）；本文缩放，依同许可使用。</figcaption>
 </figure>
 

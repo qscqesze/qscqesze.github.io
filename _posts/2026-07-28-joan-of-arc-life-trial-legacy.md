@@ -22,7 +22,7 @@ header:
 > **图片与史料说明：**贞德死于 1431 年，早于摄影术约四百年，世上不存在她的“真实照片”，也没有一幅可以确认是对着本人画下的写生肖像。本文使用的都是真实历史材料：她在世时的唯一已知人物图、十五世纪手稿、留存书信、出生地实景与有明确馆藏的后世画作；每幅图都会标明创作年代，绝不把后世想象当成她本人的面貌。关于她的生平，最重要的材料是 **1431 年定罪审判记录**与 **1450—1456 年平反调查证词**。前者由敌对法庭制作，后者又带有为她昭雪的目的，两者都极珍贵，也都不能不加辨别地照单全收。[^1]
 
 <figure class="technical-figure">
-  <img src="/images/joan-of-arc/01-contemporary-drawing-1429.jpg" alt="巴黎高等法院书记员福康贝格在1429年卷宗页边画下的贞德" loading="eager">
+  <img src="/images/joan-of-arc/01-contemporary-drawing-1429.jpg" alt="巴黎高等法院书记员福康贝格在1429年卷宗页边画下的贞德" loading="eager" width="520" height="570">
   <figcaption>图 1｜贞德在世时唯一已知的人物图。巴黎高等法院书记员克莱芒·德·福康贝格于 1429 年 5 月 10 日听到奥尔良解围的消息后，随手画在卷宗页边；他没有见过贞德，长发、裙装和佩剑都是想象。因此它是珍贵的同期反应，却不是“真实肖像”。法国国家档案馆 AE II 447；经 <a href="https://commons.wikimedia.org/wiki/File:Jeanne_d%27Arc-Fauquembergue.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ header:
 贞德约于 **1412 年**出生在默兹河畔的栋雷米，今天的地名是 Domrémy-la-Pucelle。1 月 6 日常被当作她的生日，但这只是后来的传统，并无同期出生记录。她的父亲雅克·达尔克、母亲伊莎贝尔·罗梅拥有房屋和土地，家境属于相对殷实的农民，而不是传说中一无所有的农奴。父亲还曾代表村民处理税务和防务事务。
 
 <figure class="technical-figure">
-  <img src="/images/joan-of-arc/02-domremy-birthplace.jpg" alt="法国栋雷米村保存的贞德出生故居石屋" loading="lazy">
+  <img src="/images/joan-of-arc/02-domremy-birthplace.jpg" alt="法国栋雷米村保存的贞德出生故居石屋" loading="lazy" width="1800" height="1350">
   <figcaption>图 2｜栋雷米现存的“贞德出生故居”。这座石屋确与达尔克家族相关，但经历过数百年修缮，不能把今天所见的每一处都当成 1412 年原貌。摄影：Arnaud 25，2016；经 <a href="https://commons.wikimedia.org/wiki/File:Maison_natale_Jeanne_d%27Arc_028.jpg">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a>。</figcaption>
 </figure>
 
@@ -79,7 +79,7 @@ header:
 1429 年 2 月，一支小队终于护送她穿越敌占区。她剪短头发，穿上短上衣、紧身裤、长靴等男性骑装。这既适合连续骑马，也便于把上衣、裤袜和护具牢固系在一起。后来，男性服装会被法庭变成定罪核心；此时它首先是一套危险旅程中的实用装备。
 
 <figure class="technical-figure">
-  <img src="/images/joan-of-arc/03-journey-to-chinon.jpg" alt="十五世纪手稿中贞德在随从护送下前往希农" loading="lazy">
+  <img src="/images/joan-of-arc/03-journey-to-chinon.jpg" alt="十五世纪手稿中贞德在随从护送下前往希农" loading="lazy" width="935" height="760">
   <figcaption>图 3｜贞德被护送前往希农。图像出自马夏尔·多韦涅《查理七世守夜集》，约 1484 年绘成，距事件已有半个世纪，属于早期历史叙事而非现场速写。法国国家图书馆 Français 5054，fol. 55v；<a href="https://commons.wikimedia.org/wiki/File:Vigiles_de_Charles_VII,_fol._55v,_Jeanne_d%27Arc_conduite_%C3%A0_Chinon.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -100,7 +100,7 @@ header:
 5 月 4 日，法军攻下东面的圣卢普堡；6 日夺取南面的奥古斯丁堡；7 日总攻控制卢瓦尔桥南端的图雷勒堡。贞德被箭射伤于肩颈附近，一度退出战斗，拔箭包扎后又回到阵前。傍晚，她的旗帜重新靠近壕沟，法军再度冲锋，英军防线崩溃。5 月 8 日，两军列阵相对，法军因适逢星期日没有主动进攻，英军最终撤走。围城解除。[^4]
 
 <figure class="technical-figure">
-  <img src="/images/joan-of-arc/04-orleans-assault.jpg" alt="十五世纪手稿描绘法军进攻奥尔良英军堡垒" loading="lazy">
+  <img src="/images/joan-of-arc/04-orleans-assault.jpg" alt="十五世纪手稿描绘法军进攻奥尔良英军堡垒" loading="lazy" width="989" height="760">
   <figcaption>图 4｜《查理七世守夜集》中的奥尔良攻堡场面。画家按十五世纪后期的铠甲、城堡和战争经验重构 1429 年事件，不能当作战场照片，但它是真实的中世纪手稿。法国国家图书馆 Français 5054，fol. 57v；<a href="https://commons.wikimedia.org/wiki/File:Vigiles_de_Charles_VII,_fol._57v,_Prise_d%27Orl%C3%A9ans_(1429).jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -123,7 +123,7 @@ header:
 1429 年 7 月 17 日，查理在兰斯大教堂接受涂油并加冕为 **查理七世**。贞德手执旗帜站在附近。她后来被问为什么旗帜比别人的更接近祭坛，回答的大意是：旗帜经历了艰辛，理应分享荣耀。
 
 <figure class="technical-figure">
-  <img src="/images/joan-of-arc/06-coronation-reims.jpg" alt="十五世纪手稿描绘查理七世在兰斯加冕，贞德持旗在旁" loading="lazy">
+  <img src="/images/joan-of-arc/06-coronation-reims.jpg" alt="十五世纪手稿描绘查理七世在兰斯加冕，贞德持旗在旁" loading="lazy" width="999" height="800">
   <figcaption>图 5｜查理七世在兰斯加冕，持旗者代表贞德。画面约作于 1484 年，记录的是事件的后世政治记忆，并非精确座次图。法国国家图书馆 Français 5054，fol. 63v；<a href="https://commons.wikimedia.org/wiki/File:Vigiles_de_Charles_VII,_fol._63v,_sacre_de_Charles_VII_%C3%A0_Reims.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -136,7 +136,7 @@ header:
 贞德通常口授书信，由书记员写成，再以“Jehanne”署名。现存信件并不多，却能让我们越过后世传说，听到她在世时公开塑造的声音。她给英军、勃艮第公爵、城市居民和宗教人士写信，语气可以虔敬，也可以非常强硬：接受查理七世，停止战争，否则她将采取行动。
 
 <figure class="technical-figure">
-  <img src="/images/joan-of-arc/05-letter-to-riom.jpg" alt="贞德1429年11月致里永居民的法文书信和Jehanne署名" loading="lazy">
+  <img src="/images/joan-of-arc/05-letter-to-riom.jpg" alt="贞德1429年11月致里永居民的法文书信和Jehanne署名" loading="lazy" width="1800" height="948">
   <figcaption>图 6｜1429 年 11 月 9 日致里永居民的信。正文由书记员书写，末尾“Jehanne”很可能是贞德亲署；因此它不是整篇亲笔信，却可能保存了她真正的笔迹。里永市档案馆藏，1911 年摹本；<a href="https://commons.wikimedia.org/wiki/File:Lettre_de_Jeanne_d%27Arc_Riom_9_nov_1429.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -157,7 +157,7 @@ header:
 1430 年春，勃艮第军围攻贡比涅。贞德带着一小队人马赶来。5 月 23 日傍晚，她率军出城突袭，撤退时被敌军从马上拉下，落入卢森堡的让所部之手。
 
 <figure class="technical-figure">
-  <img src="/images/joan-of-arc/07-capture-compiegne.jpg" alt="十五世纪手稿描绘贞德在贡比涅城外被俘" loading="lazy">
+  <img src="/images/joan-of-arc/07-capture-compiegne.jpg" alt="十五世纪手稿描绘贞德在贡比涅城外被俘" loading="lazy" width="985" height="900">
   <figcaption>图 7｜贞德在贡比涅被俘。城门在撤退中关闭，后来被传说成守军故意“升桥出卖她”；现有证据不足以证明这种阴谋，关闭城门也可能是阻止追兵入城的常规防御。法国国家图书馆 Français 5054，fol. 70r，约 1484；<a href="https://commons.wikimedia.org/wiki/File:Vigiles_de_Charles_VII,_fol._70r,_prise_de_Jeanne_d%27Arc_%C3%A0_Compi%C3%A8gne.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -198,7 +198,7 @@ header:
 5 月 30 日，法庭宣布她是重犯，将她“交还世俗权力”。在中世纪司法套语中，这意味着处死。她在狱中领了圣体，随后被押往鲁昂旧市场广场。
 
 <figure class="technical-figure">
-  <img src="/images/joan-of-arc/08-execution-rouen.jpg" alt="十五世纪手稿中贞德被绑在鲁昂火刑柱上" loading="lazy">
+  <img src="/images/joan-of-arc/08-execution-rouen.jpg" alt="十五世纪手稿中贞德被绑在鲁昂火刑柱上" loading="lazy" width="1039" height="730">
   <figcaption>图 8｜贞德被绑上火刑柱。这幅图同样出自约 1484 年的《查理七世守夜集》，是她死后约半世纪形成的视觉记忆，不是行刑现场记录。法国国家图书馆 Français 5054，fol. 71r；<a href="https://commons.wikimedia.org/wiki/File:Vigiles_du_roi_Charles_VII_09.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -225,7 +225,7 @@ header:
 浪漫主义作家、历史学家米什莱、民族主义者、共和派、保王派和天主教徒先后重新解释她：有人强调“人民的女儿”，有人强调忠于国王，有人强调天主教神秘经验，有人则把她看成被教士迫害的良知。1870 年普法战争后，她又成为失地、抵抗和民族复兴的象征。左翼可以纪念平民英雄，右翼可以纪念天主教与祖国；到了二十世纪，维希政权和法国抵抗运动甚至都曾借用她的名字。
 
 <figure class="technical-figure">
-  <img src="/images/joan-of-arc/09-ingres-joan-at-reims.jpg" alt="安格尔1854年画作中身穿铠甲的贞德站在兰斯大教堂" loading="lazy">
+  <img src="/images/joan-of-arc/09-ingres-joan-at-reims.jpg" alt="安格尔1854年画作中身穿铠甲的贞德站在兰斯大教堂" loading="lazy" width="1335" height="1800">
   <figcaption>图 9｜安格尔 1854 年的《贞德出席查理七世加冕礼》。这是距本人四百多年后的浪漫主义历史画，精致的铠甲、面容和姿态都是十九世纪的视觉创造，不能用来判断贞德长相；它真实呈现的是后世怎样需要一位庄严、虔敬的民族女英雄。卢浮宫藏；<a href="https://commons.wikimedia.org/wiki/File:Ingres_coronation_charles_vii.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 

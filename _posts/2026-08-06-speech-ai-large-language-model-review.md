@@ -29,7 +29,7 @@ header:
 **作者：qscqesze**　｜　**更新至：2026 年 8 月**　｜　**稿件类型：技术综述 / 大模型系统**
 
 <figure class="technical-figure">
-  <img src="/images/speech-ai-review/01-neumann-u87.jpg" alt="录音棚中的 Neumann U87 电容麦克风真实照片，金属网罩和防震架清晰可见" loading="eager">
+  <img src="/images/speech-ai-review/01-neumann-u87.jpg" alt="录音棚中的 Neumann U87 电容麦克风真实照片，金属网罩和防震架清晰可见" loading="eager" width="1920" height="1280">
   <figcaption>图 1｜语音 AI 的入口仍是一个真实的换能器：麦克风把空气压力变化变成电信号，之后才轮到采样、频谱、token 和 Transformer。摄影：Will Fisher，2014；经 <a href="https://commons.wikimedia.org/wiki/File:Neumann_U87_Condenser_Microphone_-_Studio_A,_In_Your_Ear_Studios.jpg">Wikimedia Commons</a>，CC BY-SA 2.0；本文缩放。</figcaption>
 </figure>
 
@@ -114,7 +114,7 @@ $$
 Mel-spectrogram 不是“声音图片”，而是一次有目的的信息重排：局部频率结构更清楚，绝对相位和部分细粒度信息被弱化。10 ms hop 对应每秒约 100 帧；再经卷积或 patching 下采样到 50、25 甚至 12.5 帧/秒，才逐渐接近 Transformer 可负担的长度。
 
 <figure class="technical-figure">
-  <img src="/images/speech-ai-review/02-vowel-spectrogram.png" alt="真实录制的德语元音 a e i o u 的频谱图，横轴时间、纵轴频率，可见不同元音的共振峰结构" loading="lazy">
+  <img src="/images/speech-ai-review/02-vowel-spectrogram.png" alt="真实录制的德语元音 a e i o u 的频谱图，横轴时间、纵轴频率，可见不同元音的共振峰结构" loading="lazy" width="1201" height="901">
   <figcaption>图 2｜真实录制的德语元音 a、e、i、o、u 的频谱。低频处成组的水平能量带是基频谐波与声道共振共同留下的结构；元音的第一、第二共振峰位置不同，因此即使文字标注缺失，模型也能从频谱学习音素。Thomas Haslwanter 据真实语音用 MATLAB 计算；经 <a href="https://commons.wikimedia.org/wiki/File:Vowel_spectrogram.png">Wikimedia Commons</a>，CC BY-SA 3.0。</figcaption>
 </figure>
 
@@ -138,7 +138,7 @@ $$
 $u(t)$ 是用户语音，$s(t)$ 是扬声器播放的系统语音，$h(t)$ 是房间与设备形成的回声路径，$n(t)$ 是噪声。模型若把自己的回声当成用户，会自我打断、复述或进入反馈循环。端到端大模型可以学到部分鲁棒性，却不能取消声学系统辨识这一层。
 
 <figure class="technical-figure">
-  <img src="/images/speech-ai-review/speech-stack.svg" alt="现代语音大模型从物理声波、声学前端、连续与离散表示进入多模态语言模型，再输出语音、文字和工具动作的完整技术栈" loading="lazy">
+  <img src="/images/speech-ai-review/speech-stack.svg" alt="现代语音大模型从物理声波、声学前端、连续与离散表示进入多模态语言模型，再输出语音、文字和工具动作的完整技术栈" loading="lazy" width="1600" height="900">
   <figcaption>图 3｜从声波到行动的完整栈。所谓“语音大模型”通常只覆盖中间若干层；一套可用产品还需要输入声学、表示、推理、解码、网络与业务系统共同工作。本文绘制。</figcaption>
 </figure>
 
@@ -205,7 +205,7 @@ Moshi 使用的 Mimi 处理 24 kHz 音频，把帧率压到 12.5 Hz；Moshi 配�
 一个 codec 可以在波形重建上很好，却给语言模型制造高熵、难预测的 token；也可以语义层很好，却把说话人和音乐性丢掉。论文里的 PESQ、STOI、ViSQOL 或 codec MOS 只衡量重建，不等于下游生成容易。真正适合语音 LM 的 tokenizer，必须联合考察 token 可预测性、声学自然度、流式因果性与下游对话延迟。
 
 <figure class="technical-figure">
-  <img src="/images/speech-ai-review/token-rate-bottleneck.svg" alt="原始波形、Mel 或自监督帧、语义单元、神经 codec 和文本 token 的典型时间速率及信息权衡" loading="lazy">
+  <img src="/images/speech-ai-review/token-rate-bottleneck.svg" alt="原始波形、Mel 或自监督帧、语义单元、神经 codec 和文本 token 的典型时间速率及信息权衡" loading="lazy" width="1600" height="860">
   <figcaption>图 4｜压缩语音的矛盾。文本 token 最适合推理，但会抹掉“怎么说”；codec token 能重建声音，却往往是多码本序列。数值为典型数量级，不代表统一标准。本文绘制。</figcaption>
 </figure>
 
@@ -333,7 +333,7 @@ Audio LLM 常见的输入桥接有三种：
 ## 八、三种系统架构：串联、统一模型与全双工多流
 
 <figure class="technical-figure">
-  <img src="/images/speech-ai-review/architecture-routes.svg" alt="串联式语音智能体、统一语音文本模型与全双工多流语音模型的结构对比" loading="lazy">
+  <img src="/images/speech-ai-review/architecture-routes.svg" alt="串联式语音智能体、统一语音文本模型与全双工多流语音模型的结构对比" loading="lazy" width="1600" height="1030">
   <figcaption>图 5｜近三年的语音系统演化不是简单替代，而是三条路线各自扩大边界。本文绘制。</figcaption>
 </figure>
 
@@ -695,7 +695,7 @@ Qwen2.5-Omni 的音视频时间对齐、Gemini Live 类产品和视觉扩展的 
 从 1939 年纽约世博会的 VODER 到今天的神经语音模型，机器“发出像人声的声音”已经走过近九十年。真正的新阶段不在于波形更逼真，而在于模型开始把语义、声音身份、情绪、环境和双方行为放在连续时间中共同预测。
 
 <figure class="technical-figure">
-  <img src="/images/speech-ai-review/03-voder-1939.jpg" alt="1939 年纽约世界博览会上观众围观 Bell Labs VODER 语音合成演示的历史真实照片" loading="lazy">
+  <img src="/images/speech-ai-review/03-voder-1939.jpg" alt="1939 年纽约世界博览会上观众围观 Bell Labs VODER 语音合成演示的历史真实照片" loading="lazy" width="1920" height="1402">
   <figcaption>图 6｜1939 年纽约世界博览会 Bell Labs VODER 演示现场。早期系统由受训操作员实时控制音高、共振和辅音；今天模型自动学习这些控制，但“何时说、如何回应另一个人”仍然是核心难题。图像原载 1940 年《Bell Telephone Quarterly》；经 <a href="https://commons.wikimedia.org/wiki/File:VODER_demonstrated_on_1939_New_York_World_Fair_-_The_VODER_fascinates_the_crowds_-_Bell_Telephone_Quarterly_(January_1940).jpg">Wikimedia Commons</a> / Internet Archive Book Images，无已知版权限制；本文缩放。</figcaption>
 </figure>
 

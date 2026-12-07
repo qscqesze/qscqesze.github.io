@@ -29,7 +29,7 @@ header:
 > **证据、术语与图片声明：**本文以黑死病为中心，讨论欧洲及与欧洲疾病网络直接相连的地中海、西亚和中亚；“欧洲”是分析范围，不是病原体的天然边界。文中的“瘟疫”有时是古代文献对大规模疾病的泛称，只有明确写作“鼠疫”时才专指鼠疫耶尔森菌（*Yersinia pestis*）感染。全文综合历史文献、行政档案、考古学、古病理学、古 DNA、生态代理指标与现代流行病学，资料核查截至 **2026 年 8 月 26 日**。文中收录 **22 张真实手抄本图像、历史绘画、档案、地图、显微照片或现场照片**，没有 AI 生成图；每张均标明年代、来源、性质与许可。后世绘画只证明后世如何想象历史，不能当成疫情现场摄影。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/01-tournai-black-death-burial.jpg" alt="十四世纪手抄本中图尔奈居民用棺木集体埋葬黑死病死者的场景" loading="eager">
+  <img src="/images/black-death-european-epidemics/01-tournai-black-death-burial.jpg" alt="十四世纪手抄本中图尔奈居民用棺木集体埋葬黑死病死者的场景" loading="eager" width="2464" height="1342">
   <figcaption>图 1｜约 1352—1353 年为 Gilles li Muisis 编年史绘制的图尔奈瘟疫埋葬场景。画家与疫情几乎同时代，但它仍是经过构图的手抄本图像，不是“中世纪照片”；图中有棺木、抬棺者、掘墓者与相邻墓穴，显示高死亡率下葬礼仍保留组织和仪式。Pierart dou Tielt；比利时皇家图书馆藏本，经 <a href="https://commons.wikimedia.org/wiki/File:Blackdeath,_tourmai.jpg">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
@@ -166,7 +166,7 @@ $$
 这些观察非常接近现代流行病学的病例描述，却无法唯一对应一个病原。天花、麻疹、伤寒、斑疹伤寒、炭疽、流感、埃博拉样出血热、钩端螺旋体病和多种混合感染都被提出。2006 年有研究从 Kerameikos 集体墓葬三枚牙齿扩增出伤寒沙门菌序列，但样本小、序列系统发育位置和环境污染控制受到批评，尚不足以终结争论。合理结论不是“雅典瘟疫就是伤寒”，而是**伤寒是一项有分子提示、尚待独立重复的假说**。[^athensdna]
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/13-plague-of-athens.jpg" alt="十七世纪画家想象的雅典瘟疫场景" loading="lazy">
+  <img src="/images/black-death-european-epidemics/13-plague-of-athens.jpg" alt="十七世纪画家想象的雅典瘟疫场景" loading="lazy" width="1920" height="1337">
   <figcaption>图 2｜约 1652—1654 年 Michiel Sweerts 依据古典文本绘制的《古城瘟疫》，常被解释为雅典瘟疫。作品晚于事件约两千年，只能用来讨论近代欧洲如何视觉化古代灾疫，不能证明前 430 年的服饰、埋葬或症状。Wellcome Collection，经 <a href="https://commons.wikimedia.org/wiki/File:Oil_painting%3B_plague_at_Athens._Wellcome_M0008517.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
 </figure>
 
@@ -212,7 +212,7 @@ $$
 Spyrou 等人在 2022 年从相关墓葬七人的牙齿中取样，三人检出鼠疫耶尔森菌，并重建两个高覆盖古基因组。它们几乎相同，位于 14 世纪“枝系大爆发”之前或节点位置，而黑死病及大多数现代多样性由该节点分出。附近今天仍有天山旱獭等野生啮齿动物鼠疫自然疫源地；当地现代菌株中存在与古株接近的谱系。[^source2022]
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/02-kara-djigach-source.png" alt="吉尔吉斯斯坦Kara-Djigach和Burana墓地位置、墓葬年代以及鼠疫阳性墓葬的研究图" loading="lazy">
+  <img src="/images/black-death-european-epidemics/02-kara-djigach-source.png" alt="吉尔吉斯斯坦Kara-Djigach和Burana墓地位置、墓葬年代以及鼠疫阳性墓葬的研究图" loading="lazy" width="1200" height="1184">
   <figcaption>图 3｜Kara-Djigach 与 Burana 的位置、墓地平面、逐年墓碑数量和一块墓碑。1338—1339 年墓碑峰值与三名古 DNA 阳性个体把文字、考古和基因组证据接在一起。斜线标出鼠疫阳性墓葬；背景阴影为现代鼠疫自然疫源地。Spyrou et al., <em>Nature</em> 606, 718–724 (2022), Fig. 1；<a href="https://www.nature.com/articles/s41586-022-04800-3">原论文</a>，CC BY 4.0。</figcaption>
 </figure>
 
@@ -231,7 +231,7 @@ Spyrou 等人在 2022 年从相关墓葬七人的牙齿中取样，三人检出�
 1347 年，疫情在君士坦丁堡、克里米亚贸易网络和西西里 Messina 等地出现，随后抵达热那亚、威尼斯、比萨、马赛与北非港口。1348 年穿过意大利、伊比利亚、法国，并越过英吉利海峡进入英格兰；1349 年深入低地、德意志地区、不列颠北部、爱尔兰和挪威；1350 年后波罗的海与更北、更东地区受影响。具体月份与“绕过区”因材料而有争议，地图上的光滑色带不应被当作每天推进的天气雷达。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/05-black-death-spread-map.png" alt="1347至1351年黑死病在欧洲扩散的现代重建地图" loading="lazy">
+  <img src="/images/black-death-european-epidemics/05-black-death-spread-map.png" alt="1347至1351年黑死病在欧洲扩散的现代重建地图" loading="lazy" width="1280" height="1387">
   <figcaption>图 4｜1347—1351 年欧洲扩散的现代重建。颜色表达文献所支持的大致到达期，绿色是传统上认为受影响较轻或传播有限的区域。波兰、米兰、布鲁日等“相对躲过”叙事都已被新材料修正；空白或浅色首先可能代表记录不足，不能读成行政边界内零感染。Roger Zenner，经 <a href="https://commons.wikimedia.org/wiki/File:Pestilence_spreading_1347-1351_europe.png">Wikimedia Commons</a>，CC BY-SA 2.0 DE。</figcaption>
 </figure>
 
@@ -259,7 +259,7 @@ Spyrou 等人在 2022 年从相关墓葬七人的牙齿中取样，三人检出�
 这套装备让细菌能在约 20—28°C 的跳蚤与 37°C 哺乳动物之间切换。温度变化不是背景参数，而是一个转录信号：媒介阶段适合黏附和生物膜，进入哺乳动物后则上调抗吞噬和注射系统。病原体的“毒力”因此不是固定毒素浓度，而是宿主、入口、组织、温度和免疫时间共同产生的表型。[^pathogenesis]
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/03-yersinia-pestis-fluorescent.jpg" alt="直接荧光抗体染色下呈亮绿色的鼠疫耶尔森菌显微照片" loading="lazy">
+  <img src="/images/black-death-european-epidemics/03-yersinia-pestis-fluorescent.jpg" alt="直接荧光抗体染色下呈亮绿色的鼠疫耶尔森菌显微照片" loading="lazy" width="1920" height="1898">
   <figcaption>图 5｜直接荧光抗体染色下的鼠疫耶尔森菌，约 200 倍。亮绿色来自结合病原抗原的荧光抗体，不是细菌天然颜色。这是现代实验室诊断图像，不是中世纪样本。CDC / Larry Stauffer, Oregon State Public Health Laboratory，经 <a href="https://commons.wikimedia.org/wiki/File:Yersinia_pestis_fluorescent.jpeg">Wikimedia Commons</a>；美国政府作品，公有领域。</figcaption>
 </figure>
 
@@ -280,7 +280,7 @@ Spyrou 等人在 2022 年从相关墓葬七人的牙齿中取样，三人检出�
 后来实验显示，跳蚤感染后尚未形成阻塞的**早期相传播**也可发生；受污染口器、反流和带菌粪便经抓痕进入皮肤等路径可能参与。人蚤（*Pulex irritans*）与体虱（*Pediculus humanus corporis*）是否足以维持 14 世纪大流行，是争论核心。它们单只媒介效率可能不高，但中世纪衣物中寄生虫密度、人与人接触、换洗频率和病人高菌血症可以改变群体层面的媒介容量。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/04-rat-flea.jpg" alt="东方鼠蚤的真实显微照片" loading="lazy">
+  <img src="/images/black-death-european-epidemics/04-rat-flea.jpg" alt="东方鼠蚤的真实显微照片" loading="lazy" width="1920" height="1308">
   <figcaption>图 6｜东方鼠蚤（<em>Xenopsylla cheopis</em>）显微照片。它在第三次鼠疫大流行和现代城市鼠疫中的作用有坚实证据；它是否也是 14 世纪欧洲各地的主导媒介，不能只凭这张经典照片决定。CDC / Dr. Pratt，经 <a href="https://commons.wikimedia.org/wiki/File:Xenopsylla_cheopis_flea_PHIL_2069_lores.jpg">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
@@ -438,7 +438,7 @@ Boccaccio 和许多编年史描述父母、子女、夫妻互相逃避，神职�
 著名鸟嘴面具主要属于 17 世纪瘟疫医生视觉文化，尤其与 Charles de Lorme 设计传统和 1656 年罗马版画相关，不是 1348 年黑死病医生的标准制服。长嘴装香料、外衣覆盖身体的形象把瘴气防护与职业戏剧性结合；把它放进所有“中世纪黑死病”场景，是数百年时间错置。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/22-plague-doctor-rome.jpg" alt="1656年罗马鸟嘴瘟疫医生版画" loading="lazy">
+  <img src="/images/black-death-european-epidemics/22-plague-doctor-rome.jpg" alt="1656年罗马鸟嘴瘟疫医生版画" loading="lazy" width="1641" height="2260">
   <figcaption>图 7｜Paul Fürst 于 1656 年出版的“罗马鸟嘴医生”版画荷兰语版本。它比黑死病晚约三百年，反映近代早期瘴气防护与讽刺视觉文化；不能用作 1348 年医生服装证据。经 <a href="https://commons.wikimedia.org/wiki/File:Paul_F%C3%BCrst,_Der_Doctor_Schnabel_von_Rom_(Holl%C3%A4nder_version).png">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
@@ -455,7 +455,7 @@ Boccaccio 和许多编年史描述父母、子女、夫妻互相逃避，神职�
 教会与世俗当局最初可能容忍或利用，后来担心未经授权的仪式、反教士倾向与群体暴力。教皇 Clement VI 于 1349 年谴责该运动。鞭笞不是“中世纪所有人”的反应，也不是整个欧洲同步发生；它是某些地区在政治权威与疾病解释真空中迅速扩散的社会技术。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/08-flagellants.jpg" alt="Giovanni Battista Tiepolo描绘修士与鞭笞者队伍的画稿" loading="lazy">
+  <img src="/images/black-death-european-epidemics/08-flagellants.jpg" alt="Giovanni Battista Tiepolo描绘修士与鞭笞者队伍的画稿" loading="lazy" width="1920" height="1352">
   <figcaption>图 8｜Tiepolo 在 18 世纪为书籍所作的修士与鞭笞者队伍，不是 1349 年现场记录。它显示鞭笞作为灾疫与宗教狂热的视觉母题如何在欧洲长期流传。The Metropolitan Museum of Art，经 <a href="https://commons.wikimedia.org/wiki/File:Illustration_for_a_Book-_Procession_of_Monks_and_Flagellants_MET_DP811992.jpg">Wikimedia Commons</a>，CC0。</figcaption>
 </figure>
 
@@ -466,7 +466,7 @@ Boccaccio 和许多编年史描述父母、子女、夫妻互相逃避，神职�
 反犹暴力有更深基础：宗教反犹主义、放贷和债务关系、被隔离的法律身份、城市政治派系与夺取财产的物质激励。教皇 Clement VI 发布诏书指出犹太人也在死亡，且没有犹太居民之地同样受疫，谴责指控；保护在地方权力面前常常失败。有些统治者提供庇护，既可能出于原则，也可能看重税收与经济角色。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/07-jewish-pogrom-1349.jpg" alt="十四世纪手抄本描绘黑死病期间焚杀犹太人的场景" loading="lazy">
+  <img src="/images/black-death-european-epidemics/07-jewish-pogrom-1349.jpg" alt="十四世纪手抄本描绘黑死病期间焚杀犹太人的场景" loading="lazy" width="1473" height="1001">
   <figcaption>图 9｜约 1352 年 Pierart dou Tielt 为 Gilles li Muisis 编年史所绘的焚杀犹太人场景，通常与 1349 年 Strasbourg 屠杀相联。图像记录的是迫害者制造的公共暴力，不是“犹太人传播瘟疫”的证据；水井投毒指控毫无病原学根据。比利时皇家图书馆藏，经 <a href="https://commons.wikimedia.org/wiki/File:Doutielt1.jpg">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
@@ -477,7 +477,7 @@ Boccaccio 和许多编年史描述父母、子女、夫妻互相逃避，神职�
 高死亡率迫使城市扩大墓地、缩短仪式、重复使用运尸设施，也改变遗嘱、纪念捐赠和死亡图像。可是“死亡之舞”（*Danse Macabre/Totentanz*）的成熟图像多在 15 世纪出现，不能当作 1348 年立即创作的直接反应。它把教皇、国王、商人、农民和儿童逐一交给骷髅，表达死亡跨越等级；同时，谁拥有华丽墓碑、谁只进无名沟墓，仍高度不平等。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/06-dance-of-death.jpg" alt="纽伦堡编年史中的死亡之舞木刻" loading="lazy">
+  <img src="/images/black-death-european-epidemics/06-dance-of-death.jpg" alt="纽伦堡编年史中的死亡之舞木刻" loading="lazy" width="1920" height="2741">
   <figcaption>图 10｜Michael Wolgemut 工作坊为 1493 年《纽伦堡编年史》制作的“死亡之舞”木刻。它晚于首波黑死病约 145 年，却属于反复瘟疫时代形成的死亡视觉文化。The Metropolitan Museum of Art，经 <a href="https://commons.wikimedia.org/wiki/File:Dance_of_Death,_leaf_from_The_Nuremberg_Chronicle_MET_DP880247.jpg">Wikimedia Commons</a>，CC0。</figcaption>
 </figure>
 
@@ -546,7 +546,7 @@ $$
 成熟隔离系统要区分船员、旅客、货物、病人和密切接触者，记录来源，通风或熏蒸纺织品，安排食物和守卫，决定何时释放。港口需要健康证书（bills of health）、来自不同地区的风险等级、船舶锚地和跨城信息。这些构成早期流行病情报网络。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/09-lazaretto-plan.jpg" alt="十八世纪末欧洲隔离院建筑与分区设计图" loading="lazy">
+  <img src="/images/black-death-european-epidemics/09-lazaretto-plan.jpg" alt="十八世纪末欧洲隔离院建筑与分区设计图" loading="lazy" width="1548" height="1248">
   <figcaption>图 11｜John Howard 1789 年《欧洲主要隔离院记述》中的隔离设施设计图。可见隔离不是一句“封城”，而是建筑分区、人员路线、货物处理和观察期的组合。Wellcome Collection，经 <a href="https://commons.wikimedia.org/wiki/File:An_account_of_the_principal_Lazarettos_in_Europe..._Wellcome_L0016622.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
 </figure>
 
@@ -563,7 +563,7 @@ $$
 伦敦教区从 16 世纪起发展每周死亡清单（Bills of Mortality），列出各教区死亡和“死因”。诊断标签如 “plague”“spotted fever”“teeth”“rising of the lights”并不可靠，却让观察者第一次系统比较周趋势和地区。John Graunt 1662 年分析这些清单，估计人口、性别比和死亡规律，成为人口统计与生命表传统的关键人物。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/11-london-bill-mortality.png" alt="1665年伦敦大瘟疫各周死亡与鼠疫死亡统计表" loading="lazy">
+  <img src="/images/black-death-european-epidemics/11-london-bill-mortality.png" alt="1665年伦敦大瘟疫各周死亡与鼠疫死亡统计表" loading="lazy" width="1920" height="3534">
   <figcaption>图 12｜汇总 1665 年伦敦大瘟疫逐周埋葬与“死于瘟疫”人数的历史表。9 月中旬达到极高波峰；当时死因由非现代诊断体系认定，漏报和避报不可忽略。经 <a href="https://commons.wikimedia.org/wiki/File:Great_Plague_of_London_table_of_funerals.png">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
@@ -576,7 +576,7 @@ $$
 1665 年大瘟疫是英格兰最后一次巨大鼠疫波次之一，死亡清单记录约 68,000 名“plague”死者，总超额死亡可能更高；伦敦人口估计约 460,000 左右，口径存在不确定。疫情由贫困教区开始或最早被识别，夏秋迅速上升。富裕者和王室外逃，贫民更可能被封在标记疫屋内；守卫、searchers、护士、运尸人与掘墓人形成风险职业。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/10-london-plague-cart.jpg" alt="十七世纪伦敦瘟疫期间用车辆运输尸体的后世版画" loading="lazy">
+  <img src="/images/black-death-european-epidemics/10-london-plague-cart.jpg" alt="十七世纪伦敦瘟疫期间用车辆运输尸体的后世版画" loading="lazy" width="1920" height="2520">
   <figcaption>图 13｜伦敦大瘟疫运尸车的后世版画。它强化了“Bring out your dead”的公共记忆，但作品晚于 1665 年，不能逐项当作现场写实。Wellcome Collection，经 <a href="https://commons.wikimedia.org/wiki/File:A_cart_for_transporting_the_dead_in_London_during_the_great_Wellcome_V0010607.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
 </figure>
 
@@ -587,7 +587,7 @@ $$
 1720 年，商船 *Grand-Saint-Antoine* 自东地中海返回马赛，途中已有死亡。商业压力、货物价值和检疫决策使受污染货物与人员进入系统；疫情在马赛及 Provence 扩散，城市及周边数万人死亡。马赛已有成熟隔离制度，失败不证明隔离无用，而是说明制度会被信息不透明、利益冲突、延误和执行例外击穿。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/12-marseille-plague-1720.jpg" alt="Michel Serre描绘1720年马赛Cours Belsunce瘟疫现场的历史绘画" loading="lazy">
+  <img src="/images/black-death-european-epidemics/12-marseille-plague-1720.jpg" alt="Michel Serre描绘1720年马赛Cours Belsunce瘟疫现场的历史绘画" loading="lazy" width="1920" height="1378">
   <figcaption>图 14｜亲历疫情的 Michel Serre 描绘 Cours Belsunce 的尸体、病人、运送与宗教人员。作为近同时代绘画，它比后世想象更接近事件，却仍按宗教—英雄叙事组织画面。Musée des Beaux-Arts de Marseille，经 <a href="https://commons.wikimedia.org/wiki/File:Michel_Serre-Peste-Cours_Belsunce.jpg">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
@@ -727,7 +727,7 @@ Copenhagen 1711 年疫情中，城市设警戒、瘟疫医院与专门墓地，�
 1796 年，Edward Jenner 从挤奶女工 Sarah Nelmes 手上的牛痘病灶取材，接种八岁 James Phipps，之后用天花材料挑战。儿童未发病，随后更多观察支持方法。按现代标准，儿童同意、风险、对照和样本量都不合格；在当时，它把民间关联、比较观察与可复制操作接成疫苗技术。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/14-jenner-vaccination.jpg" alt="十九世纪画家描绘Edward Jenner为男孩接种疫苗" loading="lazy">
+  <img src="/images/black-death-european-epidemics/14-jenner-vaccination.jpg" alt="十九世纪画家描绘Edward Jenner为男孩接种疫苗" loading="lazy" width="1920" height="1495">
   <figcaption>图 15｜E.-E. Hille 在 19 世纪末想象 Jenner 为男孩接种，非 1796 年现场。真正实验对象 James Phipps 的阶级和年龄、牛痘材料来源及后来天花挑战，使这段英雄史同时也是研究伦理史。Wellcome Collection，经 <a href="https://commons.wikimedia.org/wiki/File:Edward_Jenner_vaccinating_a_boy._Oil_painting_by_E.-E._Hille_Wellcome_L0029093.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
 </figure>
 
@@ -748,7 +748,7 @@ WHO 1967 年强化全球根除计划，结合可现场识别的典型皮疹、�
 病原梅毒螺旋体（*Treponema pallidum* subsp. *pallidum*）已确定。起源仍有三种框架：哥伦布船员把美洲病原带回的“哥伦布说”；旧大陆早已有密螺旋体病、15 世纪因进化或社会变化转成梅毒的“前哥伦布说”；不同地区密螺旋体长期交换并在 1490 年代形成特定传播生态的综合模型。古基因组不断缩小时间，却受骨骼诊断与 DNA 保存限制。不能因为首个明确欧洲大暴发紧随 1492 年，就把相关性当作唯一证据；也不能用一个年代可疑的骨骼推翻所有分子结果。[^syphilis]
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/15-durer-syphilis-1496.jpg" alt="1496年归于丢勒的梅毒患者木刻" loading="lazy">
+  <img src="/images/black-death-european-epidemics/15-durer-syphilis-1496.jpg" alt="1496年归于丢勒的梅毒患者木刻" loading="lazy" width="500" height="1292">
   <figcaption>图 16｜1496 年归于 Albrecht Dürer 的梅毒患者木刻，是欧洲最早一批“新病”视觉材料；上方黄道符号体现星象病因解释。图像中的皮损有象征与教学功能，不能作为现代病例照片逐一诊断。经 <a href="https://commons.wikimedia.org/wiki/File:D%C3%BCrerSyphilis1496.jpg">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
@@ -781,7 +781,7 @@ John Snow 在 1849 年著作中已主张霍乱由可繁殖的特定物质经消�
 Snow 更强的研究是比较由不同供水公司服务、社会条件相近的伦敦住户。Southwark and Vauxhall 从受污染泰晤士河下游取水，Lambeth 已把取水点移到上游。两公司管线在街道间交错，形成近似自然实验；前者住户霍乱死亡率显著更高。这比一张聚集地图更接近因果识别，因为它控制了许多社区混杂因素。[^snow]
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/16-john-snow-cholera-map.jpg" alt="John Snow在伦敦Broad Street附近标记霍乱死亡的地图" loading="lazy">
+  <img src="/images/black-death-european-epidemics/16-john-snow-cholera-map.jpg" alt="John Snow在伦敦Broad Street附近标记霍乱死亡的地图" loading="lazy" width="1920" height="1841">
   <figcaption>图 17｜John Snow 1854 年 Broad Street 霍乱死亡地图版本。黑色短条标示地址死亡，水泵是暴露节点。地图的价值来自与访谈、供水公司比较和传播假说结合；“空间聚集”本身也可能由人口密度造成。Wellcome Collection，经 <a href="https://commons.wikimedia.org/wiki/File:Map_showing_deaths_from_Cholera_in_Broad_Street..._Wellcome_L0063431.jpg">Wikimedia Commons</a>，CC BY 4.0。</figcaption>
 </figure>
 
@@ -806,7 +806,7 @@ Snow 更强的研究是比较由不同供水公司服务、社会条件相近的
 1882 年 Robert Koch 发表结核杆菌研究，使用染色、培养、动物接种把病原与疾病关联。病原发现没有立刻带来治愈。卫生官员推动通风、禁随地吐痰、牛奶巴氏消毒和病例登记；疗养院用休息、营养、日光和隔离，可能改善部分患者，也把长期患病者从家庭与城市移出。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/17-paseka-sanatorium.jpg" alt="二十世纪初捷克Paseka结核病疗养院历史明信片" loading="lazy">
+  <img src="/images/black-death-european-epidemics/17-paseka-sanatorium.jpg" alt="二十世纪初捷克Paseka结核病疗养院历史明信片" loading="lazy" width="1920" height="1281">
   <figcaption>图 18｜今捷克 Paseka 疗养院约 1915—1925 年历史明信片。阳台、开放空气与乡间位置体现抗生素前结核治疗的环境逻辑；疗养院也是隔离、阶级可及性和长期护理制度。经 <a href="https://commons.wikimedia.org/wiki/File:Historical_postcard_of_the_sanatorium_in_Paseka.jpg">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
@@ -825,7 +825,7 @@ Calmette 与 Guérin 将牛分枝杆菌连续传代制成 BCG，1921 年首次�
 疫情至少有三波：1918 年春波广泛但相对温和；1918 年秋波最致命；1919 年初及部分地区 1920 年仍有波次。军营、战壕、拥挤运输船、铁路与复员把病毒接入全球网络。战时营养、医疗人员短缺和细菌性继发肺炎放大死亡。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/18-luxembourg-influenza-ward.jpg" alt="1918年卢森堡Hollerich美军野战医院流感病房历史照片" loading="lazy">
+  <img src="/images/black-death-european-epidemics/18-luxembourg-influenza-ward.jpg" alt="1918年卢森堡Hollerich美军野战医院流感病房历史照片" loading="lazy" width="1920" height="1360">
   <figcaption>图 19｜1918 年 Luxembourg Hollerich 的美国陆军第 29 野战医院流感病房。密集床位既是战时收治能力，也显示医疗空间中的传播与护理压力。美国国家医学图书馆/历史医学办公室，经 <a href="https://commons.wikimedia.org/wiki/File:U.S._Army_Field_Hospital_No._29,_Hollerich,_Luxembourg_Interior_view-_Influenza_ward.jpg">Wikimedia Commons</a>；公有领域。</figcaption>
 </figure>
 
@@ -860,7 +860,7 @@ HIV 靶向 CD4 T 细胞，未经治疗可经历多年无症状期，最终因免
 ACT UP 等患者运动要求加快研究、改变临床试验入组与终点、降低药价、让患者参与监管，同时反对把速度等同取消证据。1996 年前后高效联合抗逆转录病毒治疗把 AIDS 从高死亡综合征转成可长期管理的慢性病；病毒载量持续检测不到可防止性传播（U=U），让治疗本身成为预防。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/19-act-up-paris.jpg" alt="2016年巴黎骄傲游行中的ACT UP活动者真实照片" loading="lazy">
+  <img src="/images/black-death-european-epidemics/19-act-up-paris.jpg" alt="2016年巴黎骄傲游行中的ACT UP活动者真实照片" loading="lazy" width="1920" height="1419">
   <figcaption>图 20｜2016 年 Paris Pride 中的 ACT UP 行动者。这不是 1980 年代早期现场，而是患者行动传统的延续；艾滋病知识、药物试验与可及性并非只由实验室自上而下产生。摄影：Jeanne Menjoulet，经 <a href="https://commons.wikimedia.org/wiki/File:Act-up_(27951147562).jpg">Wikimedia Commons</a>，CC BY 2.0。</figcaption>
 </figure>
 
@@ -879,7 +879,7 @@ HIV 史把一个黑死病时代已有的问题推到制度中心：若干预要�
 “欧洲封城”不是一种统一干预。各国在边境、学校、工作场所、口罩、聚会、护理院、收入支持和检测上时间不同；人口年龄、家庭结构、国际旅行、住房和医院容量也不同。跨国政策排名若不处理疫情到达时间和自发行为改变，会把先后顺序误作政策效果。
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/21-empty-milan-2020.jpg" alt="2020年COVID-19限制期间几乎无人的米兰城市街景" loading="lazy">
+  <img src="/images/black-death-european-epidemics/21-empty-milan-2020.jpg" alt="2020年COVID-19限制期间几乎无人的米兰城市街景" loading="lazy" width="1920" height="455">
   <figcaption>图 21｜2020 年 5 月疫情限制下的 Milan 街景。空街是传播控制、经济停摆、远程工作不平等和公共空间变化的共同表面，不能单从照片估计政策净效果。摄影：Matteo，经 <a href="https://commons.wikimedia.org/wiki/File:Milan,_pandemic_edition_(49875438256).jpg">Wikimedia Commons</a>，CC BY 2.0。</figcaption>
 </figure>
 
@@ -904,7 +904,7 @@ HIV 史把一个黑死病时代已有的问题推到制度中心：若干预要�
 ### 5. 纪念墙与统计表测量不同的人类现实
 
 <figure class="technical-figure">
-  <img src="/images/black-death-european-epidemics/20-covid-memorial-wall-london.jpg" alt="伦敦泰晤士河畔国家COVID纪念墙上的大量红心" loading="lazy">
+  <img src="/images/black-death-european-epidemics/20-covid-memorial-wall-london.jpg" alt="伦敦泰晤士河畔国家COVID纪念墙上的大量红心" loading="lazy" width="1920" height="700">
   <figcaption>图 22｜伦敦 Thames 南岸 National Covid Memorial Wall。每个手绘红心把统计中的死亡重新变成姓名、关系和未完成的人生；墙面数量不是官方病例数据库，却是公共记忆与追责的材料。摄影：Amanda Slater，经 <a href="https://commons.wikimedia.org/wiki/File:The_National_Covid_Memorial_Wall.jpg">Wikimedia Commons</a>，CC BY-SA 2.0。</figcaption>
 </figure>
 

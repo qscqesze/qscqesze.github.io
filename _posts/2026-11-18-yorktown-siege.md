@@ -23,7 +23,7 @@ translate: false
 
 ## 一、我原来准备攻击纽约
 
-![华盛顿肖像，NPS手册据安纳波利斯州议会大厦所藏皮尔绘画翻印。](/assets/images/yorktown/washington.jpg)
+![华盛顿肖像，NPS手册据安纳波利斯州议会大厦所藏皮尔绘画翻印。](/assets/images/yorktown/washington.jpg){: width="200" height="301"}
 
 *图：华盛顿肖像，NPS手册据安纳波利斯州议会大厦所藏皮尔绘画翻印。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14b5.jpg)。*
 
@@ -47,7 +47,7 @@ translate: false
 
 ## 二、把军队送到弗吉尼亚，比在地图上画箭头困难
 
-![美法军队在北方的集中与南下路线。H. L. Landers编、Donald E. Windham绘，1931年官方军史地图；原图带英里比例尺，路线范围止于切萨皮克湾上游。](/assets/images/yorktown/march-map.jpg)
+![美法军队在北方的集中与南下路线。H. L. Landers编、Donald E. Windham绘，1931年官方军史地图；原图带英里比例尺，路线范围止于切萨皮克湾上游。](/assets/images/yorktown/march-map.jpg){: width="1557" height="1275"}
 
 *图：美法军队在北方的集中与南下路线。H. L. Landers编、Donald E. Windham绘，1931年官方军史地图；原图带英里比例尺，路线范围止于切萨皮克湾上游。 [图像来源](https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/revwar/Yorktown/map3.jpg)。*
 
@@ -79,7 +79,7 @@ translate: false
 
 ## 三、九月二十八日：把部队展开在城外
 
-![弗吉尼亚战役地理与部队路线。1931年军史地图，带英里比例尺；约克镇、格洛斯特、威廉斯堡及半岛两侧河流位于右下方。路线包含围城前行动。](/assets/images/yorktown/virginia-map.jpg)
+![弗吉尼亚战役地理与部队路线。1931年军史地图，带英里比例尺；约克镇、格洛斯特、威廉斯堡及半岛两侧河流位于右下方。路线包含围城前行动。](/assets/images/yorktown/virginia-map.jpg){: width="1569" height="1275"}
 
 *图：弗吉尼亚战役地理与部队路线。1931年军史地图，带英里比例尺；约克镇、格洛斯特、威廉斯堡及半岛两侧河流位于右下方。路线包含围城前行动。 [图像来源](https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/revwar/Yorktown/map2.jpg)。*
 
@@ -107,7 +107,7 @@ translate: false
 
 ## 四、开壕以前，先把炮和材料运到阵前
 
-![燧发枪兵堡遗址景观，NPS历史手册照片。照片表现后世保存、整理的地形与工事。](/assets/images/yorktown/fusiliers-redoubt.jpg)
+![燧发枪兵堡遗址景观，NPS历史手册照片。照片表现后世保存、整理的地形与工事。](/assets/images/yorktown/fusiliers-redoubt.jpg){: width="450" height="224"}
 
 *图：燧发枪兵堡遗址景观，NPS历史手册照片。照片表现后世保存、整理的地形与工事。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14b6.jpg)。*
 
@@ -133,7 +133,7 @@ translate: false
 
 ## 五、十月七日至十一日：把第一道壕线变成火力阵地
 
-![重建后的法国大炮台，NPS历史手册照片，可见炮位与土工掩护的关系。](/assets/images/yorktown/grand-battery.jpg)
+![重建后的法国大炮台，NPS历史手册照片，可见炮位与土工掩护的关系。](/assets/images/yorktown/grand-battery.jpg){: width="450" height="236"}
 
 *图：重建后的法国大炮台，NPS历史手册照片，可见炮位与土工掩护的关系。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14a1.jpg)。*
 
@@ -155,7 +155,7 @@ translate: false
 
 ## 六、第二道平行壕被两座小堡挡住
 
-![美军第二炮台展示区，NPS历史手册照片，用于说明土垒、壕沟和炮位空间。](/assets/images/yorktown/battery.jpg)
+![美军第二炮台展示区，NPS历史手册照片，用于说明土垒、壕沟和炮位空间。](/assets/images/yorktown/battery.jpg){: width="450" height="320"}
 
 *图：美军第二炮台展示区，NPS历史手册照片，用于说明土垒、壕沟和炮位空间。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14b7.jpg)。*
 
@@ -177,7 +177,7 @@ translate: false
 
 ## 七、十月十四日夜：夺堡以后，立即把壕线接上
 
-![拉法耶特肖像，NPS历史手册图版；他指挥美军轻步兵师并安排十号堡攻击。](/assets/images/yorktown/lafayette.jpg)
+![拉法耶特肖像，NPS历史手册图版；他指挥美军轻步兵师并安排十号堡攻击。](/assets/images/yorktown/lafayette.jpg){: width="250" height="289"}
 
 *图：拉法耶特肖像，NPS历史手册图版；他指挥美军轻步兵师并安排十号堡攻击。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14a3.jpg)。*
 
@@ -205,7 +205,7 @@ translate: false
 
 ## 八、十月十六日：守军出击，新炮位恢复射击
 
-![九号堡重建前考古发现的部分遗物，NPS历史手册图版。](/assets/images/yorktown/artifacts.jpg)
+![九号堡重建前考古发现的部分遗物，NPS历史手册图版。](/assets/images/yorktown/artifacts.jpg){: width="450" height="284"}
 
 *图：九号堡重建前考古发现的部分遗物，NPS历史手册图版。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14b9.jpg)。*
 
@@ -223,7 +223,7 @@ translate: false
 
 ## 九、十月十七日至十九日：停火要变成可执行的投降
 
-![修复后的摩尔宅邸，NPS历史手册照片；双方代表在此拟定投降条款。](/assets/images/yorktown/moore-house.jpg)
+![修复后的摩尔宅邸，NPS历史手册照片；双方代表在此拟定投降条款。](/assets/images/yorktown/moore-house.jpg){: width="450" height="302"}
 
 *图：修复后的摩尔宅邸，NPS历史手册照片；双方代表在此拟定投降条款。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14b10.jpg)。*
 
@@ -251,7 +251,7 @@ translate: false
 
 ## 十、围城以后，我仍要安排俘虏、病员与军队的去向
 
-![战场营地区的法国墓地纪念十字架，NPS手册称此为传统认定的安葬地点。](/assets/images/yorktown/cemetery.jpg)
+![战场营地区的法国墓地纪念十字架，NPS手册称此为传统认定的安葬地点。](/assets/images/yorktown/cemetery.jpg){: width="250" height="197"}
 
 *图：战场营地区的法国墓地纪念十字架，NPS手册称此为传统认定的安葬地点。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14d8.jpg)。*
 
@@ -269,7 +269,7 @@ translate: false
 
 ## 十一、另一岸的战斗，怎样压缩英军的活动范围
 
-![从约克镇望向格洛斯特角，照片摄于跨河大桥建成以前，载NPS历史手册。](/assets/images/yorktown/gloucester.jpg)
+![从约克镇望向格洛斯特角，照片摄于跨河大桥建成以前，载NPS历史手册。](/assets/images/yorktown/gloucester.jpg){: width="450" height="234"}
 
 *图：从约克镇望向格洛斯特角，照片摄于跨河大桥建成以前，载NPS历史手册。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14b8.jpg)。*
 
@@ -289,7 +289,7 @@ translate: false
 
 ## 十二、十六日夜到十七日上午：康沃利斯的最后撤退尝试
 
-![康沃利斯肖像，NPS历史手册图版。](/assets/images/yorktown/cornwallis.jpg)
+![康沃利斯肖像，NPS历史手册图版。](/assets/images/yorktown/cornwallis.jpg){: width="250" height="346"}
 
 *图：康沃利斯肖像，NPS历史手册图版。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14a4.jpg)。*
 
@@ -315,7 +315,7 @@ translate: false
 
 ## 十三、五个决策关口：哪些选择仍然可行
 
-![罗尚博肖像，NPS历史手册图版；他负责法国陆军部署及与华盛顿的协同。](/assets/images/yorktown/rochambeau.jpg)
+![罗尚博肖像，NPS历史手册图版；他负责法国陆军部署及与华盛顿的协同。](/assets/images/yorktown/rochambeau.jpg){: width="200" height="239"}
 
 *图：罗尚博肖像，NPS历史手册图版；他负责法国陆军部署及与华盛顿的协同。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14b4.jpg)。*
 
@@ -345,7 +345,7 @@ translate: false
 
 ## 十四、兵力表里的数字，不能直接当作战壕中的人数
 
-![NPS手册所示“拉法耶特炮”：W. Bowen于1759年铸造的12磅炮。此为馆藏展示照片。](/assets/images/yorktown/cannon.jpg)
+![NPS手册所示“拉法耶特炮”：W. Bowen于1759年铸造的12磅炮。此为馆藏展示照片。](/assets/images/yorktown/cannon.jpg){: width="200" height="134"}
 
 *图：NPS手册所示“拉法耶特炮”：W. Bowen于1759年铸造的12磅炮。此为馆藏展示照片。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14d5.jpg)。*
 
@@ -367,7 +367,7 @@ NPS单位介绍所列人数，与最终投降汇总并不完全一致。例如�
 
 ## 十五、海上胜利为什么能够决定陆上的投降
 
-![德格拉斯肖像，NPS手册据美国海军学院所藏绘画翻印。](/assets/images/yorktown/de-grasse.jpg)
+![德格拉斯肖像，NPS手册据美国海军学院所藏绘画翻印。](/assets/images/yorktown/de-grasse.jpg){: width="200" height="271"}
 
 *图：德格拉斯肖像，NPS手册据美国海军学院所藏绘画翻印。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14b2.jpg)。*
 
@@ -385,7 +385,7 @@ NPS单位介绍所列人数，与最终投降汇总并不完全一致。例如�
 
 ## 十六、伤亡、疾病和俘虏：胜利的不同账目
 
-![沃姆利溪磨坊坝道路，NPS历史手册照片；这种溪谷与通路关系影响部队接近和运输。](/assets/images/yorktown/mill-dam.jpg)
+![沃姆利溪磨坊坝道路，NPS历史手册照片；这种溪谷与通路关系影响部队接近和运输。](/assets/images/yorktown/mill-dam.jpg){: width="250" height="167"}
 
 *图：沃姆利溪磨坊坝道路，NPS历史手册照片；这种溪谷与通路关系影响部队接近和运输。 [图像来源](https://npshistory.com/handbooks/historical/14/images/hh14d7.jpg)。*
 

@@ -26,7 +26,7 @@ header:
 ---
 
 <figure class="technical-figure">
-  <img src="/images/erdos-problems/hero.jpg" alt="一座收藏着大量数学问题卡片的深绿色档案馆，前景有一颗正在发芽的橡子" loading="eager">
+  <img src="/images/erdos-problems/hero.jpg" alt="一座收藏着大量数学问题卡片的深绿色档案馆，前景有一颗正在发芽的橡子" loading="eager" width="1600" height="900">
   <figcaption>题图是一幅概念插画：有些问题只是很快吃完的“棉花糖”，有些问题却像橡子，会长成一整片新数学。</figcaption>
 </figure>
 

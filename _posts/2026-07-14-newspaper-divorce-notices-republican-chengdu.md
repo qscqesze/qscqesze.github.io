@@ -35,7 +35,7 @@ read_time: true
 本文所说的“离婚启事”，包括夫妻一方或双方在报上公开宣布离婚、脱离夫妻或同居关系的短篇文本。它与离婚协议书、法院判决书并不相同：启事通常不交代完整案情，也不逐项清算财产；它的首要力量来自传播，而不是裁判。
 
 <figure class="technical-figure">
-  <img src="/images/republican-divorce-notices/public-notice-functions.svg" alt="民国离婚法律文件、报纸启事与社会后果的关系">
+  <img src="/images/republican-divorce-notices/public-notice-functions.svg" alt="民国离婚法律文件、报纸启事与社会后果的关系" width="1200" height="620">
   <figcaption>图1　法律文件决定关系，报纸启事制造公共可见性，社会据此调整信用、名誉与再婚判断。</figcaption>
 </figure>
 
@@ -46,7 +46,7 @@ read_time: true
 本文的量化基础，是孙本文《现代中国社会问题》第一册所载“民国二十七年成都登报离婚原因统计”。该表共160件，把启事中的理由归为14类。[^1]
 
 <figure class="technical-figure">
-  <img src="/images/republican-divorce-notices/chengdu-divorce-statistics-1938.jpg" alt="1938年成都登报离婚原因原统计表">
+  <img src="/images/republican-divorce-notices/chengdu-divorce-statistics-1938.jpg" alt="1938年成都登报离婚原因原统计表" width="1413" height="662">
   <figcaption>图2　1938年成都登报离婚原因统计。资料来源：孙本文《现代中国社会问题》第一册，第134页；图片来自中国乡村研究数据库的数字化表。</figcaption>
 </figure>
 
@@ -66,7 +66,7 @@ read_time: true
 
 成都报业构成了离婚启事得以传播的媒介条件。《新新新闻》是当时成都具有较大发行量和广告影响力的商业报纸，启事则是城市报纸广告版的重要内容。图3所示为成都新新新闻报馆1938年7月出版的《新新新闻每旬增刊》封面。该图虽非离婚启事原页，却可呈现登报离婚所依托的本地报业环境；原件由CADAL收藏，影像已在维基共享资源以公共领域方式开放。[^2]
 
-![1938年7月成都《新新新闻每旬增刊》封面](/images/republican-divorce-notices/xinxin-news-supplement-1938-cover.jpg)
+![1938年7月成都《新新新闻每旬增刊》封面](/images/republican-divorce-notices/xinxin-news-supplement-1938-cover.jpg){: width="960" height="1332"}
 
 *图3　1938年7月《新新新闻每旬增刊》封面。该图为同期成都报馆出版物，非离婚启事原页。*
 
@@ -176,7 +176,7 @@ read_time: true
 比较材料按证据可核查程度分为两级：A类为研究者明确说明见到原报或档案原件且给出报名、日期者；B类为具有可靠研究转录与明确出处、但未见完整原页者。两则《青报》启事虽据青岛市档案馆藏原报转录，相关报道未抄录当事人姓名，故表中标作“姓名未转录”。
 
 <figure class="technical-figure">
-  <img src="/images/republican-divorce-notices/ten-notices-timeline.svg" alt="1922至1948年民国离婚启事比较材料时间轴">
+  <img src="/images/republican-divorce-notices/ten-notices-timeline.svg" alt="1922至1948年民国离婚启事比较材料时间轴" width="1400" height="980">
   <figcaption>图4　十则有明确报刊出处的民国离婚或脱离关系启事。图中文字均据原报转录节录，非原件影印。</figcaption>
 </figure>
 

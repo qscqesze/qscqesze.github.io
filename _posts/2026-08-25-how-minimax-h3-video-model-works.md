@@ -26,7 +26,7 @@ header:
 ---
 
 <figure class="technical-figure">
-  <img src="/images/minimax-h3-video-model/hero.jpg" alt="文本、图片、视频和双声道音频经过统一生成模型成为同步音视频的概念图" loading="eager">
+  <img src="/images/minimax-h3-video-model/hero.jpg" alt="文本、图片、视频和双声道音频经过统一生成模型成为同步音视频的概念图" loading="eager" width="1672" height="941">
   <figcaption>H3 的关键不是“先做画面，再给画面配音”，而是把文本、图片、视频、音频组织进同一个上下文，在同一轮生成中共同推演画面与双声道声音。题图由生成模型创作；正文结构图依据官方模型卡、公开配置与 Diffusers 实现原创重绘。</figcaption>
 </figure>
 
@@ -103,7 +103,7 @@ Ref2VA 最多接受 9 张图片、3 段视频、3 段音频，混合文件总数
 ## 三、完整产品流程：H3 其实是三个系统
 
 <figure class="technical-figure">
-  <img src="/images/minimax-h3-video-model/system-overview.svg" alt="H3-Context-IR、H3-Base 和 H3-Regenerate-2K 组成的完整流程" loading="lazy">
+  <img src="/images/minimax-h3-video-model/system-overview.svg" alt="H3-Context-IR、H3-Base 和 H3-Regenerate-2K 组成的完整流程" loading="lazy" width="1600" height="900">
   <figcaption>完整 H3 的三级流程。当前开放权重主要覆盖中间的 H3-Base；Context-IR 是托管的多阶段系统，Regenerate-2K 也尚未开放。</figcaption>
 </figure>
 
@@ -252,7 +252,7 @@ H3 使用两个独立的连续 VAE latent：一个表示视频，一个表示声
 所以 Transformer 看到的有效空间降采样是 32 倍，时间仍是 4 倍。
 
 <figure class="technical-figure">
-  <img src="/images/minimax-h3-video-model/latent-compression.svg" alt="H3-VisualVAE 将 124 帧视频压成 37296 个视频 token 的示例" loading="lazy">
+  <img src="/images/minimax-h3-video-model/latent-compression.svg" alt="H3-VisualVAE 将 124 帧视频压成 37296 个视频 token 的示例" loading="lazy" width="1600" height="850">
   <figcaption>以开源推理常见的 124 帧、1344×768 画布为例。帧规则把 124 帧编码为 37 个 latent 时间步；空间 16× 压缩后是 84×48，再经 2×2 patch 成为 42×24，因此共有 37×42×24=37,296 个视频 token。</figcaption>
 </figure>
 
@@ -300,7 +300,7 @@ H3 使用完整预训练权重的 **Qwen3-VL-32B** 作为 H3-Encoder，并读取
 ## 八、H3-Omni-Transformer：把所有模态装进同一条序列
 
 <figure class="technical-figure">
-  <img src="/images/minimax-h3-video-model/h3-base-architecture.svg" alt="Qwen3-VL、VisualVAE、AudioVAE、Packed Sequence 和 33B H3-Omni-Transformer 的架构关系" loading="lazy">
+  <img src="/images/minimax-h3-video-model/h3-base-architecture.svg" alt="Qwen3-VL、VisualVAE、AudioVAE、Packed Sequence 和 33B H3-Omni-Transformer 的架构关系" loading="lazy" width="1600" height="980">
   <figcaption>H3-Base 的公开架构。它没有把音频模型挂在视频模型之后，而是把文本、视觉语义、视频 latent 与音频 latent 行打包进同一序列，在一个 Transformer 中共同建模。</figcaption>
 </figure>
 
@@ -399,7 +399,7 @@ $$
 其中 $c$ 是文本和多模态上下文。训练通常让 $v_\theta$ 接近真实方向 $x_0-\epsilon$。需要强调：**公开代码确认了 Rectified Flow 采样轨迹、速度方向与 Euler 更新，但官方没有发布训练损失权重、噪声采样分布和各模态损失比例。**
 
 <figure class="technical-figure">
-  <img src="/images/minimax-h3-video-model/rectified-flow.svg" alt="H3 Rectified Flow 的训练插值与视频音频双日程推理" loading="lazy">
+  <img src="/images/minimax-h3-video-model/rectified-flow.svg" alt="H3 Rectified Flow 的训练插值与视频音频双日程推理" loading="lazy" width="1600" height="900">
   <figcaption>视频与音频处在同一 Transformer 文档中，却有不同的 sigma 日程。每一步共同注意、分别更新，再进入下一步。</figcaption>
 </figure>
 

@@ -25,7 +25,7 @@ header:
 > **文本、图片与方法声明：**《奥德赛》是约在公元前八至七世纪形成定本、故事背景被安置在青铜时代英雄世界的古希腊史诗，不是现代历史纪实。摄影术当然不存在，奥德修斯本人是否为历史人物也无法证实；所以本文所谓“真实图片”，指真实的考古遗址实景、博物馆藏古代器物、古代陶瓶画与有明确作者、年代和馆藏的后世艺术品，**不含 AI 生成图，也绝不把后世想象画当作现场照片**。叙事主要依据希腊文通行本与 A. T. Murray、Samuel Butler 等可核对版本；学术解释综合口头诗学、叙事学、历史人类学、性别研究和古典接受研究。凡学界有实质争议之处，本文尽量把“史诗明说”“较常见解释”和“仍可争论的推断”分开。资料与链接核查截至 **2026 年 8 月 17 日**。[^text]
 
 <figure class="technical-figure">
-  <img src="/images/odyssey/01-homer-bust.jpg" alt="大英博物馆所藏古代荷马理想化头像的真实文物照片" loading="eager">
+  <img src="/images/odyssey/01-homer-bust.jpg" alt="大英博物馆所藏古代荷马理想化头像的真实文物照片" loading="eager" width="635" height="800">
   <figcaption>图 1｜大英博物馆所藏“荷马”头像。它是罗马时期依据更早希腊类型制作的理想化形象，并非对一位可确认历史人物的写生；失明老诗人的面貌本身就是古代文化记忆的一部分。来源：<a href="https://commons.wikimedia.org/wiki/File:Homer_British_Museum.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -83,7 +83,7 @@ header:
 荷马世界同时保存了不同时代的材料。青铜时代的宫殿记忆、铁器时代的器物、诗人同时代的政治习惯和传统故事互相叠加。史诗中的“王”更接近以家产、礼物、追随者、声望和会议影响力维持地位的首领，不等于近代主权君主；伊塔卡也不是有官僚机器的统一国家。把文本直接当作“公元前十二世纪社会调查”会犯时代混合错误，但把它完全视为脱离历史的幻想同样浪费了其中关于赠礼、婚姻、奴役、宴饮和权威的社会想象。
 
 <figure class="technical-figure">
-  <img src="/images/odyssey/03-troy-site.jpg" alt="土耳其希萨尔勒克特洛伊考古遗址的真实照片" loading="lazy">
+  <img src="/images/odyssey/03-troy-site.jpg" alt="土耳其希萨尔勒克特洛伊考古遗址的真实照片" loading="lazy" width="1800" height="1150">
   <figcaption>图 2｜土耳其希萨尔勒克的特洛伊考古遗址。这里层层叠压着从青铜时代到希腊罗马时期的聚落；遗址证明当地确有重要城市及毁坏层，却不能单独证明荷马叙事中的十年战争。摄影：Kiss Tamás；<a href="https://commons.wikimedia.org/wiki/File:Archaeological_site_of_Troy_(KT050911).jpg">Wikimedia Commons</a>，CC BY-SA 2.5。</figcaption>
 </figure>
 
@@ -147,7 +147,7 @@ header:
 两条线在第十六卷父子相认时合并，但珀涅罗珀的认识始终保留到第二十三卷。诗人不是简单拖延，而是把“知道谁是谁”分配给不同人物：读者很早知道乞丐是奥德修斯；雅典娜当然知道；忒勒马科斯随后知道；欧迈奥斯和菲洛提奥斯在决战前知道；欧律克勒娅凭伤疤知道；求婚者临死才知道；珀涅罗珀最后以自己的方法确认；拉厄耳忒斯还需另一套证据。**同一身份要通过多个社会关系分别成立。**
 
 <figure class="technical-figure">
-  <img src="/images/odyssey/05-telemachus-map.jpg" alt="忒勒马科斯从伊塔卡前往皮洛斯和斯巴达路线示意图" loading="lazy">
+  <img src="/images/odyssey/05-telemachus-map.jpg" alt="忒勒马科斯从伊塔卡前往皮洛斯和斯巴达路线示意图" loading="lazy" width="1094" height="918">
   <figcaption>图 3｜忒勒马科斯寻父之旅的现代示意图：伊塔卡—皮洛斯—斯巴达—伊塔卡。地图用于理解第一至四卷与第十五卷的空间关系，不主张每一史诗地名都能无争议对应现代坐标。制图：Kenmayer，底图 Fut.Perf.；<a href="https://commons.wikimedia.org/wiki/File:Telemachus_Map.jpg">Wikimedia Commons</a>，CC0。</figcaption>
 </figure>
 
@@ -180,7 +180,7 @@ header:
 当雅典娜化作海鹰飞去，涅斯托尔认出神意，为她献牛，并派儿子庇西斯特拉托斯陪忒勒马科斯去斯巴达。青年第一次从家庭外得到近似兄长的同伴。寻父之旅的成果不是一个坐标，而是社会能力：正确进入陌生家屋、听取前代叙述、辨认礼物与迹象，并让自己被当作奥德修斯之子对待。
 
 <figure class="technical-figure">
-  <img src="/images/odyssey/04-pylos-palace.jpg" alt="希腊皮洛斯附近涅斯托尔宫考古遗址真实照片" loading="lazy">
+  <img src="/images/odyssey/04-pylos-palace.jpg" alt="希腊皮洛斯附近涅斯托尔宫考古遗址真实照片" loading="lazy" width="1800" height="815">
   <figcaption>图 4｜皮洛斯附近所谓“涅斯托尔宫”的迈锡尼时代遗址。泥板、壁画与建筑显示这里曾是青铜时代宫殿中心；以神话人物命名是方便而非身份鉴定，不能据此证明史诗中的涅斯托尔曾住在某一房间。摄影：Peulle；<a href="https://commons.wikimedia.org/wiki/File:Palace_of_Nestor_ruins_(9).jpg">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -207,7 +207,7 @@ header:
 瑙西卡没有逃，命女伴给食物、油和衣服。奥德修斯拒绝让她们亲手洗浴，显示羞耻与边界意识。雅典娜使他沐浴后显得高大美丽，瑙西卡私下希望此人成为丈夫，但她也顾虑城中流言，安排他晚些独自进城，先去求王后阿瑞忒。她不是等待英雄挑选的奖品，而是一位能读懂名誉风险、设计安全接待流程的年轻主人。奥德修斯没有与她结婚；正因他必须拒绝每一个可替代家园的“好结局”，故事才能继续回到珀涅罗珀。
 
 <figure class="technical-figure">
-  <img src="/images/odyssey/02-ithaca-vathy.jpg" alt="现代希腊伊塔卡岛瓦西港真实风景照片" loading="lazy">
+  <img src="/images/odyssey/02-ithaca-vathy.jpg" alt="现代希腊伊塔卡岛瓦西港真实风景照片" loading="lazy" width="900" height="600">
   <figcaption>图 5｜现代伊塔卡岛瓦西港实景。荷马笔下的伊塔卡地形与现代岛屿如何对应，古今一直有争论；照片展示的是今天真实的爱奥尼亚海岛，而不是奥德修斯宫殿复原图。摄影：Saltmarsh；<a href="https://commons.wikimedia.org/wiki/File:Ithaki-vathi-1.JPG">Wikimedia Commons</a>，CC0。</figcaption>
 </figure>
 
@@ -238,7 +238,7 @@ header:
 逃脱仍需第二层计策。波吕斐摩斯摸守洞口羊背，奥德修斯把同伴三个一组缚在羊腹下，自己紧抓最大公羊腹毛。巨人摸到爱羊背部，向它倾诉为何最后出洞，却不知道仇人正在腹下。“无人”通过藏在动物、奴仆般的低位才逃出，不是凭公开英雄姿态。
 
 <figure class="technical-figure">
-  <img src="/images/odyssey/06-cyclops-blinding.jpg" alt="原阿提卡双耳瓶上奥德修斯和同伴刺瞎波吕斐摩斯的古代陶瓶画" loading="lazy">
+  <img src="/images/odyssey/06-cyclops-blinding.jpg" alt="原阿提卡双耳瓶上奥德修斯和同伴刺瞎波吕斐摩斯的古代陶瓶画" loading="lazy" width="685" height="617">
   <figcaption>图 6｜“波吕斐摩斯画家”原阿提卡双耳瓶颈部，约公元前 650 年：奥德修斯与同伴把木桩刺入独眼巨人之眼。这是接近史诗成形时代的真实古代器物及其现代照片，说明该情节很早已进入视觉传统；它仍是程式化叙事图，而非事件记录。藏雅典埃莱夫西纳考古博物馆；摄影 Sarah Murray，经 <a href="https://commons.wikimedia.org/wiki/File:Funerary_proto-Attic_amphora_by_Polyphemos_painter_depicting_Odysseus_and_his_men_blinding_the_cyclops_Polyphemus_from_sarah_murray_flickr_8706777442_b4db371a26_o_cropped_white_bg.png">Wikimedia Commons</a>，CC BY 2.0。</figcaption>
 </figure>
 
@@ -251,7 +251,7 @@ header:
 波吕斐摩斯想起预言，向父亲祈求：让奥德修斯不能归家；若命定归家，就让他迟到、失去同伴、乘别人船、在家发现灾祸。此后全诗几乎逐条实现。值得注意的是，巨人不是纯粹无权的怪物：他先违反待客礼并吃人，奥德修斯惩罚他具有正当性；但奥德修斯主动进入、拒绝早退、盗取羊群并报真名，又扩大了后果。荷马世界的因果不是法庭判决式的单方清白，而是多方行动交错形成的灾难链。
 
 <figure class="technical-figure">
-  <img src="/images/odyssey/07-cyclops-escape.jpg" alt="古希腊黑绘陶器上奥德修斯藏在公羊腹下逃离独眼巨人洞穴" loading="lazy">
+  <img src="/images/odyssey/07-cyclops-escape.jpg" alt="古希腊黑绘陶器上奥德修斯藏在公羊腹下逃离独眼巨人洞穴" loading="lazy" width="1451" height="1800">
   <figcaption>图 7｜古希腊黑绘陶器上的“公羊腹下逃生”，约公元前 500 年：奥德修斯把英雄身体降到动物腹部阴影中，以隐藏而非正面战斗获胜。器物藏于雅典凯拉米克斯博物馆；摄影：ArchaiOptix；<a href="https://commons.wikimedia.org/wiki/File:Attic_black-figure_pelike_-_ABV_extra_-_Odysseus_under_the_ram_-_Athens_KM_T_HW_195_-_01.jpg">Wikimedia Commons</a>，CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -278,7 +278,7 @@ header:
 喀耳刻不是只会诱惑的“女巫”。她先摧毁人的外形和归乡记忆，后又成为完美主人、情人和导航者。人与猪的转化也不是简单说贪吃者“本来就是猪”：同伴进屋时只是接受食物，并不知道主人恶意。更关键的是奥德修斯没有被魔法改变，却可能在舒适中主动忘返。一年过去，最先提醒离开的不是他，而是同伴。英雄能抵抗药，却未必自动抵抗安逸。
 
 <figure class="technical-figure">
-  <img src="/images/odyssey/08-circe-krater.jpg" alt="大都会艺术博物馆藏古希腊陶盆上喀耳刻与奥德修斯场景" loading="lazy">
+  <img src="/images/odyssey/08-circe-krater.jpg" alt="大都会艺术博物馆藏古希腊陶盆上喀耳刻与奥德修斯场景" loading="lazy" width="1472" height="1680">
   <figcaption>图 8｜“珀耳塞福涅画家”红绘调酒盆，约公元前 440 年：奥德修斯追逐喀耳刻，两人之间可见魔杖与盛药的杯，身后同伴已带野猪和马科动物特征。陶器图像是研究古人如何观看《奥德赛》的材料。纽约大都会艺术博物馆 41.83，开放获取；<a href="https://commons.wikimedia.org/wiki/File:Terracotta_calyx-krater_(bowl_for_mixing_wine_and_water)_MET_260324.jpg">Wikimedia Commons</a>，CC0。</figcaption>
 </figure>
 

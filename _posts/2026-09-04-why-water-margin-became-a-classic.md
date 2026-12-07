@@ -25,7 +25,7 @@ header:
 > **版本、方法与图片声明：**本文所说的《水浒传》不是一部从来不变的“唯一文本”。百回系统、百二十回系统与金圣叹七十回本，在招安、征战、结局和价值重心上均有显著差别；讨论具体情节时会注明所据系统。作者传统上题作施耐庵，有的旧本兼题罗贯中，但现有材料不足以恢复一个现代意义上独自完成全书的作者生平。本文把小说视为长期说话、戏曲、书面改写、刻印和评点共同塑造的复合文本。文中 **31 幅图片均为真实古籍书影、明刻插图或馆藏浮世绘，不含 AI 生成图**；后世日本图像用于讨论接受史，绝不冒充宋代或明代现场。资料与链接核查截至 **2026 年 9 月 4 日**。[^loc]
 
 <figure class="technical-figure">
-  <img src="/images/water-margin/rongyutang-016-02.png" alt="明代容与堂本水浒传吴用智取生辰纲插图" loading="eager">
+  <img src="/images/water-margin/rongyutang-016-02.png" alt="明代容与堂本水浒传吴用智取生辰纲插图" loading="eager" width="480" height="720">
   <figcaption>图 1｜“吴用智取生辰纲”，明万历时期容与堂刊《李卓吾先生批评忠义水浒传》插图。图像把乔装、交易、窥视与分工压缩在同一画面中：《水浒传》的快感常不只来自结果，更来自读者观看一套计谋怎样执行。来源：<a href="https://commons.wikimedia.org/wiki/File:容與堂本水滸傳_插圖_016_02.png">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -53,8 +53,8 @@ header:
 所以，问“施耐庵为什么这样写”有时问得太快。旧本有题“施耐庵集撰、罗贯中纂修”者，也有不同归署；施耐庵可核的同时代生平材料极少。梁言（Liangyan Ge）等学者从口头传统与书面文本的往返关系出发，主张把长篇看成累积性生成，而不是一位作者一次性交出的封闭作品。这里不是要抹去卓越编写者的创造，而是把创造放回说书人、戏曲作者、编订者、书坊和评点家共同构成的生产链。[^ge]
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/loc-rongyutang-002.jpg" alt="美国国会图书馆藏容与堂本水浒传序言书影" loading="lazy">
-  <img src="/images/water-margin/loc-rongyutang-051.jpg" alt="美国国会图书馆藏容与堂本水浒传放走妖魔插图书影" loading="lazy">
+  <img src="/images/water-margin/loc-rongyutang-002.jpg" alt="美国国会图书馆藏容与堂本水浒传序言书影" loading="lazy" width="544" height="1027">
+  <img src="/images/water-margin/loc-rongyutang-051.jpg" alt="美国国会图书馆藏容与堂本水浒传放走妖魔插图书影" loading="lazy" width="267" height="509">
   <figcaption>图 2—3｜左：容与堂本序文书影；右：洪太尉误走妖魔的古籍原页。书名、序跋、评点和插图都在参与“作品”的意义生产。馆藏：<a href="https://www.loc.gov/item/2021667456/">美国国会图书馆《李卓吾先生批评忠义水浒传》</a>，公有领域。</figcaption>
 </figure>
 
@@ -71,8 +71,8 @@ header:
 版本差异不是脚注里的小事。若只读七十回本，说《水浒传》“以招安失败批判忠君”，便把另一个文本的结局强加了进来；若只读百二十回本，又容易把不断重复的征战当成作品唯一形态。金圣叹以“腰斩”著称，但他的删改不是单纯破坏：他重排回目、增写评语、规定读法，把《水浒传》塑造成可与经史诗文竞争的“第五才子书”。与此同时，他又以强势评点压缩了文本原有的多义性。胡适赞成他抬高白话小说地位，却挖苦逐句评点近乎把文章“凌迟碎砍”。二者都说中了事实的一半。[^jinread]
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/rongyutang-016-01.png" alt="杨志押送金银担明刻插图" loading="lazy">
-  <img src="/images/water-margin/rongyutang-016-02.png" alt="吴用智取生辰纲明刻插图" loading="lazy">
+  <img src="/images/water-margin/rongyutang-016-01.png" alt="杨志押送金银担明刻插图" loading="lazy" width="480" height="720">
+  <img src="/images/water-margin/rongyutang-016-02.png" alt="吴用智取生辰纲明刻插图" loading="lazy" width="480" height="720">
   <figcaption>图 4—5｜同一回的两面：杨志以军纪、催逼和秘密路线守护生辰纲；吴用一方以角色扮演、节奏控制和协作夺取它。前因与后果的对举，显示章回小说并不只是“打斗场面合集”。来源：<a href="https://commons.wikimedia.org/wiki/Category:李卓吾先生批評忠義水滸傳">容与堂本插图</a>，公有领域。</figcaption>
 </figure>
 
@@ -91,8 +91,8 @@ header:
 现代类型小说常靠人物设定表区分群像，《水浒传》靠的是反复出现但不断变形的行为程式：送银、饮酒、投宿、盘问、比武、结拜、刺配、题诗、报号。程式使人物可以迅速进入场景，偏差又使同一个程式显出不同人格。
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/rongyutang-017-01.png" alt="花和尚单打二龙山明刻插图" loading="lazy">
-  <img src="/images/water-margin/rongyutang-017-02.png" alt="青面兽双夺宝珠寺明刻插图" loading="lazy">
+  <img src="/images/water-margin/rongyutang-017-01.png" alt="花和尚单打二龙山明刻插图" loading="lazy" width="480" height="720">
+  <img src="/images/water-margin/rongyutang-017-02.png" alt="青面兽双夺宝珠寺明刻插图" loading="lazy" width="480" height="720">
   <figcaption>图 6—7｜鲁智深与杨志的行动轨迹在二龙山合流。早期几十回采用“人物列传—途中相逢—局部结盟”的模块化结构，既方便说唱，也为长篇的网络汇聚做准备。来源：<a href="https://commons.wikimedia.org/wiki/Category:李卓吾先生批評忠義水滸傳">容与堂本插图</a>，公有领域。</figcaption>
 </figure>
 
@@ -109,8 +109,8 @@ header:
 梁山最强的资源不是八百里水泊，而是**承认的再分配**：它把帝国档案里的罪人转换成故事共同体里的英雄。读者尤其容易对这一机制发生感情，因为现实中的尊严往往依赖职位、财产与出身；小说却许诺，一个被机构清除的人仍可凭行动赢得第二种履历。
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/rongyutang-018-01.png" alt="宋公明私放晁天王明刻插图" loading="lazy">
-  <img src="/images/water-margin/rongyutang-018-02.png" alt="美髯公智稳插翅虎明刻插图" loading="lazy">
+  <img src="/images/water-margin/rongyutang-018-01.png" alt="宋公明私放晁天王明刻插图" loading="lazy" width="480" height="720">
+  <img src="/images/water-margin/rongyutang-018-02.png" alt="美髯公智稳插翅虎明刻插图" loading="lazy" width="480" height="720">
   <figcaption>图 8—9｜宋江私放晁盖与朱仝稳住雷横。真正推动江湖网络的经常不是大战，而是泄密、担保、延宕执法与私人信誉；“义”首先作为一种非正式制度运转。来源：<a href="https://commons.wikimedia.org/wiki/Category:李卓吾先生批評忠義水滸傳">容与堂本插图</a>，公有领域。</figcaption>
 </figure>
 
@@ -127,8 +127,8 @@ header:
 但排座次也是转折。名字一旦被固定，开放扩张的共同体就变成等级组织；“谁还会上山”的悬念让位于“组织将被用到哪里”。小说前半部擅长生产新人，后半部则开始消耗既有人物。
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/rongyutang-019-01.png" alt="林冲水寨大并火明刻插图" loading="lazy">
-  <img src="/images/water-margin/rongyutang-019-02.png" alt="晁盖梁山小夺泊明刻插图" loading="lazy">
+  <img src="/images/water-margin/rongyutang-019-01.png" alt="林冲水寨大并火明刻插图" loading="lazy" width="480" height="720">
+  <img src="/images/water-margin/rongyutang-019-02.png" alt="晁盖梁山小夺泊明刻插图" loading="lazy" width="480" height="720">
   <figcaption>图 10—11｜“林冲水寨大并火”与“晁盖梁山小夺泊”。王伦之死不只是快意复仇，也是组织准入规则被暴力改写：拒绝新人的封闭山寨，转为依赖扩张的联盟。来源：<a href="https://commons.wikimedia.org/wiki/Category:李卓吾先生批評忠義水滸傳">容与堂本插图</a>，公有领域。</figcaption>
 </figure>
 
@@ -161,8 +161,8 @@ header:
 更刺眼的是，梁山也会“逼人上梁山”：吴用在卢俊义墙上制造反诗证据；为收秦明，梁山冒充他杀害城外居民，导致其家属被官府处死；李逵杀死朱仝照看的小衙内，斩断朱仝归路；扈三娘被俘后，家庄遭毁，家人多被李逵杀害，她却几乎没有哀悼话语，旋即由宋江安排嫁给王英。梁山在这些情节里复制了它声称反抗的逻辑：先制造孤立，再提供唯一归宿。
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/rongyutang-020-00.png" alt="梁山泊义士尊晁盖明刻插图" loading="lazy">
-  <img src="/images/water-margin/rongyutang-020-01.png" alt="郓城县月夜走刘唐明刻插图" loading="lazy">
+  <img src="/images/water-margin/rongyutang-020-00.png" alt="梁山泊义士尊晁盖明刻插图" loading="lazy" width="480" height="720">
+  <img src="/images/water-margin/rongyutang-020-01.png" alt="郓城县月夜走刘唐明刻插图" loading="lazy" width="480" height="720">
   <figcaption>图 12—13｜尊晁盖与月夜走刘唐。结社依靠礼仪、传递与个人信誉，但组织一旦壮大，也会垄断成员的退出机会。来源：<a href="https://commons.wikimedia.org/wiki/Category:李卓吾先生批評忠義水滸傳">容与堂本插图</a>，公有领域。</figcaption>
 </figure>
 
@@ -181,8 +181,8 @@ header:
 1975 年，毛泽东借《水浒传》批宋江“只反贪官，不反皇帝”，又说其价值在可作“反面教材”。这句话抓住文本真实矛盾，却在当时“评《水浒》、批宋江”的政治运动中被用来影射现实斗争。把它当成唯一正确的文学结论，等于再次让现实权力替小说规定单一读法。更可取的做法，是同时看见两层：小说确实保存皇权想象；二十世纪的接受者也确实在用古典人物争夺当下政治解释权。[^mao]
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/rongyutang-022-01.png" alt="阎婆大闹郓城县明刻插图" loading="lazy">
-  <img src="/images/water-margin/rongyutang-022-02.png" alt="朱仝义释宋公明明刻插图" loading="lazy">
+  <img src="/images/water-margin/rongyutang-022-01.png" alt="阎婆大闹郓城县明刻插图" loading="lazy" width="480" height="720">
+  <img src="/images/water-margin/rongyutang-022-02.png" alt="朱仝义释宋公明明刻插图" loading="lazy" width="480" height="720">
   <figcaption>图 14—15｜宋江从杀阎婆惜后的逃犯变成被朱仝私放的人。官府内部并非铁板一块：基层吏员以私人“义”暂停公法，正是小说灰色制度得以运转的条件。来源：<a href="https://commons.wikimedia.org/wiki/Category:李卓吾先生批評忠義水滸傳">容与堂本插图</a>，公有领域。</figcaption>
 </figure>
 
@@ -201,8 +201,8 @@ header:
 在招安后的终局里，他拒绝把生命意义完全换算成官位，以“听潮而圆，见信而寂”离开军功秩序。若宋江代表把江湖信用兑换成国家名分，鲁智深就保留了另一种完成：不靠封赏证明自己。他是全书中少数从暴烈走向澄明、而非从自由走向编制的人。
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/met-suikoden-55528.jpg" alt="歌川国贞将歌舞伎演员比作花和尚鲁智深的浮世绘" loading="lazy">
-  <img src="/images/water-margin/met-suikoden-55529.jpg" alt="歌川国贞将歌舞伎演员比作行者武松的浮世绘" loading="lazy">
+  <img src="/images/water-margin/met-suikoden-55528.jpg" alt="歌川国贞将歌舞伎演员比作花和尚鲁智深的浮世绘" loading="lazy" width="431" height="625">
+  <img src="/images/water-margin/met-suikoden-55529.jpg" alt="歌川国贞将歌舞伎演员比作行者武松的浮世绘" loading="lazy" width="435" height="625">
   <figcaption>图 16—17｜左为“比作花和尚鲁智深”，右为“比作行者武松”，歌川国贞，1854 年。日本戏剧与版画没有被动复制中国人物，而把“水浒型英雄”转为演员、刺青和都市流行文化。馆藏及图像：<a href="https://www.metmuseum.org/art/collection/search/55528">大都会艺术博物馆 55528</a>、<a href="https://www.metmuseum.org/art/collection/search/55529">55529</a>，公有领域。</figcaption>
 </figure>
 
@@ -231,8 +231,8 @@ header:
 这说明梁山不是自然形成的受害者收容所，而是会主动生产成员的政治组织。吴用越聪明，小说越迫使读者承认“义军”的手段问题。
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/met-suikoden-54929.jpg" alt="岳亭画水浒传虎将形象的浮世绘" loading="lazy">
-  <img src="/images/water-margin/met-suikoden-57270.jpg" alt="葛饰北斋水浒传人物画稿" loading="lazy">
+  <img src="/images/water-margin/met-suikoden-54929.jpg" alt="岳亭画水浒传虎将形象的浮世绘" loading="lazy" width="565" height="624">
+  <img src="/images/water-margin/met-suikoden-57270.jpg" alt="葛饰北斋水浒传人物画稿" loading="lazy" width="470" height="625">
   <figcaption>图 18—19｜左：岳亭（Yashima Gakutei）《水浒》“虎将”，十九世纪；右：葛饰北斋《水浒》人物图稿。一个中国章回人物进入日本后，会被重新编码为武者、演员、刺青范本和画谱对象。馆藏：<a href="https://www.metmuseum.org/art/collection/search/54929">大都会艺术博物馆 54929</a>、<a href="https://www.metmuseum.org/art/collection/search/57270">57270</a>，公有领域。</figcaption>
 </figure>
 
@@ -257,8 +257,8 @@ header:
 历史语境能够解释这种结构，却不能替它免责。明代宗法、贞节话语、城市情色消费和男性说唱/阅读共同体，都影响了女性形象；但“那个时代都这样”既不准确，也会抹掉同一时代文本中的差异。更好的批评同时做两件事：说明叙事为何如此生产，辨认它让哪些伤害看起来理所当然。
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/met-suikoden-76567.jpg" alt="日本戏剧水浒传中三位英雄擒扈三娘的浮世绘" loading="lazy">
-  <img src="/images/water-margin/met-suikoden-54384.jpg" alt="歌川国芳以水浒英雄为典故的女性舟中图" loading="lazy">
+  <img src="/images/water-margin/met-suikoden-76567.jpg" alt="日本戏剧水浒传中三位英雄擒扈三娘的浮世绘" loading="lazy" width="438" height="624">
+  <img src="/images/water-margin/met-suikoden-54384.jpg" alt="歌川国芳以水浒英雄为典故的女性舟中图" loading="lazy" width="564" height="625">
   <figcaption>图 20—21｜左：春梅斋北英《三豪杰擒一丈青》，约 1835 年；右：歌川国芳《水景》，1840 年，以女性形象戏仿水浒男性英雄。跨文化改编既复制性别秩序，也可能通过换装与戏仿暴露其可变性。馆藏：<a href="https://www.metmuseum.org/art/collection/search/76567">大都会艺术博物馆 76567</a>、<a href="https://www.metmuseum.org/art/collection/search/54384">54384</a>，公有领域。</figcaption>
 </figure>
 
@@ -289,8 +289,8 @@ Wai-lam William Sin 针对这类道德批判指出，现代价值与前现代文
 这也解释了为什么学术著作仍可能采用不同名单。浦安迪（Andrew H. Plaks）的 *The Four Masterworks of the Ming Novel* 讨论的明代四部杰作包括《金瓶梅》，而非尚未成书的《红楼梦》；这与现代大众所谓“四大名著”不是谁对谁错，而是分类问题不同。[^plaks]
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/met-suikoden-78625.jpg" alt="鱼屋北溪狂歌水浒传画像集书影" loading="lazy">
-  <img src="/images/water-margin/met-suikoden-78636.jpg" alt="葛饰北斋新编水浒画传书影" loading="lazy">
+  <img src="/images/water-margin/met-suikoden-78625.jpg" alt="鱼屋北溪狂歌水浒传画像集书影" loading="lazy" width="599" height="400">
+  <img src="/images/water-margin/met-suikoden-78636.jpg" alt="葛饰北斋新编水浒画传书影" loading="lazy" width="599" height="400">
   <figcaption>图 22—23｜左：鱼屋北溪《狂歌水浒传画像集》，1829 年；右：葛饰北斋《新编水浒画传》。书名、画像、诗歌和插图本会把“读小说”扩展为收藏、观看与再创作。馆藏：<a href="https://www.metmuseum.org/art/collection/search/78625">大都会艺术博物馆 78625</a>、<a href="https://www.metmuseum.org/art/collection/search/78636">78636</a>，公有领域。</figcaption>
 </figure>
 
@@ -329,8 +329,8 @@ Wai-lam William Sin 针对这类道德批判指出，现代价值与前现代文
 《水浒传》很早传入日本，形成翻译、续写、戏仿、画谱、歌舞伎和浮世绘传统。William C. Hedberg 的研究把日本对中国白话小说的发现放在东亚文学秩序转型中考察：这些作品不是被“原样接受”，而在新的出版与知识环境里改变了什么算小说、什么算中国、什么算英雄。[^hedberg]
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/met-suikoden-78801.jpg" alt="葛饰北斋忠义水浒传画本书影" loading="lazy">
-  <img src="/images/water-margin/met-suikoden-55543.jpg" alt="歌川国贞日本水浒传歌舞伎群像浮世绘" loading="lazy">
+  <img src="/images/water-margin/met-suikoden-78801.jpg" alt="葛饰北斋忠义水浒传画本书影" loading="lazy" width="599" height="400">
+  <img src="/images/water-margin/met-suikoden-55543.jpg" alt="歌川国贞日本水浒传歌舞伎群像浮世绘" loading="lazy" width="599" height="306">
   <figcaption>图 24—25｜左：葛饰北斋《忠义水浒传画本》，1829 年；右：歌川国贞《歌川一世一代功名》，1863 年，以十位名演员扮演日本化水浒角色。跨媒介能力不是经典的附属结果，本身就是经典形成机制。馆藏：<a href="https://www.metmuseum.org/art/collection/search/78801">大都会艺术博物馆 78801</a>、<a href="https://www.metmuseum.org/art/collection/search/55543">55543</a>，公有领域。</figcaption>
 </figure>
 
@@ -351,8 +351,8 @@ Wai-lam William Sin 针对这类道德批判指出，现代价值与前现代文
 | 当代书籍史、叙事学研究 | 研究版本、评点、市场、作者构造与跨媒介改编 | 不再追求一个最方便的作者或单义主题 | “经典”被理解为持续生产的过程 |
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/met-suikoden-55519.jpg" alt="丰原国周舞台水浒传演员像之一" loading="lazy">
-  <img src="/images/water-margin/met-suikoden-55521.jpg" alt="丰原国周舞台水浒传演员像之二" loading="lazy">
+  <img src="/images/water-margin/met-suikoden-55519.jpg" alt="丰原国周舞台水浒传演员像之一" loading="lazy" width="425" height="625">
+  <img src="/images/water-margin/met-suikoden-55521.jpg" alt="丰原国周舞台水浒传演员像之二" loading="lazy" width="490" height="624">
   <figcaption>图 26—27｜丰原国周《舞台见立水浒传》演员像，1875 年。纹身、艺名与角色名叠在同一身体上，显示接受史不是“影响”二字可以概括，而是不断重新分配人物身份。馆藏：<a href="https://www.metmuseum.org/art/collection/search/55519">大都会艺术博物馆 55519</a>、<a href="https://www.metmuseum.org/art/collection/search/55521">55521</a>，公有领域。</figcaption>
 </figure>
 
@@ -375,8 +375,8 @@ Wai-lam William Sin 针对这类道德批判指出，现代价值与前现代文
 星宿下凡和宿命结局赋予全书神话秩序，却也可能把选择写成命数。批评性阅读应当把“天命说明”与“人物责任”分开：秦明入伙即使被纳入星宿会聚，梁山制造屠杀的手段仍需评价；宋江即使完成宿命，招安策略仍是政治选择。
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/met-suikoden-55522.jpg" alt="丰原国周舞台水浒传九纹龙角色演员像" loading="lazy">
-  <img src="/images/water-margin/met-suikoden-55524.jpg" alt="丰原国周舞台水浒传花和尚角色演员像" loading="lazy">
+  <img src="/images/water-margin/met-suikoden-55522.jpg" alt="丰原国周舞台水浒传九纹龙角色演员像" loading="lazy" width="421" height="624">
+  <img src="/images/water-margin/met-suikoden-55524.jpg" alt="丰原国周舞台水浒传花和尚角色演员像" loading="lazy" width="432" height="625">
   <figcaption>图 28—29｜“九纹龙”与“花和尚”角色的演员像，1875 年。十九世纪日本版画把小说人物、歌舞伎明星与刺青时尚联结起来；这种高度视觉化，也反过来强化了“绰号+身体标志”的人物记忆法。馆藏：<a href="https://www.metmuseum.org/art/collection/search/55522">大都会艺术博物馆 55522</a>、<a href="https://www.metmuseum.org/art/collection/search/55524">55524</a>，公有领域。</figcaption>
 </figure>
 
@@ -395,8 +395,8 @@ Wai-lam William Sin 针对这类道德批判指出，现代价值与前现代文
 7. 它进入“四大名著”不是因为某人册封，而是审美质量、可传播性、评点传统、教育制度与大众媒介长期合力。
 
 <figure class="technical-figure article-image-pair">
-  <img src="/images/water-margin/met-suikoden-55523.jpg" alt="丰原国周舞台水浒传演员像" loading="lazy">
-  <img src="/images/water-margin/met-suikoden-55527.jpg" alt="歌川国贞以歌舞伎演员比拟九纹龙史进的浮世绘" loading="lazy">
+  <img src="/images/water-margin/met-suikoden-55523.jpg" alt="丰原国周舞台水浒传演员像" loading="lazy" width="433" height="624">
+  <img src="/images/water-margin/met-suikoden-55527.jpg" alt="歌川国贞以歌舞伎演员比拟九纹龙史进的浮世绘" loading="lazy" width="495" height="624">
   <figcaption>图 30—31｜左：丰原国周“舞台水浒传”演员像；右：歌川国贞把演员比作九纹龙史进。经典不是博物馆里不动的原作：每一次表演都选择某种身体、伦理和观众趣味，使人物重新出生。馆藏：<a href="https://www.metmuseum.org/art/collection/search/55523">大都会艺术博物馆 55523</a>、<a href="https://www.metmuseum.org/art/collection/search/55527">55527</a>，公有领域。</figcaption>
 </figure>
 

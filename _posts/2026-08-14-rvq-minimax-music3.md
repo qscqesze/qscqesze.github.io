@@ -24,7 +24,7 @@ header:
 ---
 
 <figure class="technical-figure">
-  <img src="/images/rvq-minimax-music3/hero.svg" alt="MiniMax Music 3 中八层 RVQ、Global LLM、Local LLM 与 Flow Matching 的关系图" loading="eager">
+  <img src="/images/rvq-minimax-music3/hero.svg" alt="MiniMax Music 3 中八层 RVQ、Global LLM、Local LLM 与 Flow Matching 的关系图" loading="eager" width="1600" height="900">
   <figcaption>MiniMax Music 3 没有把 RVQ 仅仅当作压缩器：它用 RVQ 组织音乐语言、分配两级模型的计算，再把连续隐藏状态交给 Flow Matching 合成波形。本文全部结构图均依据论文、模型卡与公开代码原创重绘。</figcaption>
 </figure>
 
@@ -204,7 +204,7 @@ for codebook in codebooks:
 真正重要的是 `residual -= code`。如果删除它，让八个码本都独立量化原始向量，那就不再是经典 RVQ，而更接近并行的多码本/加性量化方案。
 
 <figure class="technical-figure">
-  <img src="/images/rvq-minimax-music3/rvq-residual.svg" alt="RVQ 使用多个码本逐层量化剩余误差，残差范数逐步下降" loading="lazy">
+  <img src="/images/rvq-minimax-music3/rvq-residual.svg" alt="RVQ 使用多个码本逐层量化剩余误差，残差范数逐步下降" loading="lazy" width="1400" height="820">
   <figcaption>每一层都只负责前面没有表达好的部分。第一层通常承载最大能量和最稳定结构，后层逐渐转向细节；但具体“哪层对应什么”仍由数据、损失与训练策略共同决定。</figcaption>
 </figure>
 
@@ -235,7 +235,7 @@ $$
 RVQ 没有一个可以简单归给单篇现代深度学习论文的“发明时刻”。更准确的技术谱系包含四步。
 
 <figure class="technical-figure">
-  <img src="/images/rvq-minimax-music3/rvq-history.svg" alt="从 1980 年 LBG 算法到 2026 年 MiniMax Music 3 的 RVQ 技术时间线" loading="lazy">
+  <img src="/images/rvq-minimax-music3/rvq-history.svg" alt="从 1980 年 LBG 算法到 2026 年 MiniMax Music 3 的 RVQ 技术时间线" loading="lazy" width="1400" height="720">
   <figcaption>SoundStream 让 neural RVQ 在端到端音频 codec 中成为主流，但残差级联量化的经典形式至少可以追溯到 1982 年的 multiple-stage vector quantization。</figcaption>
 </figure>
 
@@ -392,7 +392,7 @@ $$
 ## 七、开放代码逐步拆解：一帧 RVQ token 是怎样生成的
 
 <figure class="technical-figure">
-  <img src="/images/rvq-minimax-music3/music3-rvq-architecture.svg" alt="MiniMax Music 3 从歌词、两级自回归 RVQ 到 Flow Matching 和波形的完整公开推理数据流" loading="lazy">
+  <img src="/images/rvq-minimax-music3/music3-rvq-architecture.svg" alt="MiniMax Music 3 从歌词、两级自回归 RVQ 到 Flow Matching 和波形的完整公开推理数据流" loading="lazy" width="1600" height="1040">
   <figcaption>蓝色是离散 RVQ 决策与跨帧反馈；紫色是连续隐藏状态旁路。两条路径在同一次自回归生成中产生，承担不同职责。</figcaption>
 </figure>
 

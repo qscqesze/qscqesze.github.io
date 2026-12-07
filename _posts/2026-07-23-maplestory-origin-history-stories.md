@@ -21,7 +21,7 @@ header:
 > **资料说明：**本文所称《冒险岛》是中国大陆译名，英文名为 *MapleStory*，韩国原名为 *메이플스토리*；中国台湾称《新枫之谷》，日本称《メイプルストーリー》。早期资料主要来自 2003 年对 Wizet 创始人李承灿的同期采访、Nexon 官方公告与上市文件；玩家人数和收入采用 Nexon 披露口径，不等同于同时活跃用户。本文更新至 **2026 年 7 月 23 日**。文中图片均为真实历史照片、游戏截图或官方宣传图，不含 AI 生成图片。
 
 <figure class="technical-figure">
-  <img src="/images/maplestory-history/henesys-2003.jpg" alt="2003年日本测试版冒险岛中的射手村场景" loading="eager">
+  <img src="/images/maplestory-history/henesys-2003.jpg" alt="2003年日本测试版冒险岛中的射手村场景" loading="eager" width="799" height="599">
   <figcaption>图 1｜2003 年日本测试版中的射手村（Henesys）。蘑菇屋、绳梯、平台、聊天框和 800×600 界面，已经构成后来玩家熟悉的《冒险岛》。图片来自 4Gamer 的<a href="https://www.4gamer.net/specials/maplestory/maplestory.html">李承灿采访</a>，版权归 Nexon、Wizet 或原权利人所有，本文用于游戏史说明。</figcaption>
 </figure>
 
@@ -53,7 +53,7 @@ header:
 这里不能简单写成“因为一次收费失败，所以他发明了免费游戏”。Nexon 当时已经在探索网络游戏内购，并在 2001 年把《QuizQuiz》的虚拟物品销售列为公司历史节点。更准确的说法是：李承灿亲眼见过强制付费如何破坏一个依赖人群规模的社交世界，也见过虚拟装扮为什么会让玩家着迷。《冒险岛》把这两段经验重新组合成了一个更彻底的方案。
 
 <figure class="technical-figure">
-  <img src="/images/maplestory-history/lee-seungchan-2003.jpg" alt="2003年的Wizet创始人兼CEO李承灿" loading="lazy">
+  <img src="/images/maplestory-history/lee-seungchan-2003.jpg" alt="2003年的Wizet创始人兼CEO李承灿" loading="lazy" width="200" height="177">
   <figcaption>图 2｜2003 年的 Wizet 创始人兼 CEO 李承灿。他不仅经营公司，也是《冒险岛》的早期企划者。图片来自 <a href="https://www.4gamer.net/specials/maplestory/maplestory.html">4Gamer 同期采访</a>。</figcaption>
 </figure>
 
@@ -89,7 +89,7 @@ Wizet 在 2002 年集中开发《冒险岛》，同年末已经开始测试，20
 这些规则今天看起来笨重，却制造了社交。等船的几分钟让陌生人聊天，组队任务的名额让玩家喊人、记住可靠的队友，自由市场把价格发现变成一项身体力行的活动。游戏没有给每个人安排一段宏大的主角叙事，反而让服务器里的人共同制造故事。
 
 <figure class="technical-figure">
-  <img src="/images/maplestory-history/victoria-dungeon-2003.jpg" alt="2003年测试版冒险岛中玩家在金银岛迷宫探索" loading="lazy">
+  <img src="/images/maplestory-history/victoria-dungeon-2003.jpg" alt="2003年测试版冒险岛中玩家在金银岛迷宫探索" loading="lazy" width="799" height="599">
   <figcaption>图 3｜2003 年测试版的金银岛迷宫。平台、落差、绳索与公共战斗区显示了“横版动作 + MMORPG”的基本组合。图片来自 <a href="https://www.4gamer.net/specials/maplestory/maplestory.html">4Gamer 同期采访</a>。</figcaption>
 </figure>
 
@@ -140,7 +140,7 @@ Wizet 自身也很快发生变化。公开资料通常称 Nexon 在 2004 年收�
 韩国版 **BIGBANG** 分三阶段于 2010 年 7—8 月上线，重做地图、怪物、地形、技能、任务、经验公式、战斗公式、界面、分辨率与职业平衡，并加入反抗者职业群。同年稍早推出的潜在能力与魔方，也随着这轮改造成为新成长体系的核心。官方称这是 2003 年开服以来规模最大的改造。更新后韩国最高同时在线从原纪录 26 万跃升到 **41 万**。[^9]
 
 <figure class="technical-figure">
-  <img src="/images/maplestory-history/big-bang-2010.jpg" alt="2010年韩国冒险岛BIGBANG更新官方宣传图" loading="lazy">
+  <img src="/images/maplestory-history/big-bang-2010.jpg" alt="2010年韩国冒险岛BIGBANG更新官方宣传图" loading="lazy" width="615" height="900">
   <figcaption>图 4｜2010 年韩国版 BIGBANG 官方宣传图，三次更新日期分别为 7 月 8 日、7 月 22 日和 8 月 12 日。图片来自 Nexon 韩国官方的 <a href="https://maplestory.nexon.com/news/gmdiary/78">BIGBANG 预览</a>。</figcaption>
 </figure>
 
@@ -184,7 +184,7 @@ Nexon 曾多次试图把枫叶世界带到别的平台。《冒险岛 DS》在 2
 2020 年，也就是开服十七年后，《冒险岛》再次刷新年度收入纪录。2023 年“NEW AGE”在韩国加入六次转职、HEXA 矩阵和 260 级后的新成长体系。Nexon 当前披露的系列规模已超过 2.5 亿注册用户和 50 亿美元累计流水；PC、移动版、玩家创作平台 MapleStory Worlds 一起构成了一个远超原始客户端的 IP。[^1]
 
 <figure class="technical-figure">
-  <img src="/images/maplestory-history/fanfest-2023.jpg" alt="2023年首尔冒险岛20周年Fan Fest中的黑魔法师主题展区" loading="lazy">
+  <img src="/images/maplestory-history/fanfest-2023.jpg" alt="2023年首尔冒险岛20周年Fan Fest中的黑魔法师主题展区" loading="lazy" width="600" height="398">
   <figcaption>图 5｜2023 年首尔《冒险岛》20 周年 Fan Fest 的黑魔法师主题展区。三天活动接待超过 6,000 名玩家。图片由 Nexon 提供，来源为 <a href="https://www.ittimes.com/news/articleView.html?idxno=1639">IT Times 活动报道</a>。</figcaption>
 </figure>
 

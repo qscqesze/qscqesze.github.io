@@ -30,7 +30,7 @@ header:
 **作者：qscqesze**　｜　**稿件类型：独立游戏方法论 / 市场数据 / 案例复盘**
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-hit-secrets/against-the-storm.jpg" alt="风暴之城实机画面，林间聚落在暴雨中运转" loading="eager">
+  <img src="/images/indie-game-hit-secrets/against-the-storm.jpg" alt="风暴之城实机画面，林间聚落在暴雨中运转" loading="eager" width="1600" height="900">
   <figcaption>图 1｜《风暴之城》不是拍脑袋撞出来的混搭。开发团队明确写过：他们在市场研究与自己对经典策略游戏的兴趣之间，找到了“城市建造＋Roguelite”的方向。图片来自<a href="https://store.steampowered.com/app/1336490/Against_the_Storm/">官方 Steam 商店页</a>，版权归 Eremite Games 与 Hooded Horse 所有。</figcaption>
 </figure>
 
@@ -113,7 +113,7 @@ header:
 GameDiscoverCo 统计，2024 年 Steam 大约发布了 18,900 款游戏。按其对当年新作的毛收入估算，第 25 名约 3350 万美元，第 100 名约 500 万美元，第 500 名约 45.7 万美元，第 1000 名约 11.8 万美元；到了第 2500 名，只有约 1.1 万美元，而且这已经是全年新作的前 13% 左右。这里还没扣退款、税费和平台分成。[^market-shape]
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-hit-secrets/steam-2024-revenue-curve.svg" alt="2024 年 Steam 新作从第 25 名到第 2500 名的预估毛收入对数曲线" loading="lazy">
+  <img src="/images/indie-game-hit-secrets/steam-2024-revenue-curve.svg" alt="2024 年 Steam 新作从第 25 名到第 2500 名的预估毛收入对数曲线" loading="lazy" width="1200" height="720">
   <figcaption>图 2｜2024 年 Steam 新作的头部与长尾。纵轴采用对数刻度，否则后半段几乎会贴在地板上。数据来自 <a href="https://newsletter.gamediscover.co/p/the-shape-of-the-pc-new-game-market">GameDiscoverCo</a> 的第三方估算，横轴只是选定名次，不是连续等距采样。</figcaption>
 </figure>
 
@@ -142,7 +142,7 @@ Video Game Insights 的另一份报告从不同口径估算，2024 年独立游�
 Video Game Insights 按工作室此前发布独立游戏的数量分组，估算第一款游戏的平均收入约 12 万美元，第二款约 16.8 万美元，第三款及以后约 20.9 万美元。报告也列出《致命公司》《V Rising》《幻兽帕鲁》：它们的开发者都做过多款游戏，爆款收入又远高于此前所有作品之和。[^vgi-market]
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-hit-secrets/studio-experience-revenue.svg" alt="工作室第一款、第二款、第三款及以后独立游戏的平均收入柱状图" loading="lazy">
+  <img src="/images/indie-game-hit-secrets/studio-experience-revenue.svg" alt="工作室第一款、第二款、第三款及以后独立游戏的平均收入柱状图" loading="lazy" width="1200" height="650">
   <figcaption>图 3｜经验与平均收入的关系。注意这里是第三方估算的算术平均，不是中位数，仍会被少数爆款拉高；它能说明经验改善整体落点，不能说明第三款一定比第二款赚钱。数据与定义见 <a href="https://vginsights.com/assets/reports/VGI_Global_Indie_Games_Market_Report_2024.pdf">VGI 2024 报告</a>。</figcaption>
 </figure>
 
@@ -290,7 +290,7 @@ VGI 对 5744 款 2024 年 3 月以后发售游戏的估算显示，发售愿望�
 《Papers, Please》里，玩家不是拯救世界，而是检查护照、对照日期、盖批准或拒绝章。护照、边境、官僚制度都不陌生，“把审证做成有时间压力与道德代价的游戏”才是新的动词。官方给它的副标题是“反乌托邦证件检查惊悚游戏”，一句话已经把工作、题材和情绪放在一起。
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-hit-secrets/papers-please.jpg" alt="Papers Please 实机画面，桌面上摆放入境者的护照和审查文件" loading="lazy">
+  <img src="/images/indie-game-hit-secrets/papers-please.jpg" alt="Papers Please 实机画面，桌面上摆放入境者的护照和审查文件" loading="lazy" width="1600" height="900">
   <figcaption>图 4｜《Papers, Please》把检查证件这个极窄的动作，变成效率、家庭生计、国家命令与个人良知的交叉点。Lucas Pope 保留了完整开发日志；截至十周年，游戏已售出超过 500 万份。图片来自<a href="https://store.steampowered.com/app/239030/Papers_Please/">官方 Steam 商店页</a>，版权归 Lucas Pope / 3909 LLC 所有。</figcaption>
 </figure>
 
@@ -301,7 +301,7 @@ Lucas Pope 的开发日志不是一条从完美概念直达成品的直线。测
 《小丑牌》经常被概括成“扑克＋Roguelike”，但这个等式还不够准确。它借用扑克的识别成本：对子、顺子、同花几乎不用重新教；又拿走真实扑克的心理博弈和对手，把注意力转移到倍率、牌组改造、小丑牌协同和破坏计分系统上。它也借用牌组构筑的成长，却不要求玩家读一套陌生卡牌宇宙才能开始。
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-hit-secrets/balatro.jpg" alt="小丑牌实机画面，扑克牌、小丑牌与不断增长的计分倍率同时显示" loading="lazy">
+  <img src="/images/indie-game-hit-secrets/balatro.jpg" alt="小丑牌实机画面，扑克牌、小丑牌与不断增长的计分倍率同时显示" loading="lazy" width="1600" height="900">
   <figcaption>图 5｜《小丑牌》的可读性来自普通扑克牌，陌生感来自倍率系统和小丑牌组合。图片来自<a href="https://store.steampowered.com/app/2379780/Balatro/">官方 Steam 商店页</a>，版权归 LocalThunk 与 Playstack 所有。</figcaption>
 </figure>
 
@@ -323,7 +323,7 @@ LocalThunk 自己公开的开发时间线比任何“独立游戏奇迹”都更
 《吸血鬼幸存者》的关键不只是同屏怪多，而是把动作游戏里最频繁的攻击输入拿掉。玩家主要移动、选升级、规划构筑和承担位置风险。操作减少以后，成长选择和屏幕反馈反而被放大。
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-hit-secrets/vampire-survivors.jpg" alt="吸血鬼幸存者实机画面，大量敌人和弹幕包围玩家" loading="lazy">
+  <img src="/images/indie-game-hit-secrets/vampire-survivors.jpg" alt="吸血鬼幸存者实机画面，大量敌人和弹幕包围玩家" loading="lazy" width="1600" height="1000">
   <figcaption>图 6｜《吸血鬼幸存者》画面并不昂贵，但“一个人逐渐变成全屏灾害”的过程极易看懂。图片来自<a href="https://store.steampowered.com/app/1794680/Vampire_Survivors/">官方 Steam 商店页</a>，版权归 poncle 所有。</figcaption>
 </figure>
 
@@ -336,7 +336,7 @@ poncle 在 GDC 分享的数字非常戏剧化：2021 年 12 月，Steam 最高�
 很多游戏做完后才问“短视频怎么剪”。《Content Warning》更聪明：玩家下到危险区域拍怪物和队友出丑，活着带回摄影机，再在游戏里的 SpöökTube 上一起观看剪好的录像。制造内容、冒险和结算是同一件事。
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-hit-secrets/content-warning.jpg" alt="Content Warning 实机画面，玩家举着摄影机在黑暗环境中拍摄队友" loading="lazy">
+  <img src="/images/indie-game-hit-secrets/content-warning.jpg" alt="Content Warning 实机画面，玩家举着摄影机在黑暗环境中拍摄队友" loading="lazy" width="1600" height="900">
   <figcaption>图 7｜《Content Warning》的摄影机不是装饰，而是风险、目标、记忆和对外传播的共同载体。图片来自<a href="https://store.steampowered.com/app/2881650/Content_Warning/">官方 Steam 商店页</a>，版权归 Landfall Publishing 所有。</figcaption>
 </figure>
 
@@ -357,7 +357,7 @@ Landfall 在 2024 年愚人节发布游戏，前 24 小时免费，之后定价 
 ### 7.1 《星露谷物语》：清楚的旧需求，加上四年半近乎不理性的打磨
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-hit-secrets/stardew-valley.jpg" alt="星露谷物语实机画面，玩家农场、作物、动物和建筑同时出现" loading="lazy">
+  <img src="/images/indie-game-hit-secrets/stardew-valley.jpg" alt="星露谷物语实机画面，玩家农场、作物、动物和建筑同时出现" loading="lazy" width="1600" height="900">
   <figcaption>图 8｜《星露谷物语》看似是“纯热爱战胜市场”，其实它站在一个非常清楚的需求上：PC 玩家长期缺少一款完整的《牧场物语》式生活 RPG。图片来自<a href="https://store.steampowered.com/app/413150/Stardew_Valley/">官方 Steam 商店页</a>，版权归 ConcernedApe 所有。</figcaption>
 </figure>
 
@@ -391,7 +391,7 @@ Eremite Games 早期做的并不是现在的《风暴之城》。团队在复盘
 ### 7.3 《Among Us》：同一款游戏，能从 35 美元收入走到近 5 亿月活
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-hit-secrets/among-us.jpg" alt="Among Us 实机画面，多名船员在飞船内讨论和投票" loading="lazy">
+  <img src="/images/indie-game-hit-secrets/among-us.jpg" alt="Among Us 实机画面，多名船员在飞船内讨论和投票" loading="lazy" width="1600" height="900">
   <figcaption>图 9｜《Among Us》的核心来自童年玩的 Mafia 类游戏与电影《怪形》，但真正爆发发生在上线两年后。图片来自<a href="https://store.steampowered.com/app/945360/Among_Us/">官方 Steam 商店页</a>，版权归 Innersloth 所有。</figcaption>
 </figure>
 
@@ -413,7 +413,7 @@ Innersloth 的 2018 年数据复盘几乎是研究“运气”最好的材料。
 ### 7.4 《Stacklands》：与其押中唯一点子，不如建立可持续的出手机制
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-hit-secrets/stacklands.jpg" alt="Stacklands 实机画面，村民、资源和建筑都以卡牌堆叠呈现" loading="lazy">
+  <img src="/images/indie-game-hit-secrets/stacklands.jpg" alt="Stacklands 实机画面，村民、资源和建筑都以卡牌堆叠呈现" loading="lazy" width="1600" height="900">
   <figcaption>图 10｜《Stacklands》用“堆叠卡牌”统一采集、生产、战斗和空间整理。它不是 Sokpop 的第一款，而是月更制度下大约第 90 款作品。图片来自<a href="https://store.steampowered.com/app/1948280/Stacklands/">官方 Steam 商店页</a>，版权归 Sokpop Collective 所有。</figcaption>
 </figure>
 
@@ -434,7 +434,7 @@ Sokpop Collective 从 2018 年起用订阅支持高频发布，早期甚至每�
 ### 7.5 《庄园领主》：高愿望单可以把不确定性压低，但不能让项目变普通
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-hit-secrets/manor-lords.jpg" alt="庄园领主实机画面，中世纪聚落和大量村民在田地与道路间活动" loading="lazy">
+  <img src="/images/indie-game-hit-secrets/manor-lords.jpg" alt="庄园领主实机画面，中世纪聚落和大量村民在田地与道路间活动" loading="lazy" width="1600" height="900">
   <figcaption>图 11｜《庄园领主》的中世纪聚落与大规模战斗，早在发售前就能通过截图和 Demo 清楚传达。图片来自<a href="https://store.steampowered.com/app/1363080/Manor_Lords/">官方 Steam 商店页</a>，版权归 Slavic Magic 与 Hooded Horse 所有。</figcaption>
 </figure>
 
@@ -700,7 +700,7 @@ Valve 的官方文档说得非常直白：Steam 不出售商店营销位，策�
 ### 11.2 最便宜的营销，是产品每局都在生成下一条内容
 
 <figure class="technical-figure">
-  <img src="/images/indie-game-hit-secrets/lethal-company.jpg" alt="致命公司实机画面，玩家在昏暗工业设施中合作搬运物品" loading="lazy">
+  <img src="/images/indie-game-hit-secrets/lethal-company.jpg" alt="致命公司实机画面，玩家在昏暗工业设施中合作搬运物品" loading="lazy" width="1600" height="896">
   <figcaption>图 12｜《致命公司》最有传播力的不是预制剧情，而是语音距离、黑暗、物理搬运、死亡和队友关系共同生成的事故。其销量常见数字为第三方估算，不是开发者官方披露。图片来自<a href="https://store.steampowered.com/app/1966720/Lethal_Company/">官方 Steam 商店页</a>，版权归 Zeekerss 所有。</figcaption>
 </figure>
 

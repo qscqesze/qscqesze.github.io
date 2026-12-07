@@ -16,7 +16,7 @@ header:
 ---
 
 <figure class="technical-figure">
-  <img src="/images/flash-attention/hero.svg" alt="FlashAttention 从 v1 到 v4 的演进路线：减少显存读写、改进并行、异步流水线、追逐 Blackwell 新瓶颈">
+  <img src="/images/flash-attention/hero.svg" alt="FlashAttention 从 v1 到 v4 的演进路线：减少显存读写、改进并行、异步流水线、追逐 Blackwell 新瓶颈" width="1200" height="630">
   <figcaption>四代 FlashAttention 做的是同一道数学题，变化的是怎样把这道题安排给 GPU。</figcaption>
 </figure>
 
@@ -106,7 +106,7 @@ GPU 里不是只有一种内存。对本文最重要的是两层：
 - **片上存储：**包括 shared memory 和寄存器，容量小得多，却快得多，也更适合反复使用。
 
 <figure class="technical-figure">
-  <img src="/images/flash-attention/memory-hierarchy.svg" alt="GPU HBM、共享内存和寄存器的层级与数据搬运示意图">
+  <img src="/images/flash-attention/memory-hierarchy.svg" alt="GPU HBM、共享内存和寄存器的层级与数据搬运示意图" width="1200" height="560">
   <figcaption>论文中的 IO 不是硬盘读写，而主要是 GPU HBM 与片上存储之间的数据传输。</figcaption>
 </figure>
 
@@ -121,7 +121,7 @@ GPU 里不是只有一种内存。对本文最重要的是两层：
 矩阵乘很适合 Tensor Core，速度极快；softmax、mask、dropout 等操作的算术强度较低，更容易受内存带宽限制。于是，大量时间不是花在“做乘法”，而是花在搬运 $S$ 和 $P$。
 
 <figure class="technical-figure">
-  <img src="/images/flash-attention/standard-vs-flash.svg" alt="标准注意力写回 S 和 P，与 FlashAttention 片上分块融合计算的对比">
+  <img src="/images/flash-attention/standard-vs-flash.svg" alt="标准注意力写回 S 和 P，与 FlashAttention 片上分块融合计算的对比" width="1200" height="620">
   <figcaption>FlashAttention 的目标不是让每个乘法更快，而是让 $S$、$P$ 小块在片上短暂存在，用完就丢。</figcaption>
 </figure>
 
@@ -180,7 +180,7 @@ $$
 最后再做 $O/\ell$，就是完整 softmax 后乘 $V$ 的结果。
 
 <figure class="technical-figure">
-  <img src="/images/flash-attention/online-softmax.svg" alt="按块扫描分数矩阵并维护 m、l、O 三个在线 softmax 状态">
+  <img src="/images/flash-attention/online-softmax.svg" alt="按块扫描分数矩阵并维护 m、l、O 三个在线 softmax 状态" width="1200" height="620">
   <figcaption>online softmax 不是估计后半行，而是在新最大值出现时，把此前累计量精确换算到新尺度。</figcaption>
 </figure>
 
@@ -277,7 +277,7 @@ v2 把外层循环改成遍历 $Q$ 的行块，让不同 $Q_i$ 由不同线程�
 v2 改成把 $Q$ 的行分给不同 warp，而 $K,V$ 对所有 warp 可见。每个 warp 直接得到自己负责的输出行，不需要跨 warp 汇总中间结果，减少 shared memory 读写与同步。
 
 <figure class="technical-figure">
-  <img src="/images/flash-attention/fa2-parallelism.svg" alt="FlashAttention-2 在线程块之间沿序列并行，并在线程块内切分 Q 的示意图">
+  <img src="/images/flash-attention/fa2-parallelism.svg" alt="FlashAttention-2 在线程块之间沿序列并行，并在线程块内切分 Q 的示意图" width="1200" height="580">
   <figcaption>v2 的核心不是新的注意力公式，而是把任务切得更多、分得更独立。</figcaption>
 </figure>
 
@@ -316,7 +316,7 @@ H100 的矩阵乘极快，但 softmax 中的 max、exp、求和走别的硬件�
 v3 安排两个消费者 warpgroup 交替工作：A 组做 softmax 时，B 组在 Tensor Core 上做矩阵乘；下一拍交换角色。这就是 ping-pong scheduling。它还把不同循环迭代交错：当前块做 softmax 时，下一块的 $QK^\top$ 已经异步启动。
 
 <figure class="technical-figure">
-  <img src="/images/flash-attention/fa3-pipeline.svg" alt="FlashAttention-3 使用生产者消费者分工和 ping-pong 流水线重叠 TMA、WGMMA 与 softmax">
+  <img src="/images/flash-attention/fa3-pipeline.svg" alt="FlashAttention-3 使用生产者消费者分工和 ping-pong 流水线重叠 TMA、WGMMA 与 softmax" width="1200" height="560">
   <figcaption>理想状态下，内存搬运、Tensor Core 矩阵乘和特殊函数单元都在同时忙。</figcaption>
 </figure>
 
@@ -355,7 +355,7 @@ v3 还必须处理 FP8 WGMMA 的数据布局限制，例如在内核里转置 $V
 论文列出的 B200 对比中，BF16 Tensor Core 吞吐相对 H100 大约翻倍，达到每 SM 每时钟 8192 次运算；但指数单元仍是每 SM 每时钟 16 次操作，shared memory 读带宽也仍为每 SM 每时钟 128 字节。结果是：矩阵乘提前做完，开始等待 softmax 的 exp 和片上数据供应。论文的 roofline 分析显示，在典型注意力块上，非 MMA 资源可能比 MMA 计算多花 25%～60% 的周期。
 
 <figure class="technical-figure">
-  <img src="/images/flash-attention/fa4-bottleneck.svg" alt="Blackwell Tensor Core 吞吐增长快于指数单元和共享内存，FlashAttention-4 用四类技术应对新瓶颈">
+  <img src="/images/flash-attention/fa4-bottleneck.svg" alt="Blackwell Tensor Core 吞吐增长快于指数单元和共享内存，FlashAttention-4 用四类技术应对新瓶颈" width="1200" height="600">
   <figcaption>每一代优化都在追逐最慢的那一环；硬件升级会让旧瓶颈消失，也会暴露新瓶颈。</figcaption>
 </figure>
 

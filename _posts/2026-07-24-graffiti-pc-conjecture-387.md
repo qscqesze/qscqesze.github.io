@@ -55,7 +55,7 @@ Graffiti 是一种早期的计算机辅助数学猜想生成程序，由休斯�
 4. 过滤平凡、重复或已被其他关系蕴含的式子，把留下来的候选命题交给数学家。
 
 <figure>
-  <img src="/images/graffiti-pc-387/graffiti-pipeline.png" alt="Graffiti 从图数据库、图不变量和候选不等式到人工证明或反例的流程" loading="eager">
+  <img src="/images/graffiti-pc-387/graffiti-pipeline.png" alt="Graffiti 从图数据库、图不变量和候选不等式到人工证明或反例的流程" loading="eager" width="1600" height="900">
   <figcaption>图 1｜Graffiti 是猜想生成器，不是证明器。有限数据库中的“全部成立”，还需要转化为对所有图的证明，或者被数据库外的反例推翻。</figcaption>
 </figure>
 
@@ -88,7 +88,7 @@ $$
 普通控制集只要求 $D$ 外的每个顶点至少连接一个选中顶点；2-控制把这个要求提高到两个。它可以理解为带冗余的服务点配置：一个服务点失效时，外部顶点仍可能得到另一个服务点支持。
 
 <figure>
-  <img src="/images/graffiti-pc-387/2-domination-example.png" alt="六边形图 C6 中由三个交替顶点组成的最小 2-控制集">
+  <img src="/images/graffiti-pc-387/2-domination-example.png" alt="六边形图 C6 中由三个交替顶点组成的最小 2-控制集" width="1600" height="900">
   <figcaption>图 2｜在六边形 $C_6$ 中，三个紫色顶点组成最小 2-控制集。每个白色顶点的两个邻点都在集合 $D$ 中，所以 $\gamma_2(C_6)=3$。</figcaption>
 </figure>
 

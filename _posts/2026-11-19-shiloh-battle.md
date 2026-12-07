@@ -23,11 +23,11 @@ translate: false
 
 ## 一、三月：我要到科林斯去，却必须先等另一支军队
 
-![尤利西斯·格兰特历史肖像](/assets/images/shiloh/grant.jpg)
+![尤利西斯·格兰特历史肖像](/assets/images/shiloh/grant.jpg){: width="350" height="396"}
 
 图注：尤利西斯·格兰特历史肖像。国家公园手册标注原藏美国国家档案馆。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10c.htm)
 
-![希洛战役之前的西部战局示意图](/assets/images/shiloh/western-campaign.jpg)
+![希洛战役之前的西部战局示意图](/assets/images/shiloh/western-campaign.jpg){: width="350" height="550"}
 
 图注：希洛战役之前的西部战局示意图。1955年国家公园手册所载历史地图，用于说明河道与铁路位置。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10b.htm)
 
@@ -49,7 +49,7 @@ translate: false
 
 ## 二、河岸与林地：我的营地为什么既有屏障，也有缺口
 
-![谢尔曼在战后不久绘制的希洛战场图，图中田纳西河位于下方](/assets/images/shiloh/field-map.jpg)
+![谢尔曼在战后不久绘制的希洛战场图，图中田纳西河位于下方](/assets/images/shiloh/field-map.jpg){: width="450" height="366"}
 
 图注：谢尔曼在战后不久绘制的希洛战场图，图中田纳西河位于下方。原图未见明确比例尺，本文不据此测量距离；道路、溪流与驻营关系用于辅助阅读。来源：国家公园手册。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10b.htm)
 
@@ -71,7 +71,7 @@ translate: false
 
 ## 三、四月六日上午：炮声把我从萨凡纳带到前线
 
-![萨凡纳的切里宅邸，格兰特司令部所在地](/assets/images/shiloh/cherry-mansion.jpg)
+![萨凡纳的切里宅邸，格兰特司令部所在地](/assets/images/shiloh/cherry-mansion.jpg){: width="450" height="332"}
 
 图注：萨凡纳的切里宅邸，格兰特司令部所在地。战后建筑照片，来源：国家公园手册。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10b.htm)
 
@@ -93,7 +93,7 @@ translate: false
 
 ## 四、教堂到营区后沿：谢尔曼与麦克勒南把后退变成连续抵抗
 
-![表现邦联攻击普伦蒂斯营区的历史插画，原载《内战战役与领袖》](/assets/images/shiloh/camp-assault.jpg)
+![表现邦联攻击普伦蒂斯营区的历史插画，原载《内战战役与领袖》](/assets/images/shiloh/camp-assault.jpg){: width="450" height="289"}
 
 图注：表现邦联攻击普伦蒂斯营区的历史插画，原载《内战战役与领袖》。属于事后绘制的战斗表现。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10c.htm)
 
@@ -117,7 +117,7 @@ translate: false
 
 ## 五、中央与左翼：保持联系比守住一个地名更困难
 
-![邓肯田地的战后地形照片，便于理解开阔地与林缘之间的关系](/assets/images/shiloh/duncan-field.jpg)
+![邓肯田地的战后地形照片，便于理解开阔地与林缘之间的关系](/assets/images/shiloh/duncan-field.jpg){: width="450" height="296"}
 
 图注：邓肯田地的战后地形照片，便于理解开阔地与林缘之间的关系。来源：国家公园手册。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10f.htm)
 
@@ -145,7 +145,7 @@ translate: false
 
 ## 六、没有到来的第三师，以及正在渡河的援军
 
-![唐·卡洛斯·比尔历史肖像](/assets/images/shiloh/buell.jpg)
+![唐·卡洛斯·比尔历史肖像](/assets/images/shiloh/buell.jpg){: width="350" height="434"}
 
 图注：唐·卡洛斯·比尔历史肖像。国家公园手册标注原藏美国国家档案馆。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10c.htm)
 
@@ -167,7 +167,7 @@ translate: false
 
 ## 七、最后的防线：把河岸变成继续作战的支点
 
-![格兰特最后防线遗址及陈列火炮的战后照片](/assets/images/shiloh/last-line.jpg)
+![格兰特最后防线遗址及陈列火炮的战后照片](/assets/images/shiloh/last-line.jpg){: width="450" height="312"}
 
 图注：格兰特最后防线遗址及陈列火炮的战后照片。来源：国家公园手册。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10f.htm)
 
@@ -189,7 +189,7 @@ translate: false
 
 ## 八、四月七日清晨：两翼的新兵力把战线重新推向南方
 
-![联邦援军抵达的历史插画](/assets/images/shiloh/reinforcements.jpg)
+![联邦援军抵达的历史插画](/assets/images/shiloh/reinforcements.jpg){: width="450" height="322"}
 
 图注：联邦援军抵达的历史插画。来源：国家公园手册，作为战后图像叙事阅读。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10d.htm)
 
@@ -219,7 +219,7 @@ translate: false
 
 ## 九、七日下午至八日：夺回营地之后，追击为什么停下
 
-![表现战地帐篷医院的历史插画，不是救护现场照片](/assets/images/shiloh/field-hospital.jpg)
+![表现战地帐篷医院的历史插画，不是救护现场照片](/assets/images/shiloh/field-hospital.jpg){: width="450" height="312"}
 
 图注：表现战地帐篷医院的历史插画，不是救护现场照片。来源：国家公园手册；不据此断定希洛是帐篷医院的最早使用地。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10d.htm)
 
@@ -263,7 +263,7 @@ translate: false
 
 ## 十、约翰斯顿抢到的机会，怎样在进攻队形里消耗
 
-![表现战前一夜邦联军议的历史插画，并非现场照片](/assets/images/shiloh/confederate-commanders.jpg)
+![表现战前一夜邦联军议的历史插画，并非现场照片](/assets/images/shiloh/confederate-commanders.jpg){: width="450" height="313"}
 
 图注：表现战前一夜邦联军议的历史插画，并非现场照片。手册依次标注博勒加德、波尔克（坐者）、布雷金里奇、约翰斯顿、布拉格及吉尔默；哈迪未在图中。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10b.htm)
 
@@ -283,7 +283,7 @@ translate: false
 
 ## 十一、五个决策关口：当时究竟还有哪些选择
 
-![离开匹兹堡登陆场的游览船](/assets/images/shiloh/landing.jpg)
+![离开匹兹堡登陆场的游览船](/assets/images/shiloh/landing.jpg){: width="450" height="256"}
 
 图注：离开匹兹堡登陆场的游览船。战后照片，用于展示登陆场与河岸关系。来源：国家公园手册。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10f.htm)
 
@@ -305,7 +305,7 @@ translate: false
 
 ## 十二、把兵力表还原成能在某处作战的人
 
-![新奥尔良华盛顿炮兵部队士兵，手册说明照片摄于希洛战役前](/assets/images/shiloh/artillerymen.jpg)
+![新奥尔良华盛顿炮兵部队士兵，手册说明照片摄于希洛战役前](/assets/images/shiloh/artillerymen.jpg){: width="400" height="341"}
 
 图注：新奥尔良华盛顿炮兵部队士兵，手册说明照片摄于希洛战役前。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10d.htm)
 
@@ -338,7 +338,7 @@ translate: false
 
 ## 十三、两万余人的损失，为什么不能拆成两张胜负账
 
-![邦联阵亡者集体墓地的战后照片](/assets/images/shiloh/burial-trench.jpg)
+![邦联阵亡者集体墓地的战后照片](/assets/images/shiloh/burial-trench.jpg){: width="450" height="295"}
 
 图注：邦联阵亡者集体墓地的战后照片。来源：国家公园手册。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10f.htm)
 
@@ -366,7 +366,7 @@ translate: false
 
 ## 十四、战场记忆如何改变解释：黄蜂窝、名将与两支援军
 
-![战场木屋的战后照片](/assets/images/shiloh/war-cabin.jpg)
+![战场木屋的战后照片](/assets/images/shiloh/war-cabin.jpg){: width="450" height="315"}
 
 图注：战场木屋的战后照片。手册说明该屋战后曾迁址，现有位置不能直接用作1862年的部队坐标。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10f.htm)
 
@@ -390,7 +390,7 @@ translate: false
 
 ## 十五、从希洛到科林斯：胜利改变了什么，又留下什么
 
-![希洛国家公墓的战后照片](/assets/images/shiloh/cemetery.jpg)
+![希洛国家公墓的战后照片](/assets/images/shiloh/cemetery.jpg){: width="450" height="315"}
 
 图注：希洛国家公墓的战后照片。来源：国家公园手册。 [图像出处](https://npshistory.com/handbooks/historical/10/hh10e.htm)
 

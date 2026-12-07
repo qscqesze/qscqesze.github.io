@@ -17,7 +17,7 @@ header:
 > **证据范围与风险声明：**本文讨论股票横截面中的规模效应及其在中国 A 股的量化实现，学术与制度资料检索截至 **2026 年 7 月 17 日**，指数事实表数据截至 **2026 年 6 月 30 日**。文中的公式、状态框架与组合参数用于解释研究方法，不构成收益承诺、证券推荐或任何形式的投资建议。
 
 <figure>
-  <img src="/images/small-cap-quant/return-mechanism.png" alt="小市值收益由风险补偿、行为错价、市场微观结构和A股制度共同形成，并需要扣除交易摩擦" loading="eager">
+  <img src="/images/small-cap-quant/return-mechanism.png" alt="小市值收益由风险补偿、行为错价、市场微观结构和A股制度共同形成，并需要扣除交易摩擦" loading="eager" width="1600" height="900">
   <figcaption>图 1｜小市值收益的来源、污染与净化。小市值不是收益的单一原因，而是多类风险和制度变量的代理。</figcaption>
 </figure>
 
@@ -180,7 +180,7 @@ Liu、Stambaugh 与 Yuan 发现，严格 IPO 约束让极小市值上市公司�
 ## 四、怎样构造一条像样的小市值策略
 
 <figure>
-  <img src="/images/small-cap-quant/research-pipeline.png" alt="从样本空间、信号、风险、优化、执行到归因的小市值量化研究流水线" loading="lazy">
+  <img src="/images/small-cap-quant/research-pipeline.png" alt="从样本空间、信号、风险、优化、执行到归因的小市值量化研究流水线" loading="lazy" width="1700" height="720">
   <figcaption>图 2｜一条可审计的小市值量化流水线。因子公式只是其中一环。</figcaption>
 </figure>
 
@@ -271,7 +271,7 @@ $$
 > 表中数据截至 2026 年 6 月 30 日，收益为价格指数口径；中证 2000 事实表未列示 PE、PB。[^15][^16][^17][^18]
 
 <figure>
-  <img src="/images/small-cap-quant/index-snapshot-2026.png" alt="沪深300、中证500、中证1000和中证2000的平均总市值、年化波动率与滚动市盈率对比" loading="lazy">
+  <img src="/images/small-cap-quant/index-snapshot-2026.png" alt="沪深300、中证500、中证1000和中证2000的平均总市值、年化波动率与滚动市盈率对比" loading="lazy" width="1700" height="1050">
   <figcaption>图 3｜规模越小，并不等于估值越低或风险越小。中证 1000 的滚动 PE 高于沪深 300；小盘波动率总体更高，但不是严格单调。</figcaption>
 </figure>
 
@@ -292,7 +292,7 @@ $$
 中国股票市场不仅是短期交易场所。Carpenter、Lu 与 Whitelaw 的研究强调，它也承担了资本配置和服务实体经济的功能；因此，规模行情最终仍会受到融资约束、产业盈利和上市公司质量的共同检验。[^11]
 
 <figure>
-  <img src="/images/small-cap-quant/index-returns-2022-2026h1.png" alt="2022年至2026年上半年沪深300、中证500、中证1000和中证2000年度收益率柱状图" loading="lazy">
+  <img src="/images/small-cap-quant/index-returns-2022-2026h1.png" alt="2022年至2026年上半年沪深300、中证500、中证1000和中证2000年度收益率柱状图" loading="lazy" width="1700" height="1000">
   <figcaption>图 4｜A 股规模指数年度收益并不单调。2026H1 指截至 2026 年 6 月 30 日的年初至今收益。</figcaption>
 </figure>
 
@@ -379,7 +379,7 @@ $$
 ## 九、什么时候涨、什么时候跌：用状态，不用日历
 
 <figure>
-  <img src="/images/small-cap-quant/regime-matrix.png" alt="以市场流动性和市场宽度构造的小盘相对收益四象限状态矩阵" loading="lazy">
+  <img src="/images/small-cap-quant/regime-matrix.png" alt="以市场流动性和市场宽度构造的小盘相对收益四象限状态矩阵" loading="lazy" width="1600" height="980">
   <figcaption>图 5｜小盘相对收益的流动性—市场宽度框架。这是机制图，不是历史回测。</figcaption>
 </figure>
 

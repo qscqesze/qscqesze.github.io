@@ -109,7 +109,7 @@ William King 在 1863 年提出相关命名，通常采用的分类学命名年�
 2014 年，Arsuaga 等人公布对骨坑 17 个头骨的分析，将其置于约 43 万年前的年代框架。面部、牙齿和咀嚼相关结构表现出尼安德特人的亲缘特征，而颅脑等其他结构没有简单同步变化。这一组合支持**镶嵌式演化**：不同解剖模块以不同速度发生变化，不能要求一种新形态的所有特征同时登场。[^sima2014]
 
 <figure class="technical-figure">
-  <img src="/images/neanderthals/02-sima-skull-5.jpg" alt="阿塔普埃尔卡骨坑五号头骨Miguelón的博物馆展示照片，可见面部、颅顶及修复接合线" loading="lazy">
+  <img src="/images/neanderthals/02-sima-skull-5.jpg" alt="阿塔普埃尔卡骨坑五号头骨Miguelón的博物馆展示照片，可见面部、颅顶及修复接合线" loading="lazy" width="1920" height="1756">
   <figcaption>图 2｜骨坑五号头骨，昵称 Miguelón，摄于布尔戈斯人类演化博物馆。图像用于观察保存与拼接后的颅面形态；约 43 万年的年代来自遗址研究，并不是照片本身给出的信息。摄影：UtaUtaNapishtim；<a href="https://commons.wikimedia.org/wiki/File:Skull5_complete_3quarters_Sima_de_los_Huesos.jpg">原图与说明</a>；<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。采用来源提供的缩略图，未改动内容。</figcaption>
 </figure>
 
@@ -156,7 +156,7 @@ William King 在 1863 年提出相关命名，通常采用的分类学命名年�
 石器研究应关注原料选择、制坯、修整和使用的完整操作过程。预制石核技术要求在打下目标石片之前组织石核的形态和剥片面；但技术有自身的地区与时段变异，也可以被不同人群使用。莫斯特文化是考古学的技术分类，尤其在西亚，不能一看到莫斯特石器便直接宣布制造者的生物学身份。
 
 <figure class="technical-figure">
-  <img src="/images/neanderthals/03-chagyrskaya-biface.jpg" alt="恰吉尔斯卡娅洞穴出土的一件两面加工石器原件，摄于法国国家史前博物馆展览" loading="lazy">
+  <img src="/images/neanderthals/03-chagyrskaya-biface.jpg" alt="恰吉尔斯卡娅洞穴出土的一件两面加工石器原件，摄于法国国家史前博物馆展览" loading="lazy" width="1920" height="1440">
   <figcaption>图 3｜恰吉尔斯卡娅洞穴出土的两面加工石器原件，2017 年摄于法国国家史前博物馆“第三种人”特展。图中器物不是本文重制的实验样品；其归属来自出土记录，不能只凭照片把相似石器都归给同一人群。摄影：Thilo Parg；<a href="https://commons.wikimedia.org/wiki/File:Chagyrskaya_Cave_biface.jpg">原图与说明</a>；<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。采用来源缩略图，未改动内容。</figcaption>
 </figure>
 
@@ -169,7 +169,7 @@ William King 在 1863 年提出相关命名，通常采用的分类学命名年�
 沙尼达一号个体的伤病及长期存活，被用于讨论社会支持。他的身体状况表明生活可能受到显著限制，但伤残程度、仍能完成的活动，以及他人提供帮助的方式，需要分别评估。“很可能得到照护”有古病理与生存情境依据；“拥有某种完整福利制度”则超过了证据范围。[^care]
 
 <figure class="technical-figure">
-  <img src="/images/neanderthals/04-shanidar-cave.jpg" alt="伊拉克库尔德地区沙尼达洞穴的现场照片" loading="lazy">
+  <img src="/images/neanderthals/04-shanidar-cave.jpg" alt="伊拉克库尔德地区沙尼达洞穴的现场照片" loading="lazy" width="1920" height="1275">
   <figcaption>图 4｜沙尼达洞穴，2014 年现场照片。洞穴中保存的人类遗骸、沉积和植物微体遗存，分别进入照护、埋葬及环境研究；这些证据需要关联，但不能互相代替。摄影：Osama Shukir Muhammed Amin FRCP(Glasg)；<a href="https://commons.wikimedia.org/wiki/File:1._Shanidar_cave,_a_paleolithic_cave_in_Bradost_Mountain,_Erbil_Governorate,_Iraqi_Kurdistan._April_4,_2014.jpg">原图与说明</a>；<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。采用来源缩略图，未改动内容。</figcaption>
 </figure>
 
@@ -184,7 +184,7 @@ William King 在 1863 年提出相关命名，通常采用的分类学命名年�
 拉罗什科塔尔洞穴的研究则综合封洞沉积测年、痕迹分析与实验比较，把部分壁面刻划归于尼安德特人。这里的关键年代约束来自洞穴何时被封闭，而不是对某条刻痕直接测得一个创作年份。原文给出的封闭年代估计为约 **57 ± 3 ka**，应连同其区间和推理关系理解。[^engravings]
 
 <figure class="technical-figure">
-  <img src="/images/neanderthals/05-la-roche-cotard-linear-panel.png" alt="拉罗什科塔尔洞穴线性刻划壁面的原论文图版，包括照片和标出人类及动物痕迹的描图" loading="lazy">
+  <img src="/images/neanderthals/05-la-roche-cotard-linear-panel.png" alt="拉罗什科塔尔洞穴线性刻划壁面的原论文图版，包括照片和标出人类及动物痕迹的描图" loading="lazy" width="1756" height="2100">
   <figcaption>图 5｜拉罗什科塔尔“线性面板”，转载自 Marquet 等（2023）图 10。图版包含壁面记录与研究者描图，黑线标示指划边界，蓝色标示动物痕迹；描图是解释层，不应与裸眼可见的原始痕迹混同。图版：Marquet 等；测绘描图：J. Esquerre、H. Lombard；<a href="https://doi.org/10.1371/journal.pone.0286568.g010">原图及图注</a>；<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。完整转载，未改动内容。</figcaption>
 </figure>
 
@@ -247,7 +247,7 @@ Higham 等人的研究处理了从俄罗斯到西班牙的 40 个关键遗址，
 直布罗陀戈勒姆洞穴的晚存续主张，曾对“南方避难所”叙事产生很大影响。2006 年研究提出的很晚年代，建立在与莫斯特文化层关联的测年材料之上，而不是一具被直接测定到该年代的尼安德特人骨架。后续南伊比利亚年代学研究对若干晚期证据提出质疑。它们说明该地区需要重新审查，却也不能把未被重测的每个样品都宣布为错误。[^gorham2006][^wood2013]
 
 <figure class="technical-figure">
-  <img src="/images/neanderthals/08-gorham-caves.jpg" alt="从地中海方向拍摄的直布罗陀戈勒姆洞穴群" loading="lazy">
+  <img src="/images/neanderthals/08-gorham-caves.jpg" alt="从地中海方向拍摄的直布罗陀戈勒姆洞穴群" loading="lazy" width="1920" height="1434">
   <figcaption>图 6｜直布罗陀戈勒姆洞穴群的现代海岸景观。它是晚期存续争论的重要地点，但今天的海岸线与景观不能直接当作四万年前的环境复原。摄影署名：Visit Gibraltar；<a href="https://commons.wikimedia.org/wiki/File:Gorham%27s_Cave_Complex.jpg">原图与说明</a>；<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>。采用来源缩略图，未改动内容。</figcaption>
 </figure>
 
@@ -295,7 +295,7 @@ Degioanni 等人的模型显示，在所采用的年龄结构与人口参数下�
 2022 年，Skov 等人分析阿尔泰两处洞穴的 13 名尼安德特人，识别出一对父女与另一对二级亲属。恰吉尔斯卡娅样本中的较多纯合片段支持小型社区；Y 染色体与线粒体多样性的差异，在模型中较适合由女性跨社区迁移解释。论文强调其位于已知分布区的东部边缘。[^skov2022]
 
 <figure class="technical-figure">
-  <img src="/images/neanderthals/06-chagyrskaya-cave.jpg" alt="俄罗斯阿尔泰地区恰吉尔斯卡娅洞穴及其周围山地环境" loading="lazy">
+  <img src="/images/neanderthals/06-chagyrskaya-cave.jpg" alt="俄罗斯阿尔泰地区恰吉尔斯卡娅洞穴及其周围山地环境" loading="lazy" width="1920" height="1282">
   <figcaption>图 7｜阿尔泰恰吉尔斯卡娅洞穴，2017 年现场照片。洞穴是一个高信息量的取样点，却不是整个欧亚大陆的随机样本；周边地形有助于提出迁徙问题，不能单凭照片判定当时的社会隔离程度。摄影署名：Tbviola；<a href="https://commons.wikimedia.org/wiki/File:Chagyrskaya_cave_Altai_Russia.jpg">原图与说明</a>；<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。采用来源缩略图，未改动内容。</figcaption>
 </figure>
 
@@ -316,7 +316,7 @@ Degioanni 等人的模型显示，在所采用的年龄结构与人口参数下�
 把这些研究并置，得到的应是更细致的人口地理，而不是“科学家先证明近亲繁殖灭绝，后来又证明完全无关”的摇摆故事。新的样本改变了可外推的范围，也使某些过强命题不再成立。独立人群的消失仍然需要解释，但理由不能建立在已被区域证据削弱的普遍化之上。
 
 <figure class="technical-figure">
-  <img src="/images/neanderthals/07-chagyrskaya-mandible.jpg" alt="恰吉尔斯卡娅六号右下颌残片原件，保留犬齿、前磨牙与臼齿" loading="lazy">
+  <img src="/images/neanderthals/07-chagyrskaya-mandible.jpg" alt="恰吉尔斯卡娅六号右下颌残片原件，保留犬齿、前磨牙与臼齿" loading="lazy" width="1920" height="1440">
   <figcaption>图 8｜恰吉尔斯卡娅六号右下颌残片原件，2011 年出土，2017 年摄于法国国家史前博物馆特展。标本号、层位和收藏记录使照片能回到具体材料；本文不将该展示照片指定为上文父女中的任何一人。摄影：Thilo Parg；<a href="https://commons.wikimedia.org/wiki/File:Chagyrskaya_Cave_Neanderthal_mandible_fragment.jpg">原图与说明</a>；<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>。采用来源缩略图，未改动内容。</figcaption>
 </figure>
 

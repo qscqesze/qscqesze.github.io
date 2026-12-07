@@ -26,7 +26,7 @@ header:
 > **范围、图片与伦理声明：**本文所称“总体战”不是说战争真的无差别地动员了每一个人，也不是说军民界线在法律上完全消失，而是指国家试图把人口、资本、工业、交通、食物、知识与情感持续导向战争目标的历史过程。文章以 1914—1918 年和 1937/1939—1945 年为主，必要时延伸到战后占领与复员。文中 40 张图全部是同时代照片、官方宣传品、票证或档案实物，**不含 AI 生成图与影视剧照**；宣传部门拍摄的画面本身带有选择、摆布和审查，图注会说明它能证明什么、不能证明什么。涉及饥饿、隔都、流离失所与未成年人强迫劳动的图像，仅为历史分析使用。资料与链接核查截至 **2026 年 8 月 25 日**。[^scope]
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/01-us-aircraft-factory-1942.jpg" alt="1942年美国加利福尼亚州长滩道格拉斯飞机厂内排列的A-20轰炸机机鼻与女工" loading="eager">
+  <img src="/images/wartime-mobilization/01-us-aircraft-factory-1942.jpg" alt="1942年美国加利福尼亚州长滩道格拉斯飞机厂内排列的A-20轰炸机机鼻与女工" loading="eager" width="1600" height="1244">
   <figcaption>图 1｜1942 年 10 月，道格拉斯飞机公司长滩厂的女工在成排 A-20 攻击机机鼻之间工作。照片由美国战争信息办公室摄影师 Alfred T. Palmer 拍摄，灯光、色彩和标题都服务于“生产即作战”的国家叙事；它既是工业动员的记录，也是动员如何被视觉化的记录。来源：美国国家档案馆；<a href="https://commons.wikimedia.org/wiki/File:Stars_over_Berlin_and_Tokyo_will_soon_replace_these_factory_lights_reflected_in_the_noses_of_planes_at_Douglas_Aircraft%27s_Long_Beach,_Calif.,_plant_HD-SN-99-02461.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -94,12 +94,12 @@ header:
 1914 年英国先依赖志愿兵。地方招募、雇主压力、同伴群体和女性劝说共同运作；当伤亡与兵力需求超出志愿体系，1916 年《兵役法》才确立本土男性征兵。法国、德国、俄国早有普遍兵役框架，但“普遍”始终包含体检淘汰、家庭赡养、关键职业和地区执行差异。第二次世界大战时，英国的 Schedule of Reserved Occupations、美国选择性兵役、苏联军事委员会和德国职业豁免都在解决同一难题：把每一个技术工人都征走，军队会得到人却失去武器；豁免太多，前线又缺替补。[^conscription]
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/02-kitchener-recruitment-poster.jpg" alt="第一次世界大战英国陆军征募海报，基钦纳勋爵指向观者" loading="lazy">
+  <img src="/images/wartime-mobilization/02-kitchener-recruitment-poster.jpg" alt="第一次世界大战英国陆军征募海报，基钦纳勋爵指向观者" loading="lazy" width="1078" height="1600">
   <figcaption>图 2｜Alfred Leete 设计的基钦纳征募图像，1914 年。它常被后世当作英国招募宣传的总象征，但实际印量与传播方式长期被夸大；更重要的是，志愿并不等于没有强制，家庭、同事、地方舆论和“白羽毛”羞辱能把法律外压力施加给个人。来源：<a href="https://commons.wikimedia.org/wiki/File:Kitchener-leete.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/03-women-of-britain-say-go.jpg" alt="第一次世界大战英国征募海报，窗内妇女儿童看着士兵出征" loading="lazy">
+  <img src="/images/wartime-mobilization/03-women-of-britain-say-go.jpg" alt="第一次世界大战英国征募海报，窗内妇女儿童看着士兵出征" loading="lazy" width="1069" height="1600">
   <figcaption>图 3｜E. J. Kealey 的《英国妇女说：去！》，1915 年。画面把男性服役写成保护家庭的性别义务，也把女性塑造成劝说者和道德裁判者；现实中妇女同时承担收入损失、军属照护、丧亲和新增劳动。来源：<a href="https://commons.wikimedia.org/wiki/File:7_Collection_Eybl_Great_Britain_-_E._Kealey_-_Women_of_Britain_say_%E2%80%93_GO.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -126,12 +126,12 @@ header:
 把民用厂改成兵工厂并非换一张订单。武器需要可互换零件、精密量具、冶金标准、质量检验、稳定电力、包装与铁路调度。新工人上岗前须把高度依赖老师傅经验的工序拆成可以培训、计时和检查的动作。第一次世界大战的“炮弹危机”推动英国 1915 年成立军需部，扩大国家对原料、工厂、工资争议和生产进度的协调；德国则把战争原料部、兴登堡计划和辅助役法串联起来，试图用军方权威重新分配金属与劳力，却受到煤炭、铁路、食品和组织冲突限制。[^industryww1]
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/04-british-wwi-arms-production.jpg" alt="第一次世界大战期间英国兵工厂中的大批女工和炮弹" loading="lazy">
+  <img src="/images/wartime-mobilization/04-british-wwi-arms-production.jpg" alt="第一次世界大战期间英国兵工厂中的大批女工和炮弹" loading="lazy" width="1192" height="1600">
   <figcaption>图 4｜英国第一次世界大战军火生产，女工在成排炮弹旁作业。炮弹是典型“可计数”成果，容易进入宣传；画面之外还有化学中毒、爆炸风险、宿舍、交通、托儿与工资等级。来源：英国帝国战争博物馆 Q 30151；<a href="https://commons.wikimedia.org/wiki/File:Arms_Production_in_Britain_in_the_First_World_War_Q30151.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/05-british-wwi-shipbuilding.jpg" alt="第一次世界大战期间英国造船厂中正在建造的军舰和工人" loading="lazy">
+  <img src="/images/wartime-mobilization/05-british-wwi-shipbuilding.jpg" alt="第一次世界大战期间英国造船厂中正在建造的军舰和工人" loading="lazy" width="1600" height="1181">
   <figcaption>图 5｜一战英国造船。动员的瓶颈不是某一种武器，而是钢材、铆钉、船台、发动机、熟练工、煤和港口共同形成的系统；商船损失还会反过来削弱粮食与原料进口。来源：英国帝国战争博物馆 Q 20078；<a href="https://commons.wikimedia.org/wiki/File:Shipbuilding_during_the_First_World_War_Q20078.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -176,17 +176,17 @@ header:
 1916—1917 年所谓“芜菁之冬”不应理解为全体德国人同时只吃一种菜，而应理解为土豆歉收、谷物短缺、燃料和运输危机叠加后，低收入城市家庭被迫用原作饲料的芜菁填充热量。营养下降增加结核病和感染的致死风险，也削弱工人出勤与生产效率。于是形成恶性循环：缺煤使铁路和住宅更冷，运输延误使食物腐烂，饥饿使矿工产能下降，煤炭短缺又进一步拖慢运输。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/06-petrograd-bread-allowance.jpg" alt="第一次世界大战期间彼得格勒妇女围看并讨论面包配给告示" loading="lazy">
+  <img src="/images/wartime-mobilization/06-petrograd-bread-allowance.jpg" alt="第一次世界大战期间彼得格勒妇女围看并讨论面包配给告示" loading="lazy" width="1600" height="916">
   <figcaption>图 6｜彼得格勒妇女讨论面包定量，约 1917 年。排队和配给既是家庭劳动，也是政治沟通场所；1917 年二月革命的街头动员与妇女争取面包、反对战争密切相连。来源：美国国会图书馆 George Grantham Bain Collection；<a href="https://commons.wikimedia.org/wiki/File:Petrograd._Women_discussing_the_bread_allowance_LCCN2011647887_(cropped).jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/07-prostejov-butter-queue-1916.jpg" alt="1916年奥匈帝国普罗斯捷约夫居民排队购买黄油" loading="lazy">
+  <img src="/images/wartime-mobilization/07-prostejov-butter-queue-1916.jpg" alt="1916年奥匈帝国普罗斯捷约夫居民排队购买黄油" loading="lazy" width="1600" height="1075">
   <figcaption>图 7｜1916 年，奥匈帝国摩拉维亚普罗斯捷约夫的黄油队伍。哈布斯堡帝国拥有农业区，却因匈牙利与奥地利两半权限、军需、运输和地区利益冲突而难以把粮食稳定送到城市；“有产区”不等于“有统一市场”。来源：<a href="https://commons.wikimedia.org/wiki/File:Prostejov_1916-fronta_na_maslo.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/08-bavaria-bread-ration-card.jpg" alt="第一次世界大战德国巴伐利亚面包配给券实物" loading="lazy">
+  <img src="/images/wartime-mobilization/08-bavaria-bread-ration-card.jpg" alt="第一次世界大战德国巴伐利亚面包配给券实物" loading="lazy" width="1339" height="1600">
   <figcaption>图 8｜德国巴伐利亚面包票。票面把抽象短缺切成日期、重量和地区有效性，但真正的历史问题是票能否兑换、谁有时间排队、谁能从乡村取得额外食物。来源：<a href="https://commons.wikimedia.org/wiki/File:Brotmarke_Bayern.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -197,19 +197,19 @@ header:
 英国高度依赖进口，德国潜艇战使海运吨位和港口周转成为生存问题。政府从 1940 年起逐步配给黄油、糖、培根等食品，后来扩展到肉、奶酪、衣物和燃料；面包和土豆等主食在大部分战争时期并未按同样方式定量。制度把数量配给同价格管制、营养科学、学校牛奶与餐食、工厂食堂、孕产妇和儿童补充结合，再通过“为胜利而挖”扩大蔬菜生产。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/13-british-ration-books.jpg" alt="第二次世界大战英国平民食品配给簿与衣物券" loading="lazy">
+  <img src="/images/wartime-mobilization/13-british-ration-books.jpg" alt="第二次世界大战英国平民食品配给簿与衣物券" loading="lazy" width="1187" height="1600">
   <figcaption>图 9｜英国二战食品配给簿与衣物券。票证是一种国家—零售商—家庭之间的微型合同：政府不能承诺无限供给，却承诺在短缺中给登记人口一份规则化权利。来源：英国帝国战争博物馆 D 11310；<a href="https://commons.wikimedia.org/wiki/File:A_ration_book_and_clothing_coupon_book_as_issued_to_British_civilians_during_the_Second_World_War._D11310.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 相对公平的基本配给具有双重效果。一方面，它使低收入者在牛奶、维生素和基本热量上有时比战前更稳定，缩小部分营养差异；另一方面，家庭主妇必须投入大量时间计算点数、排队、改菜谱和寻找替代品。国家宣传把这种管理描述为女性的爱国本领，容易遮蔽其无偿劳动。英国仍有黑市、偏僻地区供给不均、餐馆不受个人配给点数完全约束等不平等，但多数人若相信富人也受到可见限制，便更愿意把短缺解释为共同处境而非单方面掠夺。[^britishration]
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/14-wartime-housewife-london-1941.jpg" alt="1941年伦敦战时家庭主妇在厨房准备食物" loading="lazy">
+  <img src="/images/wartime-mobilization/14-wartime-housewife-london-1941.jpg" alt="1941年伦敦战时家庭主妇在厨房准备食物" loading="lazy" width="1054" height="1600">
   <figcaption>图 10｜1941 年伦敦“一名战时家庭主妇的一天”摄影系列。新闻部把节俭、清洁和有条理的厨房作为可复制的国民规范；照片没有呈现的是购物时间、燃料不足、收入差异和照护负担。来源：英国帝国战争博物馆 D 2373；<a href="https://commons.wikimedia.org/wiki/File:A_Day_in_the_Life_of_a_Wartime_Housewife-_Everyday_Life_in_London,_England,_1941_D2373.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/15-dig-for-victory-allotments.jpg" alt="1942年伦敦肯辛顿花园被改成胜利菜园" loading="lazy">
+  <img src="/images/wartime-mobilization/15-dig-for-victory-allotments.jpg" alt="1942年伦敦肯辛顿花园被改成胜利菜园" loading="lazy" width="1531" height="1600">
   <figcaption>图 11｜1942 年肯辛顿花园的“为胜利而挖”菜地。城市园艺不能替代谷物和肉类进口，却能提供蔬菜、减少运输与包装压力，并把休闲空间变成动员景观。来源：英国帝国战争博物馆 D 8336；<a href="https://commons.wikimedia.org/wiki/File:Allotments_in_Kensington_Gardens,_London,_all_part_of_the_%27Dig_for_Victory%27_scheme_in_1942._D8336.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -218,7 +218,7 @@ header:
 日本战时配给依赖市町村、零售网络和邻组（隣組）等基层组织。邻组既可分发物资、组织防空和互助，也能监视言行、催缴储蓄、落实劳动与揭发“不合作”。1940 年代前半，朝鲜、台湾和占领区被纳入日本粮食与原料体系；随着海运损失、潜艇封锁、城市空袭和本土运输恶化，法定口粮的数量与质量下降，杂粮、薯类和替代食品增加。1945 年城市家庭的生存越来越依赖乡村亲属、以衣物换粮的“买出”、非法市场和单位食堂。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/29-japan-tonarigumi-rationing.jpg" alt="第二次世界大战日本邻组向居民分配配给品" loading="lazy">
+  <img src="/images/wartime-mobilization/29-japan-tonarigumi-rationing.jpg" alt="第二次世界大战日本邻组向居民分配配给品" loading="lazy" width="1416" height="1600">
   <figcaption>图 12｜日本邻组配给场景。邻里组织把物资分配、互助、消防、宣传和社会监视压缩到同一尺度；熟人网络能帮助弱者，也可能排斥外来者并强化服从。来源：日本战时档案照片；<a href="https://commons.wikimedia.org/wiki/File:Civilian_rationing_by_tonarigumi.JPG">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -233,12 +233,12 @@ header:
 工厂常以“工序稀释”吸收新手：把原由一名熟练男工完成的复杂任务拆分，配合夹具、量规和流水线，让短期培训者操作。管理层可能因此把女工工资定得更低，声称她们只做半熟练环节；工会既要求同工同酬，也担心战后廉价劳力永久压低行业标准。女性获得工资与公共能见度，却仍负责大部分做饭、排队、洗衣、育儿和照料伤病者，形成“双重班次”。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/12-british-women-shell-factory-1942.jpg" alt="1942年英国皇家兵工厂女工在生产炮弹" loading="lazy">
+  <img src="/images/wartime-mobilization/12-british-women-shell-factory-1942.jpg" alt="1942年英国皇家兵工厂女工在生产炮弹" loading="lazy" width="1600" height="1244">
   <figcaption>图 13｜1942 年英国炮弹工厂女工。二战英国后来对一定年龄段女性实行登记与劳动配置，这是主要交战国中较少见的女性劳动法定征用；但岗位、工资和晋升仍受性别分层。来源：英国帝国战争博物馆 D 8576；<a href="https://commons.wikimedia.org/wiki/File:Women%27s_War_Work-_Life_in_a_Shell_Factory,_England,_UK,_1942_D8576.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/40-wwii-british-factory-canteen.jpg" alt="1942年英国飞机工厂食堂内的工人" loading="lazy">
+  <img src="/images/wartime-mobilization/40-wwii-british-factory-canteen.jpg" alt="1942年英国飞机工厂食堂内的工人" loading="lazy" width="1600" height="1044">
   <figcaption>图 14｜1942 年英国飞机厂食堂。食堂不是福利边角，而是把有限食品转化为可持续工时的生产设施；若只计算机床和女工人数，便会遗漏战争经济赖以运转的“社会基础设施”。来源：英国帝国战争博物馆 D 11395；<a href="https://commons.wikimedia.org/wiki/File:Factory_Buffet-_Works_Canteen_at_a_British_Aircraft_Factory,_1942_D11395.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -249,14 +249,14 @@ header:
 美国女性在飞机、造船、弹药和政府部门就业显著增加，非裔女性也从家政和农业转入工资更高的工业岗位。劳力短缺加强工人的议价能力，联邦公平就业措施为反歧视提供有限工具；然而住房、交通、工厂等级、工会分会和托儿资源仍按种族与性别不平等分布。战时宣传常选年轻、白人、整洁且保持传统女性气质的工人，既鼓励进入工厂，又安抚公众：她们只是暂时替代男性，不会颠覆性别秩序。[^womenwar]
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/19-rosie-vultee-aircraft.jpg" alt="1943年美国伏尔提飞机厂使用手电钻工作的女工" loading="lazy">
+  <img src="/images/wartime-mobilization/19-rosie-vultee-aircraft.jpg" alt="1943年美国伏尔提飞机厂使用手电钻工作的女工" loading="lazy" width="1600" height="1278">
   <figcaption>图 15｜1943 年纳什维尔伏尔提飞机厂女工操作手电钻。真实劳动者远比后来单一的“罗茜”形象多样，包括已婚妇女、母亲、黑人、拉丁裔与迁入城市者。来源：美国国会图书馆 FSA/OWI Collection；<a href="https://commons.wikimedia.org/wiki/File:Rosie_the_Riveter_(Vultee).jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 美国经验还揭示一个重要悖论：能够大规模吸收女性和少数族裔劳动的国家，也能以国家安全名义剥夺另一些公民的自由与财产。日裔美国人强制迁移不是边缘插曲，而是动员国家分类权在种族化恐惧中的极端应用。许多家庭在数日或数周内处置农场、商店和住宅，只能携带有限行李；“家庭单位保持完整”一类官方措辞无法抵消强制拘禁本身。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/20-mochida-family-evacuation.jpg" alt="1942年莫奇达一家佩戴编号等待被强制迁移" loading="lazy">
+  <img src="/images/wartime-mobilization/20-mochida-family-evacuation.jpg" alt="1942年莫奇达一家佩戴编号等待被强制迁移" loading="lazy" width="1600" height="1270">
   <figcaption>图 16｜Dorothea Lange 拍摄的莫奇达一家，1942 年 5 月等待从加州海沃德被强制迁移，行李和衣服上可见家庭编号。照片由战争迁移管理局委托，却因与官方乐观叙事不合而长期较少公开。来源：美国国家档案馆 537505；<a href="https://commons.wikimedia.org/wiki/File:Photograph_of_Members_of_the_Mochida_Family_Awaiting_Evacuation_-_NARA_-_537505.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -265,7 +265,7 @@ header:
 苏联女性不仅进入工厂、集体农庄和医疗系统，也以防空、通信、狙击、航空等身份直接服役。德军占领区、工业东迁和男性征兵造成巨大劳力缺口，女性与青少年承担更重劳动，工时纪律严格，住房和食物却往往不足。战争确实证明女性可以操作被定义为男性的机器和武器；但国家赞美女英雄的同时，仍把日常照护和战后人口恢复主要定义为女性责任。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/21-moscow-airbomb-factory.jpg" alt="第二次世界大战莫斯科工厂内制造航空炸弹的苏联工人" loading="lazy">
+  <img src="/images/wartime-mobilization/21-moscow-airbomb-factory.jpg" alt="第二次世界大战莫斯科工厂内制造航空炸弹的苏联工人" loading="lazy" width="1600" height="1061">
   <figcaption>图 17｜莫斯科一家工厂生产航空炸弹。苏联军工动员的关键不只是劳动热情，还包括计划优先级、设备东迁、严厉纪律、军队订单和对消费的极端压缩。来源：RIA Novosti archive 611691；<a href="https://commons.wikimedia.org/wiki/File:RIAN_archive_611691_Manufacturing_airbombs_at_Moscow_plant.jpg">Wikimedia Commons</a>，CC BY-SA 3.0。</figcaption>
 </figure>
 
@@ -280,12 +280,12 @@ header:
 轰炸造成的损失远不止死亡数。房屋玻璃破碎、屋顶受损、供水中断、煤气泄漏、商店烧毁、学校停课，都会增加家庭劳动。一次没有直接伤亡的空袭，也可能让人连续几夜无法睡眠，第二天仍要进厂。儿童尿床、惊恐、沉默或过度兴奋，成人用酒精、幽默、宗教、例行家务和集体唱歌维持可控感。所谓“士气”不是固定民族性，而是住房、救援速度、可信信息和日常仪式共同产生的状态。[^calder]
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/17-london-underground-shelter.jpg" alt="1940年伦敦居民在地铁站台防空洞中过夜" loading="lazy">
+  <img src="/images/wartime-mobilization/17-london-underground-shelter.jpg" alt="1940年伦敦居民在地铁站台防空洞中过夜" loading="lazy" width="1070" height="1600">
   <figcaption>图 18｜1940 年伦敦地铁防空洞。政府最初担心深层地铁形成难以管理的长期避难聚落，公众使用压力迫使政策调整；床位、卫生、空气、噪声和传染病管理使地下空间变成临时城市。来源：英国帝国战争博物馆 D 1672；<a href="https://commons.wikimedia.org/wiki/File:The_London_Underground_As_Air_Raid_Shelter,_London,_England,_1940_D1672.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/18-mother-child-trench-shelter.jpg" alt="1940年11月伦敦母亲与孩子睡在壕沟式防空洞里" loading="lazy">
+  <img src="/images/wartime-mobilization/18-mother-child-trench-shelter.jpg" alt="1940年11月伦敦母亲与孩子睡在壕沟式防空洞里" loading="lazy" width="1038" height="1600">
   <figcaption>图 19｜1940 年 11 月，一对母子睡在壕沟式掩体中。画面强调亲密与平静，却也让人看到照护者无法暂停的夜班：安抚、保暖、携带食物、次日继续家务或工资劳动。来源：英国帝国战争博物馆 D 1551；<a href="https://commons.wikimedia.org/wiki/File:A_mother_and_child_sleep_in_a_trench_shelter_in_London_during_November_1940._D1551.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -294,7 +294,7 @@ header:
 英国“花衣魔笛手行动”在 1939 年战争初期疏散大批儿童、母亲和其他优先人群。火车时刻、姓名标签、学校名册和接收家庭是行政奇迹的一部分；但孩子被分到谁家、兄弟姐妹是否分离、寄养家庭是否得到足够补贴、城乡阶级习惯如何冲突，决定疏散的个人经验。有些儿童获得更好食物与安全，有些遭受羞辱、劳动剥削或虐待；不少家庭在“假战”期间因没有立即轰炸而把孩子接回城市，随后又面对真正空袭。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/16-british-child-evacuees-1940.jpg" alt="1940年从布里斯托疏散的儿童抵达德文郡布伦特车站" loading="lazy">
+  <img src="/images/wartime-mobilization/16-british-child-evacuees-1940.jpg" alt="1940年从布里斯托疏散的儿童抵达德文郡布伦特车站" loading="lazy" width="1600" height="1192">
   <figcaption>图 20｜1940 年，从布里斯托疏散的儿童抵达德文郡布伦特站。标签与成队行进体现国家可读性，手中行李则提醒每个孩子必须把家庭生活压缩成可携带物。来源：英国帝国战争博物馆 D 2592；<a href="https://commons.wikimedia.org/wiki/File:A_group_of_children_arrive_at_Brent_station_near_Kingsbridge,_Devon,_after_being_evacuated_from_Bristol_in_1940._D2592.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -305,17 +305,17 @@ header:
 两次世界大战中的难民移动与战斗同步发生。军队撤退会堵塞道路，政府可能强制疏散或禁止离开，地方居民在传言中提前逃亡；牲畜、手推车、文件与少量衣物决定家庭能带走多少资产。到达地对难民的称呼——同胞、负担、可用劳力、潜在间谍——又决定救济和工作机会。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/09-eastern-front-refugees-wwi.jpg" alt="第一次世界大战东线大批平民与车辆在道路上逃难" loading="lazy">
+  <img src="/images/wartime-mobilization/09-eastern-front-refugees-wwi.jpg" alt="第一次世界大战东线大批平民与车辆在道路上逃难" loading="lazy" width="1600" height="926">
   <figcaption>图 21｜第一次世界大战东线难民。东线战场移动幅度远大于西线，俄国撤退、占领政策与族群怀疑造成大规模强制迁移；“后方”随战线不断移动。来源：瑞典陆军博物馆；<a href="https://commons.wikimedia.org/wiki/File:Flyktingar_p%C3%A5_F%C3%B6rsta_v%C3%A4rldskrigets_%C3%B6stfront.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/10-flight-from-belgium-wwi.jpg" alt="第一次世界大战比利时平民携带行李逃离家园" loading="lazy">
+  <img src="/images/wartime-mobilization/10-flight-from-belgium-wwi.jpg" alt="第一次世界大战比利时平民携带行李逃离家园" loading="lazy" width="1600" height="1101">
   <figcaption>图 22｜“逃离比利时”，一战时期的平民迁徙。难民潮不仅是人道后果，也改变劳动力、住房、物价、民族政治与盟国宣传。来源：美国国家档案馆 31483264；<a href="https://commons.wikimedia.org/wiki/File:Havoc_of_War_-_Refugees_-_Armenians,_Belgians,_English,_French_-_The_flight_from_Belgium_-_NARA_-_31483264.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/11-children-make-toys-for-refugees.jpg" alt="1918年流感停课期间美国儿童制作玩具寄给欧洲战争难民儿童" loading="lazy">
+  <img src="/images/wartime-mobilization/11-children-make-toys-for-refugees.jpg" alt="1918年流感停课期间美国儿童制作玩具寄给欧洲战争难民儿童" loading="lazy" width="1600" height="1081">
   <figcaption>图 23｜1918 年流感停课期间，美国儿童为欧洲难民儿童制作玩具。救济把远方苦难转化为家庭和学校可执行的任务，也把儿童纳入爱国教育；援助是真实的，镜头对“善行”的组织同样真实。来源：美国国家档案馆 31483174；<a href="https://commons.wikimedia.org/wiki/File:Girls%27_Activities_-_Miscellaneous_-_American_Children_Make_Toys_For_War_Refugees._While_schools_were_closed_during_the_influenza_epidemic,_may_American_children_made_toys_for_the_refugee_children_overseas_-_NARA_-_31483174.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -376,12 +376,12 @@ header:
 德国不断扩大军队，又不愿在战争前期充分压低本国多数家庭生活，劳力缺口便越来越依赖战俘、占领区征工与外国平民。招募最初可能带有工资诱因，随着自愿者不足，搜捕、定额、行政命令和报复性惩罚增加。外籍工人在身份标记、宵禁、住宿、工资、配给、医疗和与德国人交往方面受到等级化管制；西欧劳工、波兰劳工、“东方劳工”和战俘待遇不同，种族意识形态嵌入工厂日常。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/31-ukrainian-forced-laborer-berlin.jpg" alt="1945年柏林一名十四岁的乌克兰强迫劳动者" loading="lazy">
+  <img src="/images/wartime-mobilization/31-ukrainian-forced-laborer-berlin.jpg" alt="1945年柏林一名十四岁的乌克兰强迫劳动者" loading="lazy" width="1111" height="1600">
   <figcaption>图 24｜1945 年柏林，一名 14 岁乌克兰强迫劳动者在机械车床旁。年轻、跨国迁移和工业技能在同一身体上重叠；把他只记为一个“工人”会抹去年龄、强制和种族等级。来源：德国联邦档案馆 Bild 183-H26334；<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H26334,_Berlin,_14-j%C3%A4hriger_Ukrainer_Zwangsarbeiter.jpg">Wikimedia Commons</a>，CC BY-SA 3.0 DE。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/32-agfa-female-forced-workers.jpg" alt="慕尼黑施塔德尔海姆监狱的外国女囚在阿格法工厂劳动" loading="lazy">
+  <img src="/images/wartime-mobilization/32-agfa-female-forced-workers.jpg" alt="慕尼黑施塔德尔海姆监狱的外国女囚在阿格法工厂劳动" loading="lazy" width="1600" height="1194">
   <figcaption>图 25｜慕尼黑施塔德尔海姆监狱的外国女囚在 AGFA 相机公司工厂劳动。私人企业、司法拘禁和战争生产并非彼此隔离；强迫劳动通过合同、看守和配给进入现代工厂。来源：美国大屠杀纪念博物馆转藏历史照片；<a href="https://commons.wikimedia.org/wiki/File:Female_foreign_workers_from_Stadelheim_prison_work_in_a_factory_owned_by_the_AGFA_camera_company.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -398,17 +398,17 @@ header:
 纳粹在占领的东欧城市设立隔都，把犹太居民与其他人口隔离，夺取财产，限制食物与医疗，并以强迫劳动、驱逐和屠杀逐步摧毁社区。隔都内部仍存在厨房、医院、学校、宗教生活、走私、日记和互助，这些行动证明被囚者的能动性；但不能据此淡化施害者制造的死亡条件。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/33-warsaw-ghetto-wall.jpg" alt="1941年华沙隔都围墙与街道两侧行人" loading="lazy">
+  <img src="/images/wartime-mobilization/33-warsaw-ghetto-wall.jpg" alt="1941年华沙隔都围墙与街道两侧行人" loading="lazy" width="1600" height="1015">
   <figcaption>图 26｜1941 年华沙隔都墙。墙把同一城市切成不同食物、空间、警察权力和死亡风险区域；它也是劳力与货物流动被许可、走私或截断的边界。照片出自德国宣传连；来源：德国联邦档案馆 Bild 101I-134-0791-29A；<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-134-0791-29A,_Polen,_Ghetto_Warschau,_Ghettomauer.jpg">Wikimedia Commons</a>，CC BY-SA 3.0 DE。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/34-working-jews-warsaw-ghetto.jpg" alt="华沙隔都内被迫劳动的犹太居民" loading="lazy">
+  <img src="/images/wartime-mobilization/34-working-jews-warsaw-ghetto.jpg" alt="华沙隔都内被迫劳动的犹太居民" loading="lazy" width="1600" height="965">
   <figcaption>图 27｜华沙隔都中的劳动者。工作证和工厂岗位有时能推迟个人被驱逐，却无法把隔都工业变成长期安全；“生产价值”始终受制于灭绝政策。来源：历史档案照片；<a href="https://commons.wikimedia.org/wiki/File:Working_Jews_Warsaw_Ghetto_02.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/35-homeless-children-warsaw-ghetto.jpg" alt="华沙隔都街头无家可归和饥饿的儿童" loading="lazy">
+  <img src="/images/wartime-mobilization/35-homeless-children-warsaw-ghetto.jpg" alt="华沙隔都街头无家可归和饥饿的儿童" loading="lazy" width="1600" height="1176">
   <figcaption>图 28｜华沙隔都无家可归的儿童。这不是一般“战时短缺”的极端尾部，而是剥夺居住、口粮与行动权的迫害制度结果。儿童走私食物可能支撑家庭，也面临被枪杀的风险。来源：<a href="https://commons.wikimedia.org/wiki/File:Homeless_children_Warsaw_Ghetto.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -464,7 +464,7 @@ header:
 苏联的胜利最不能用“动员率高所以胜利”一句概括。1930 年代工业化提供重工业、军事工厂和计划机构，却也伴随暴力、农业创伤与政治清洗；1941 年德军突袭暴露部署、指挥和情报灾难。此后苏联同时完成几件极困难的事：撤走大量工厂设备和人员，在东方极不完善的住房条件下复产；把农业和消费压到危险低位，优先供给军队与重工业；吸收女性、青少年与老人劳力；通过租借获得大量卡车、机车、食品和原料；最终重建可以持续进攻的军队。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/22-leningrad-women-dig-trench.jpg" alt="列宁格勒妇女集体挖掘反坦克壕沟" loading="lazy">
+  <img src="/images/wartime-mobilization/22-leningrad-women-dig-trench.jpg" alt="列宁格勒妇女集体挖掘反坦克壕沟" loading="lazy" width="1600" height="1084">
   <figcaption>图 29｜列宁格勒妇女挖掘反坦克壕。临时防御劳动把居民直接纳入战场工程；照片记录集体行动，却不能显示劳动后的食品、照护和疲劳分配。来源：历史档案照片；<a href="https://commons.wikimedia.org/wiki/File:%D0%96%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8B_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B0_%D1%80%D0%BE%D1%8E%D1%82_%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BE%D1%82%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9_%D1%80%D0%BE%D0%B2.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -475,12 +475,12 @@ header:
 列宁格勒围城把食物系统的每一环推向极限。德军和芬兰军队包围、炮击与轰炸切断常规交通，仓库损失、冬季严寒、供水和燃料中断加剧危机。配给按劳动类别区分，最低定量在 1941 年冬降到不足维持生命的程度；人们用木匠胶、纤维和其他替代物，拆家具取暖，拖雪橇取水与运送死者。拉多加湖“生命之路”承担有限补给和撤离，却不能立即终止饥饿。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/23-leningrad-water-queue.jpg" alt="围城期间列宁格勒居民在破裂水管处排队取水" loading="lazy">
+  <img src="/images/wartime-mobilization/23-leningrad-water-queue.jpg" alt="围城期间列宁格勒居民在破裂水管处排队取水" loading="lazy" width="1600" height="1161">
   <figcaption>图 30｜围城中的列宁格勒居民取水。水桶、雪橇和步行距离决定家庭每日能否做饭、饮水和清洁；基础设施崩坏把维生时间急剧拉长。来源：Boris Kudoyarov，RIA Novosti archive 907；<a href="https://commons.wikimedia.org/wiki/File:RIAN_archive_907_Leningradians_queueing_up_for_water.jpg">Wikimedia Commons</a>，CC BY-SA 3.0。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/24-leningrad-starving-people.jpg" alt="围城列宁格勒两名因饥饿衰弱的平民" loading="lazy">
+  <img src="/images/wartime-mobilization/24-leningrad-starving-people.jpg" alt="围城列宁格勒两名因饥饿衰弱的平民" loading="lazy" width="1600" height="1177">
   <figcaption>图 31｜围城列宁格勒中因饥饿极度衰弱的居民。饥饿死亡往往通过心衰、感染、跌倒和无法继续取水领粮发生，档案中的单一死因会低估系统性营养崩溃。来源：RIA Novosti archive 244；<a href="https://commons.wikimedia.org/wiki/File:RIAN_archive_244_Starving_people.jpg">Wikimedia Commons</a>，CC BY-SA 3.0。</figcaption>
 </figure>
 
@@ -493,26 +493,26 @@ header:
 中国作为战胜国的关键贡献，是长期牵制日军并维持一个国际承认、继续作战的国家，而不是在所有阶段实现高效总动员。军队装备与训练差异巨大，工业内迁保存了一部分生产与技术人员，却无法弥补沿海损失；货币发行支撑军费，也破坏固定收入生活。地方社会以会馆、宗族、慈善团体、学校、教会、合作社和非正式市场安置难民、办粥厂、维持教育。这些行动既补充国家，也揭示国家能力边界。[^mitter]
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/25-nanjing-women-refugee-camp.jpg" alt="1937年南京大屠杀期间抵达难民营的中国妇女" loading="lazy">
+  <img src="/images/wartime-mobilization/25-nanjing-women-refugee-camp.jpg" alt="1937年南京大屠杀期间抵达难民营的中国妇女" loading="lazy" width="1600" height="1314">
   <figcaption>图 32｜1937 年南京大屠杀期间抵达难民营的妇女。难民区和国际安全区无法消除侵害，却为部分居民提供聚集、登记、食物和见证空间。来源：历史档案照片；<a href="https://commons.wikimedia.org/wiki/File:Chinese_Women_arrive_at_a_refugee_camp,_Nanjing_Massacre.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/26-nanjing-refugee-porridge.jpg" alt="1937年南京难民收容所的大型粥厂和炊事人员" loading="lazy">
+  <img src="/images/wartime-mobilization/26-nanjing-refugee-porridge.jpg" alt="1937年南京难民收容所的大型粥厂和炊事人员" loading="lazy" width="1600" height="967">
   <figcaption>图 33｜1937 年南京一处难民收容所的粥厂。大锅、燃料、净水、粮源和分发秩序把慈善意愿转成可食用热量；救济同样是一种后勤。来源：历史档案照片；<a href="https://commons.wikimedia.org/wiki/File:Porridge_factories_in_a_refugee_shelter_in_1937.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 1938 年黄河花园口决堤是“以空间换时间”的极端案例。国民政府为阻滞日军破堤，洪水改变黄河流向，淹没广阔地区，造成大规模死亡、流离失所、疾病与长期生态破坏；军事延滞效果与决策责任一直是史学争论焦点。它提醒我们，防御性动员也可能把战略成本集中压给未获充分预警的本国农民。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/27-yellow-river-flood-refugees.jpg" alt="1938年黄河决堤后在洪水区域逃难的中国平民" loading="lazy">
+  <img src="/images/wartime-mobilization/27-yellow-river-flood-refugees.jpg" alt="1938年黄河决堤后在洪水区域逃难的中国平民" loading="lazy" width="1600" height="1096">
   <figcaption>图 34｜1938 年黄河决堤后的难民。水灾摧毁的不只是当季作物，还有土地边界、种子、牲畜、房屋、债务关系和地方行政记录；“迁走”不能恢复这些资产。来源：<a href="https://commons.wikimedia.org/wiki/File:Refugees_of_Yellow_River_Flood.JPG">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 重庆长期遭受日军轰炸。山地、防空洞与分散办公提高存续能力，也带来洞内拥挤、踩踏、通风和疏散管理问题。轰炸既针对工业与政府，也通过不断警报消耗生产、教育和日常生活。中国居民的“坚持”不是抽象民族性，而由迁入机构、地方劳力、建筑适应、救护组织和家庭反复重建共同实现。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/28-chongqing-after-bombing.jpg" alt="抗战时期重庆遭轰炸后的城市废墟与平民" loading="lazy">
+  <img src="/images/wartime-mobilization/28-chongqing-after-bombing.jpg" alt="抗战时期重庆遭轰炸后的城市废墟与平民" loading="lazy" width="1600" height="1049">
   <figcaption>图 35｜遭轰炸后的重庆。城市作为陪都和内地工业、行政中心持续运转，但每次破坏都会把砖木、住房、供水、交通和家庭用品重新变成稀缺资源。来源：历史档案照片；<a href="https://commons.wikimedia.org/wiki/File:Chungking_bomb6.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -535,7 +535,7 @@ header:
 本土政府通过邻组、妇女会、学校与单位深化储蓄、配给、防空、废品回收和劳动动员，战争末期又动员学生进厂、疏散儿童、扩建洞穴工事。纪律强度无法创造石油和船吨。城市居民从法定配给转向薯类、杂粮、乡村交换和黑市，空袭再摧毁住宅与社区零售。国家宣传仍要求“一亿总奋起”，但家庭实际目标越来越收缩为找到当天食物、躲过夜间燃烧弹并保持家人消息。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/30-tokyo-after-firebombing.jpg" alt="1945年3月东京大空袭后大片城市住宅区成为废墟" loading="lazy">
+  <img src="/images/wartime-mobilization/30-tokyo-after-firebombing.jpg" alt="1945年3月东京大空袭后大片城市住宅区成为废墟" loading="lazy" width="1600" height="1153">
   <figcaption>图 36｜1945 年 3 月大空袭后的东京。密集木结构住宅、强风和燃烧弹制造火灾风暴；航拍废墟容易把城市看成抽象面积，地面上每一格都对应住房、商店、工具、户籍与邻里网络的消失。来源：美国军方历史照片；<a href="https://commons.wikimedia.org/wiki/File:Tokyo_1945-3-10-1.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -647,12 +647,12 @@ header:
 ### 2. 受降照片把权力差异固定成构图
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/38-japanese-surrender-missouri.jpg" alt="1945年9月2日重光葵在密苏里号上签署日本投降书" loading="lazy">
+  <img src="/images/wartime-mobilization/38-japanese-surrender-missouri.jpg" alt="1945年9月2日重光葵在密苏里号上签署日本投降书" loading="lazy" width="1600" height="1281">
   <figcaption>图 37｜1945 年 9 月 2 日，日本外相重光葵在“密苏里”号上签署投降书。仪式清楚区分签署者、监督者和观看者，却不能显示其后数百万复员军人、海外日侨、殖民地人口和战争受害者如何各自进入战后。来源：美国海军历史照片；<a href="https://commons.wikimedia.org/wiki/File:Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender,_officially_ending_the_Second_World_War.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/39-chinese-public-reads-surrender-news.jpg" alt="1945年中国民众围看报纸上的日本投降消息" loading="lazy">
+  <img src="/images/wartime-mobilization/39-chinese-public-reads-surrender-news.jpg" alt="1945年中国民众围看报纸上的日本投降消息" loading="lazy" width="1086" height="1600">
   <figcaption>图 38｜中国民众围读日本投降消息。对经历八年全面抗战的人来说，胜利首先是占领和轰炸可能结束；但新闻纸上的国家胜利与每个难民能否返乡、货币是否恢复购买力并非同一天实现。来源：历史档案照片；<a href="https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E6%8A%95%E9%99%8D%E7%9A%84%E6%B6%88%E6%81%AF%E5%90%8E%E6%B0%91%E4%BC%97%E8%AF%BB%E6%8A%A5%E4%BA%86%E8%A7%A3%E8%BF%99%E4%B8%80%E6%96%B0%E9%97%BB.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -663,7 +663,7 @@ header:
 战败城市必须清除未爆弹、分类砖石、修复水电、安置无家可归者。德国所谓“废墟妇女”确实参与清理，男性战俘、专业队伍、强制劳动者和机械也同样重要；后来记忆把女性手工搬砖塑造成西德和东德都可使用的重生象征，容易夸大其人口比例并把德国人放在纯粹受害—重建者位置。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/36-berlin-rubble-women.jpg" alt="1945年柏林弗里德里希大街清理瓦砾的妇女" loading="lazy">
+  <img src="/images/wartime-mobilization/36-berlin-rubble-women.jpg" alt="1945年柏林弗里德里希大街清理瓦砾的妇女" loading="lazy" width="1600" height="1144">
   <figcaption>图 39｜1945 年柏林弗里德里希大街清理瓦砾的妇女。照片真实记录劳动，也在战后不断被重新解释为集体无罪、女性牺牲或城市复兴；使用时须同时追问纳粹战争造成的他国废墟。来源：德国联邦档案馆 Bild 183-H26657；<a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H26657,_Berlin,_Friedrichstra%C3%9Fe,_Tr%C3%BCmmerfrauen.jpg">Wikimedia Commons</a>，CC BY-SA 3.0 DE。</figcaption>
 </figure>
 
@@ -672,7 +672,7 @@ header:
 战争末期欧洲有获释集中营囚犯、强迫劳动者、战俘、逃离前线者、被驱逐的德意志人、无家可归儿童和边界变化中的少数族群。盟军建立集结中心与 displaced persons camps，登记姓名、国籍、健康和返乡意愿。登记能带来食物、医疗与移民机会，也可能把人送回其恐惧的政权；一些苏联公民担心返国审查，犹太幸存者可能发现家园被占、亲属被害和持续反犹暴力。
 
 <figure class="technical-figure">
-  <img src="/images/wartime-mobilization/37-polish-family-dp-centre.jpg" alt="1945年5月一户波兰家庭在汉堡流离失所者中心登记" loading="lazy">
+  <img src="/images/wartime-mobilization/37-polish-family-dp-centre.jpg" alt="1945年5月一户波兰家庭在汉堡流离失所者中心登记" loading="lazy" width="1598" height="1600">
   <figcaption>图 40｜1945 年 5 月 18 日，一户波兰家庭在汉堡动物园内第 17 流离失所者集结中心登记。表格、消毒、供餐和国籍审查是战后人道后勤，也是决定能否回乡、等待或移民的权力过程。来源：英国战争部 BU 6634；<a href="https://commons.wikimedia.org/wiki/File:A_Polish_family_registering_at_No.17_Displaced_Persons_Assembly_Centre_in_Hamburg_Zoological_Gardens,_18_May_1945._BU6634.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 

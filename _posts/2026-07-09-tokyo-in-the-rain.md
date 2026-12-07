@@ -29,7 +29,7 @@ related: false
 
 第一张照片拍在目黑川一带。它没有那种一眼就会让人喊出来的景观，甚至有点安静得过分：窄窄的河道，两边的树垂下来，雨水把墙面和藤蔓都压成深绿色。远处的楼露出一点，说明这里仍然是东京，不是什么被城市遗忘的郊外。
 
-![雨后的东京河道，两岸树影垂向水面](/images/tokyo-journey/01-rain-canal.jpg){: .tokyo-photo .tokyo-photo--portrait width="240" loading="lazy" }
+![雨后的东京河道，两岸树影垂向水面](/images/tokyo-journey/01-rain-canal.jpg){: .tokyo-photo .tokyo-photo--portrait width="240" loading="lazy" height="320"}
 *目黑川的雨季没有樱花季热闹，反而更像东京把日常呼吸藏在河边。*
 {: .image-caption}
 
@@ -43,7 +43,7 @@ related: false
 
 第二张照片是在塔底拍的。天气不好，塔顶被雾盖住，红色钢梁从头顶斜着压下来。站在下面会很自然地仰头，仰久了脖子有点酸，镜头也会被雨气糊住。平时在远处看东京塔，它像一个城市符号；站到脚下，它更像一副巨大的骨架。
 
-![阴天里从塔底仰望东京塔](/images/tokyo-journey/02-tokyo-tower-under.jpg){: .tokyo-photo .tokyo-photo--portrait width="240" loading="lazy" }
+![阴天里从塔底仰望东京塔](/images/tokyo-journey/02-tokyo-tower-under.jpg){: .tokyo-photo .tokyo-photo--portrait width="240" loading="lazy" height="320"}
 *东京塔脚下比远看更有力量，红色钢梁像一副撑住时代记忆的骨架。*
 {: .image-caption}
 
@@ -55,7 +55,7 @@ related: false
 
 第三张是我老婆撑伞走上东京塔附近楼梯的时候拍的。那段楼梯两侧是深色墙面，雨水把墙照得发亮，尽头露出被雾裹住的东京塔。她站在画面中间，透明伞把雨隔开一点，裙摆和楼梯都被压在暗处，整张照片像从城市内部往外看。
 
-![撑伞走向雨中的东京塔](/images/tokyo-journey/03-tokyo-tower-stairs.jpg){: .tokyo-photo .tokyo-photo--portrait width="240" loading="lazy" }
+![撑伞走向雨中的东京塔](/images/tokyo-journey/03-tokyo-tower-stairs.jpg){: .tokyo-photo .tokyo-photo--portrait width="240" loading="lazy" height="320"}
 *老婆撑伞走上楼梯的背影，让东京塔从地标变成了一段真正属于这趟旅行的记忆。*
 {: .image-caption}
 
@@ -63,7 +63,7 @@ related: false
 
 这张是在 GINZA ONODERA 的寿司吧台拍的。旅行里想安排一顿稍微认真一点的饭，想近距离看看一件事被反复练习以后，会变成什么样子。
 
-![料理台前的师傅正在准备食材](/images/tokyo-journey/04-sushi-counter.jpg){: .tokyo-photo .tokyo-photo--portrait width="240" loading="lazy" }
+![料理台前的师傅正在准备食材](/images/tokyo-journey/04-sushi-counter.jpg){: .tokyo-photo .tokyo-photo--portrait width="240" loading="lazy" height="320"}
 *吧台前最动人的不是某一口多贵，而是师傅把重复动作练到几乎没有废笔。*
 {: .image-caption}
 
@@ -77,7 +77,7 @@ related: false
 
 第五张图是在东京迪士尼海洋的 American Waterfront，也就是“美国海滨”区域。这里做的是一个早期 20 世纪美国港口的想象：水岸、铁桥、旧建筑、码头、长椅、栏杆，还有远处那种像纽约港口一样的立面。东京迪士尼海洋 2001 年开园，整个园区被设计成几个不同的“主题港口”，所以它比普通游乐园更像一座被搭出来的旅行城市。
 
-![灰天下的东京水岸和长椅](/images/tokyo-journey/05-harbor-rain.jpg){: .tokyo-photo .tokyo-photo--landscape width="420" loading="lazy" }
+![灰天下的东京水岸和长椅](/images/tokyo-journey/05-harbor-rain.jpg){: .tokyo-photo .tokyo-photo--landscape width="420" loading="lazy" height="315"}
 *American Waterfront 是被搭出来的港口，但雨天的空长椅和水面让它有了真的休息感。*
 {: .image-caption}
 
@@ -91,7 +91,7 @@ related: false
 
 第六张图是在东京迪士尼海洋的 Lost River Delta，也就是“失落河三角洲”区域。这里的设定是 1930 年代中美洲丛林里的古文明遗迹：探险队、木桥、河道、绳索、石造神庙，全都围绕“发现未知”这件事展开。照片里的金字塔式建筑，就是这片区域最有辨识度的中心。
 
-![雨后放晴的傍晚天空](/images/tokyo-journey/06-evening-sky.jpg){: .tokyo-photo .tokyo-photo--portrait width="240" loading="lazy" }
+![雨后放晴的傍晚天空](/images/tokyo-journey/06-evening-sky.jpg){: .tokyo-photo .tokyo-photo--portrait width="240" loading="lazy" height="320"}
 *Lost River Delta 的神庙和绳桥像一关游戏地图，最适合在傍晚光线里慢慢走。*
 {: .image-caption}
 

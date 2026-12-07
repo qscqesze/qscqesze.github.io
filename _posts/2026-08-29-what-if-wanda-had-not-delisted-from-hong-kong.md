@@ -24,7 +24,7 @@ header:
 > **先给结论：**如果万达商业2016年没有从香港退市，它大概率仍会经历2017年的出售资产、降杠杆，也不会躲过后来中国房地产和信用周期的冲击；但它很可能不会形成后来那条“私有化融资—再引入私募—承诺限期上市—到期回购—再让渡控制权”的资金链。万达的日子仍然会难，只是压力更可能表现为股价长期低迷、公开配股摊薄和持续卖资产，而不是某一天必须拿出巨额现金回购投资者。换句话说，**不退市未必能保住估值，却很可能能保住一部分流动性和选择权。**
 
 <figure class="technical-figure">
-  <img src="/images/wanda-hk-delisting-counterfactual/01-wanda-plaza-beijing-dongba.jpg" alt="北京东坝万达广场实景" loading="eager">
+  <img src="/images/wanda-hk-delisting-counterfactual/01-wanda-plaza-beijing-dongba.jpg" alt="北京东坝万达广场实景" loading="eager" width="1800" height="1200">
   <figcaption>北京东坝万达广场。今天讨论“万达”，必须把持有商场产权和运营“万达广场”分开。摄影：N509FZ，2024；<a href="https://commons.wikimedia.org/wiki/File:Beijing_Dongba_Wanda_Plaza_(20240507143821).jpg">Wikimedia Commons</a>，CC BY-SA 4.0；本站压缩尺寸。</figcaption>
 </figure>
 
@@ -76,7 +76,7 @@ header:
 资本市场看到的，恰恰不是一台纯粹的“商场运营收费机器”，而是一家带着开发销售、土地储备、投资物业公允价值和大量借款的综合地产公司。香港投资者愿意给稳定管理费高估值，却通常不会轻易给重资产地产商高估值。
 
 <figure class="technical-figure" style="max-width: 760px; margin-left: auto; margin-right: auto;">
-  <img src="/images/wanda-hk-delisting-counterfactual/03-exchange-square-hong-kong.jpg" alt="香港交易广场三座" loading="lazy">
+  <img src="/images/wanda-hk-delisting-counterfactual/03-exchange-square-hong-kong.jpg" alt="香港交易广场三座" loading="lazy" width="1050" height="1400">
   <figcaption>香港交易广场。香港市场给了万达国际融资平台，却没有给出管理层期待的估值。摄影：WiNG，2007；<a href="https://commons.wikimedia.org/wiki/File:ExchangeSquareBlock3_20071110_large.jpg">Wikimedia Commons</a>，CC BY-SA 3.0；本站压缩尺寸。</figcaption>
 </figure>
 
@@ -103,7 +103,7 @@ header:
 ## 三、退市之后真实发生了什么：从选择市场，变成不断替换资本
 
 <figure class="technical-figure">
-  <img src="/images/wanda-hk-delisting-counterfactual/04-wanda-timeline.svg" alt="万达商业2014年至2025年关键资本事件时间线" loading="lazy">
+  <img src="/images/wanda-hk-delisting-counterfactual/04-wanda-timeline.svg" alt="万达商业2014年至2025年关键资本事件时间线" loading="lazy" width="1600" height="980">
   <figcaption>万达商业十年关键节点。图：本文根据公司公告、交易所文件及监管披露整理。金额使用各文件原币种。</figcaption>
 </figure>
 
@@ -160,7 +160,7 @@ header:
 这笔交易真正值得关注的是结构：48座商场的项目公司股权可以卖给金融投资者，商场却仍可能继续使用万达广场品牌，由珠海万达商管提供运营服务。资产所有权和运营权进一步分离。
 
 <figure class="technical-figure" style="max-width: 760px; margin-left: auto; margin-right: auto;">
-  <img src="/images/wanda-hk-delisting-counterfactual/02-wanda-plaza-beijing-2007.jpg" alt="2007年的北京万达广场" loading="lazy">
+  <img src="/images/wanda-hk-delisting-counterfactual/02-wanda-plaza-beijing-2007.jpg" alt="2007年的北京万达广场" loading="lazy" width="1050" height="1400">
   <figcaption>2007年的北京万达广场。早年的扩张更多依靠开发、持有和运营一体化，后来的方向则是让不同资本持有资产、由商管平台输出运营。摄影：Dennis Deng；<a href="https://commons.wikimedia.org/wiki/File:BeijingWandaPlazabyDennisDeng.jpg">Wikimedia Commons</a>，CC BY-SA 2.0；本站压缩尺寸。</figcaption>
 </figure>
 
@@ -249,7 +249,7 @@ header:
 但公开增发通常可以分多次完成，价格由市场持续发现，退出也由二级市场承担；它不必像带回购条款的私募那样，在到期日前形成二元结果。基准情景下，创始人可能从绝对控制逐步降到稳定控股，甚至与机构共同控制，但直接走到新达盟40%的概率会低一些。
 
 <figure class="technical-figure">
-  <img src="/images/wanda-hk-delisting-counterfactual/05-two-paths.svg" alt="退市实际路径与保留H股反事实路径的资金机制对照" loading="lazy">
+  <img src="/images/wanda-hk-delisting-counterfactual/05-two-paths.svg" alt="退市实际路径与保留H股反事实路径的资金机制对照" loading="lazy" width="1600" height="1000">
   <figcaption>两条路径都有压力。差别在于，公开市场把压力持续反映为价格和摊薄；私有化之后的私募协议，更容易把压力压缩到约定日期。</figcaption>
 </figure>
 
@@ -320,7 +320,7 @@ C + F \ge D + P
 截至2025年末，新达盟官网披露全国已运营529座万达广场，商业面积约7315万平方米，覆盖230个城市。[^newland] PAG在2024年交易公告中披露的口径是496座、约7000万平方米；其披露珠海万达商管2021、2022、2023年净利润分别约8亿、11亿和13亿美元。[^pag]
 
 <figure class="technical-figure">
-  <img src="/images/wanda-hk-delisting-counterfactual/06-plaza-scale.svg" alt="2015、2022、2024和2025年万达广场运营数量" loading="lazy">
+  <img src="/images/wanda-hk-delisting-counterfactual/06-plaza-scale.svg" alt="2015、2022、2024和2025年万达广场运营数量" loading="lazy" width="1600" height="920">
   <figcaption>公开披露的万达广场运营数量持续增长。但后期越来越多项目由第三方持有，不能把“运营529座”理解为万达集团“拥有529座”。</figcaption>
 </figure>
 

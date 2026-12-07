@@ -201,7 +201,7 @@ header:
 
 
 <figure class="technical-figure">
-  <img src="/images/merian-revision/plate2.svg" alt="成熟菠萝、蝶的不同阶段及欧洲材料" loading="lazy">
+  <img src="/images/merian-revision/plate2.svg" alt="成熟菠萝、蝶的不同阶段及欧洲材料" loading="lazy" width="425" height="600">
   <figcaption>图 3｜《苏里南昆虫变态图谱》第 2 图，1705 年初版；梅里安图稿，铜版手工上色。法兰克福大学图书馆藏本 Wf 79，<a href="https://www.dbnl.org/tekst/meri002meta01_01/meri002meta01_01_0003.php">DBNL 数字复制</a>；公有领域。原扫描压缩为 JPEG，未重绘。</figcaption>
 </figure>
 
@@ -225,7 +225,7 @@ header:
 
 
 <figure class="technical-figure">
-  <img src="/images/merian-revision/plate45.svg" alt="孔雀花上的幼虫、蛹与蛾" loading="lazy">
+  <img src="/images/merian-revision/plate45.svg" alt="孔雀花上的幼虫、蛹与蛾" loading="lazy" width="437" height="600">
   <figcaption>图 4｜《苏里南昆虫变态图谱》第 45 图，1705 年初版；梅里安图稿，铜版手工上色。法兰克福大学图书馆藏本 Wf 79，<a href="https://www.dbnl.org/tekst/meri002meta01_01/meri002meta01_01_0046.php">DBNL 数字复制</a>；公有领域。原扫描压缩为 JPEG，未重绘。</figcaption>
 </figure>
 
@@ -251,7 +251,7 @@ header:
 
 
 <figure class="technical-figure">
-  <img src="/images/merian-revision/plate18.svg" alt="番石榴枝上的蜘蛛、蚂蚁与蜂鸟" loading="lazy">
+  <img src="/images/merian-revision/plate18.svg" alt="番石榴枝上的蜘蛛、蚂蚁与蜂鸟" loading="lazy" width="470" height="588">
   <figcaption>图 5｜《苏里南昆虫变态图谱》第 18 图，1705 年初版；梅里安图稿，铜版手工上色。法兰克福大学图书馆藏本 Wf 79，<a href="https://www.dbnl.org/tekst/meri002meta01_01/meri002meta01_01_0019.php">DBNL 数字复制</a>；公有领域。原扫描压缩为 JPEG，未重绘。</figcaption>
 </figure>
 
@@ -267,7 +267,7 @@ header:
 
 
 <figure class="technical-figure">
-  <img src="/images/merian-revision/plate60.svg" alt="第六十图的红色幼虫、蝶与开花枝条" loading="lazy">
+  <img src="/images/merian-revision/plate60.svg" alt="第六十图的红色幼虫、蝶与开花枝条" loading="lazy" width="443" height="600">
   <figcaption>图 6｜《苏里南昆虫变态图谱》第 60 图，1705 年初版；梅里安图稿，铜版手工上色。法兰克福大学图书馆藏本 Wf 79，<a href="https://www.dbnl.org/tekst/meri002meta01_01/meri002meta01_01_0061.php">DBNL 数字复制</a>；公有领域。原扫描压缩为 JPEG，未重绘。</figcaption>
 </figure>
 

@@ -98,7 +98,7 @@ header:
 12 月 26 日，安宁在信中画下骨架。小头、弯曲的颈部、躯干和肢骨，被压缩成能够随信寄出的轮廓。对远在伦敦的收信人来说，图比标本先到；对安宁来说，写信和画图是把发现交到别人面前的办法。这张纸与石头共同存在，各有用途。图能告知外形，骨头及其所在的岩石则供别人检查连接是否可靠。
 
 <figure class="technical-figure">
-  <img src="/images/mary-anning-revision/03-anning-letter.svg" alt="玛丽·安宁1823年12月26日有关蛇颈龙发现的亲笔信，信中画有骨架轮廓" loading="lazy">
+  <img src="/images/mary-anning-revision/03-anning-letter.svg" alt="玛丽·安宁1823年12月26日有关蛇颈龙发现的亲笔信，信中画有骨架轮廓" loading="lazy" width="760" height="1153">
   <figcaption>图 3｜安宁有关蛇颈龙发现的亲笔信与草图，1823 年 12 月 26 日。它记录的是骨骼，而非想象中的活体外貌。来源与署名：<a href="https://wellcomecollection.org/works/cezbevj4">Wellcome Collection</a>；按收藏机构标注采用 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，未改动图像，仅使用其提供的缩略尺寸。</figcaption>
 </figure>
 

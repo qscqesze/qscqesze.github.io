@@ -16,7 +16,7 @@ header:
 > **证据说明：**本文讨论的“夏代祭祀”包括两个相互关联、却不能直接等同的对象：一是传世文献保存的夏王朝记忆，二是大体处于传统夏纪年范围内的瓦店、新砦、二里头等考古遗存。目前尚未发现能够由夏人自证王名、神名和祭名的成体系文字，因此本文不会把二里头简单写成“已经完全证实的夏都”，也不会用周代礼书补写一套并无夏代实证的固定礼仪。
 
 <figure class="technical-figure">
-  <img src="/images/xia-ritual/ritual-reconstruction-hero.jpg" alt="夏纪年中原地区露天祭祀的学术复原想象图" loading="eager">
+  <img src="/images/xia-ritual/ritual-reconstruction-hero.jpg" alt="夏纪年中原地区露天祭祀的学术复原想象图" loading="eager" width="1672" height="941">
   <figcaption>图 1｜夏纪年中原地区祭祀活动的学术复原想象。画面综合夯土祭场、燔烧、早期陶铜礼器、玉礼器与猪牛羊狗等考古材料绘制，AI 辅助生成；它不是遗址照片，也不表示人物服饰、站位和器物组合已经得到逐项证实。</figcaption>
 </figure>
 
@@ -86,7 +86,7 @@ header:
 这里发现的不是一座保存完整的神庙，而是一组相互解释的地层现象：围沟限定空间；夯土面提供活动场；柱洞可能对应祭亭；黄土墩可以陈设祭品；红烧土面与红烧土坑留下用火痕迹；五谷坑、动物坑、人骨坑和重要遗物坑分别容纳不同祭品；螺蚌堆积则提示祭祀参与者曾经集体进食。
 
 <figure class="technical-figure">
-  <img src="/images/xia-ritual/wadian-ritual-complex.svg" alt="瓦店大型祭祀遗迹中围沟、烧土、五谷坑、人骨坑、动物坑和螺蚌堆积示意">
+  <img src="/images/xia-ritual/wadian-ritual-complex.svg" alt="瓦店大型祭祀遗迹中围沟、烧土、五谷坑、人骨坑、动物坑和螺蚌堆积示意" width="1600" height="960">
   <figcaption>图 2｜瓦店大型祭祀遗迹的概念性平面。图中把公开资料所列遗迹类型组合在一张图上，帮助理解“遗迹—行为”关系；位置和比例并非精确发掘测绘。</figcaption>
 </figure>
 
@@ -105,7 +105,7 @@ header:
 夏代没有留下可逐字宣读的祭仪手册。以下顺序是把瓦店和二里头的遗迹组合转化为一条可理解的行为链，其中某些环节可由考古直接支持，某些只能作结构性推论。
 
 <figure class="technical-figure">
-  <img src="/images/xia-ritual/ritual-sequence.svg" alt="夏纪年祭祀从择时占问、征集祭品、杀牲陈献到燔燎瘗埋和宴飨封坑的行为链">
+  <img src="/images/xia-ritual/ritual-sequence.svg" alt="夏纪年祭祀从择时占问、征集祭品、杀牲陈献到燔燎瘗埋和宴飨封坑的行为链" width="1600" height="900">
   <figcaption>图 3｜祭祀行为链。不同活动可以重叠，并非每次祭祀都必须完成七步；所谓“燔燎、瘗埋、馈食、血祭”等是现代研究者用来解释遗迹的分析性名称。</figcaption>
 </figure>
 
@@ -180,7 +180,7 @@ header:
 ## 六、祭祀使用什么：从祭品到祭后“出品”
 
 <figure class="technical-figure">
-  <img src="/images/xia-ritual/offerings-reconstruction.jpg" alt="夏纪年祭祀所用陶器、早期青铜器、玉器、绿松石、五谷、动物骨和螺蚌的教学复原陈列">
+  <img src="/images/xia-ritual/offerings-reconstruction.jpg" alt="夏纪年祭祀所用陶器、早期青铜器、玉器、绿松石、五谷、动物骨和螺蚌的教学复原陈列" width="1536" height="1024">
   <figcaption>图 4｜祭祀材料类别的教学复原陈列，AI 辅助生成，非出土器物合照。器形仅作时代气氛与材质分类示意，不可代替器物报告或作为具体组合证据。</figcaption>
 </figure>
 
@@ -232,7 +232,7 @@ header:
 所以不能写成“夏人先挑选毛色纯正、无残疾的成年公牛，再斋养三月”。这类叙述在文学上顺畅，却把后世礼制和现代想象拼接成了伪史。
 
 <figure class="technical-figure">
-  <img src="/images/xia-ritual/selection-evidence.svg" alt="祭祀中动物和人如何选择的已知与未知证据矩阵">
+  <img src="/images/xia-ritual/selection-evidence.svg" alt="祭祀中动物和人如何选择的已知与未知证据矩阵" width="1600" height="980">
   <figcaption>图 5｜人与动物选择的证据矩阵。绿色、棕色框表示现有材料或可检验推论；红色区域是目前不能据夏代材料断言的内容。</figcaption>
 </figure>
 
@@ -265,7 +265,7 @@ header:
 {: .human-process-table}
 
 <figure class="technical-figure">
-  <img src="/images/xia-ritual/human-sacrifice-process.svg" alt="夏纪年人牲与人殉从选择、控制、交付、死亡处置到埋置封闭的证据流程图">
+  <img src="/images/xia-ritual/human-sacrifice-process.svg" alt="夏纪年人牲与人殉从选择、控制、交付、死亡处置到埋置封闭的证据流程图" width="1600" height="1120">
   <figcaption>图 6｜人牲与人殉的过程证据图。颜色越深，表示考古可见度越高：选择和等候几乎只能间接推测，身体处置可以通过法医考古检验，置入位置与封闭层位通常最清楚。图示不复原具体杀害动作。</figcaption>
 </figure>
 

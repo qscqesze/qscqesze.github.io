@@ -107,7 +107,7 @@ $$
 珀西瓦尔·洛厄尔从1890年代起在亚利桑那观测火星，报告规则线网、交汇“绿洲”及季节性变化。他推断一个面临干旱的古老文明建造全球灌溉系统，把极冠融水送往低纬。这个模型吸引人，因为它把当时关于荒漠化、帝国水利与文明衰老的焦虑投射到了火星。其他观测者无法稳定复现这些细线；更大望远镜、摄影和20世纪航天器最终显示并不存在洛厄尔式运河网。线条主要来自接近视觉分辨极限时大脑把斑驳细节连接成结构的倾向。
 
 <figure>
-  <img src="/images/extraterrestrial-life/01-lowell-mars-1905.jpg" alt="珀西瓦尔·洛厄尔1905年绘制的火星与运河线网" loading="eager">
+  <img src="/images/extraterrestrial-life/01-lowell-mars-1905.jpg" alt="珀西瓦尔·洛厄尔1905年绘制的火星与运河线网" loading="eager" width="1800" height="1087">
   <figcaption>图1｜珀西瓦尔·洛厄尔绘制的“Mars—1905”。密集直线是他所认为的火星运河，不是相机分辨出的地表工程。原图载于 <em>Mars and Its Canals</em>（1906），经 <a href="https://pdimagearchive.org/images/c5077bc6-9563-4e31-b58c-873dc00fb93a/">Public Domain Image Archive</a>；公共领域。</figcaption>
 </figure>
 
@@ -146,7 +146,7 @@ $$
 弗兰克·德雷克在西弗吉尼亚州Green Bank国家射电天文台使用26米Howard E. Tatel天线，于1960年4月至7月断续观测鲸鱼座τ与波江座ε。他把单通道接收机调到1420 MHz附近，以约100 Hz通道扫过400 kHz；一个早期强信号很快被判断为飞机雷达。奥兹玛计划没有发现外星信号，但它第一次把目标恒星、频段、灵敏度、复查程序和干扰排除组织成现代实验。
 
 <figure>
-  <img src="/images/extraterrestrial-life/02-tatel-drake.jpg" alt="弗兰克·德雷克站在Howard E. Tatel射电望远镜前" loading="lazy">
+  <img src="/images/extraterrestrial-life/02-tatel-drake.jpg" alt="弗兰克·德雷克站在Howard E. Tatel射电望远镜前" loading="lazy" width="1440" height="1800">
   <figcaption>图2｜弗兰克·德雷克与实施奥兹玛计划的Howard E. Tatel 85英尺射电望远镜。摄影/来源：NRAO/AUI/NSF，经 <a href="https://commons.wikimedia.org/wiki/File:GBTatelDrake.jpg">Wikimedia Commons</a>；CC BY 4.0。</figcaption>
 </figure>
 
@@ -254,7 +254,7 @@ $$
 1992年，Wolszczan与Frail确认脉冲星PSR B1257+12周围的行星；1995年，Mayor与Queloz发现太阳型恒星51 Pegasi的热木星。此后径向速度、凌星、微引力透镜、直接成像和天体测量把系外行星从猜想变成总体科学。截至2026年7月16日，NASA Exoplanet Archive列出6,324颗确认行星。这个样本高度受选择效应影响：大、近恒星、轨道短的行星更容易发现，不能把目录直方图当成银河真实分布。
 
 <figure>
-  <img src="/images/extraterrestrial-life/09-kepler-launch.jpg" alt="2009年搭载开普勒空间望远镜的德尔塔二号火箭升空" loading="lazy">
+  <img src="/images/extraterrestrial-life/09-kepler-launch.jpg" alt="2009年搭载开普勒空间望远镜的德尔塔二号火箭升空" loading="lazy" width="1164" height="1800">
   <figcaption>图3｜2009年3月6日，搭载Kepler空间望远镜的Delta II火箭发射。Kepler通过连续测量恒星亮度建立行星发生率统计，改变了德雷克方程前半段。摄影：NASA/Regina Mitchell‑Ryall、Tom Farrar，经 <a href="https://commons.wikimedia.org/wiki/File:Kepler_mission_Delta_II_liftoff.jpg">Wikimedia Commons</a>；美国公共领域。</figcaption>
 </figure>
 
@@ -425,7 +425,7 @@ METI争论不是由黑暗森林直接裁决。地球生物圈已通过大气氧�
 现代射电SETI通常有两种策略。定向搜索长时间盯住附近恒星、已知系外行星、银河中心或特殊天体，获得高灵敏度；全天巡天覆盖广，却在每个方向停留短。单口径望远镜灵敏但难以精确排除近场干扰，干涉阵列可利用空间相干和多波束定位。共生观测则在天文学主项目运行时复制数据给SETI后端，几乎不占额外望远镜时间。
 
 <figure>
-  <img src="/images/extraterrestrial-life/03-arecibo-aerial.jpg" alt="波多黎各阿雷西博射电望远镜的空中实拍" loading="lazy">
+  <img src="/images/extraterrestrial-life/03-arecibo-aerial.jpg" alt="波多黎各阿雷西博射电望远镜的空中实拍" loading="lazy" width="1800" height="1350">
   <figcaption>图4｜波多黎各Arecibo射电望远镜。它既进行雷达天文学和脉冲星研究，也实施SETI观测并在1974年发送Arecibo消息；主平台在2020年坍塌。摄影：Alessandro Cai（OliverZena），经 <a href="https://commons.wikimedia.org/wiki/File:Arecibo_Observatory_Aerial.jpg">Wikimedia Commons</a>；摄影者释入公共领域。</figcaption>
 </figure>
 
@@ -448,7 +448,7 @@ $$
 1977年8月15日，俄亥俄州立大学Big Ear望远镜记录到一个持续72秒、接近氢线频率的窄带增强。志愿者Jerry Ehman在打印纸上圈出强度编码“6EQUJ5”并写下“Wow!”。信号强度随固定波束扫过天空的包络变化，没有明显宽带伴随，成为最著名SETI候选之一。
 
 <figure>
-  <img src="/images/extraterrestrial-life/04-wow-signal.jpg" alt="1977年Wow信号原始计算机打印记录及手写Wow标注" loading="lazy">
+  <img src="/images/extraterrestrial-life/04-wow-signal.jpg" alt="1977年Wow信号原始计算机打印记录及手写Wow标注" loading="lazy" width="1800" height="1487">
   <figcaption>图5｜Wow!信号的计算机打印记录，红圈为“6EQUJ5”强度编码。它是一次真实异常，不是已确认外星消息；后续多次观测未复现。来源：Big Ear Radio Observatory / North American AstroPhysical Observatory，经 <a href="https://commons.wikimedia.org/wiki/File:Wow_signal_(large).jpg">Wikimedia Commons</a>；公共领域。</figcaption>
 </figure>
 
@@ -467,7 +467,7 @@ Big Ear有相邻双波束，真实恒定天源通常应间隔约几分钟再次�
 先锋10、11号携带刻有人体、太阳系轨迹和脉冲星定位图的金属铭牌；旅行者1、2号携带镀金铜唱片，记录自然声音、音乐、问候和图像，并以氢超精细跃迁和脉冲星周期提供单位与位置。这些载荷不会在可预见时代经过已知宜居行星，其价值更像文明时间胶囊和设计实验。
 
 <figure>
-  <img src="/images/extraterrestrial-life/05-voyager-golden-record.jpg" alt="1977年实验室人员准备安装旅行者一号金唱片" loading="lazy">
+  <img src="/images/extraterrestrial-life/05-voyager-golden-record.jpg" alt="1977年实验室人员准备安装旅行者一号金唱片" loading="lazy" width="1422" height="1800">
   <figcaption>图6｜1977年，旅行者1号金唱片在安装前接受准备。唱片以模拟方式编码地球声音与图像，保护盖刻有播放说明和脉冲星地图。来源：<a href="https://www.jpl.nasa.gov/images/pia21741-voyager-preparing-the-golden-record/">NASA/JPL‑Caltech，PIA21741</a>；依NASA图像使用规范署名。</figcaption>
 </figure>
 
@@ -512,7 +512,7 @@ $$
 温度决定峰值波长（维恩定律），覆盖比例决定强度。尘埃盘、年轻恒星包层、AGB星与背景红外星系都能模仿过量，必须结合年龄指标、谱线、角分辨率、天体测量质心与射电/X射线数据排除。
 
 <figure>
-  <img src="/images/extraterrestrial-life/14-webb-deep-field.jpg" alt="詹姆斯韦布空间望远镜拍摄的SMACS 0723深场" loading="lazy">
+  <img src="/images/extraterrestrial-life/14-webb-deep-field.jpg" alt="詹姆斯韦布空间望远镜拍摄的SMACS 0723深场" loading="lazy" width="1763" height="1800">
   <figcaption>图7｜JWST的首幅深场SMACS 0723。图中大量遥远星系说明低角分辨率红外巡天容易把前景恒星与背景红外源混合；2026年JWST正是凭更高分辨率识别出两例戴森球候选的背景星系污染。来源：<a href="https://science.nasa.gov/asset/webb/webbs-first-deep-field-unveiled-nircam-image/">NASA/ESA/CSA/STScI</a>；依机构图像规范署名。</figcaption>
 </figure>
 
@@ -559,7 +559,7 @@ Jill Tarter把SETI参数空间比作多维“宇宙草堆”。一根针不仅�
 天体爆发、闪电、雷达扫掠和定向通信都可能只出现一次。严格要求原样复现会漏掉真实瞬时事件，不要求复现又会被RFI淹没。解决办法是实时多台站触发、保存原始电压、快速定位、记录环境传感器和公开候选警报，而不是事后只剩一条绘图。未来SETI更像引力波和快速射电暴的时域天文学，而不只是长期听一个音调。
 
 <figure>
-  <img src="/images/extraterrestrial-life/11-allen-telescope-array.jpg" alt="加利福尼亚Hat Creek的Allen Telescope Array多面射电天线" loading="lazy">
+  <img src="/images/extraterrestrial-life/11-allen-telescope-array.jpg" alt="加利福尼亚Hat Creek的Allen Telescope Array多面射电天线" loading="lazy" width="1800" height="1387">
   <figcaption>图8｜加利福尼亚Hat Creek的Allen Telescope Array。阵列可形成多波束并通过空间信息帮助区分天源与干扰。摄影：brewbooks，经 <a href="https://commons.wikimedia.org/wiki/File:Allen_Telescope_Array_-_Flickr_-_brewbooks.jpg">Wikimedia Commons</a>；CC BY-SA 2.0。</figcaption>
 </figure>
 
@@ -572,7 +572,7 @@ Jill Tarter把SETI参数空间比作多维“宇宙草堆”。一根针不仅�
 Mariner 4在1965年传回布满撞击坑的近景，打破植被和运河想象。Mariner 9、Viking和后续轨道器又显示火山、峡谷、干涸河谷、含水矿物与古三角洲，说明“今天表面荒凉”不等于“从未适居”。现代火星搜索因此从现存大型生命转向早期水环境、地下盐水、保存的有机物与潜在微体化石。
 
 <figure>
-  <img src="/images/extraterrestrial-life/06-viking-mars-panorama.jpg" alt="Viking 1着陆器拍摄的火星表面黑白全景" loading="lazy">
+  <img src="/images/extraterrestrial-life/06-viking-mars-panorama.jpg" alt="Viking 1着陆器拍摄的火星表面黑白全景" loading="lazy" width="1800" height="373">
   <figcaption>图9｜Viking 1着陆点火星表面全景。相机看到岩石、沙土与遥远地形，没有所谓运河或植被；真正生命实验在着陆器内部分析少量土壤。来源：NASA，经 <a href="https://commons.wikimedia.org/wiki/File:Panoramic_photo_of_Mars_by_Viking_I.jpg">Wikimedia Commons</a>；美国公共领域。</figcaption>
 </figure>
 
@@ -585,7 +585,7 @@ Curiosity在Gale陨石坑检测到古湖沉积、有机分子和季节变化的�
 1984年南极发现的陨石ALH84001来自火星。McKay等人1996年报告碳酸盐小球、多环芳烃、磁铁矿和纳米尺度形态的组合，提出可能是古火星生物活动遗迹。公告具有历史影响，也迅速遭到关于污染、非生物碳酸盐形成、磁铁矿与尺度过小的质疑。后续研究显示相关有机物和矿物可由水—岩地球化学过程形成，纳米形态不足以作为细胞。
 
 <figure>
-  <img src="/images/extraterrestrial-life/07-alh84001.jpg" alt="火星陨石ALH84001的实物照片" loading="lazy">
+  <img src="/images/extraterrestrial-life/07-alh84001.jpg" alt="火星陨石ALH84001的实物照片" loading="lazy" width="1800" height="1406">
   <figcaption>图10｜火星陨石ALH84001实物。它含有原生火星碳化合物，但“有机碳”不等于生物来源；2022年研究进一步支持水—岩相互作用的非生物形成。来源：<a href="https://science.nasa.gov/photojournal/carbon-compounds-from-mars-found-inside-meteorite-alh84001/">NASA/JSC/Stanford University，PIA00289</a>。</figcaption>
 </figure>
 
@@ -596,7 +596,7 @@ ALH84001建立了一条仍适用的规则：形态、单一有机物、同位素
 Galileo磁场与表面地质支持木卫二欧罗巴冰壳下存在盐水海洋；潮汐加热提供长期能量，海洋体积可能超过地球。Cassini在土卫二南极羽流中测到水、盐、有机物、二氧化硅纳米颗粒、分子氢和磷酸盐，指向岩石—水反应与潜在热液环境。羽流把地下样本送入太空，使飞越质谱可以不着陆取样。
 
 <figure>
-  <img src="/images/extraterrestrial-life/16-europa-juno.jpg" alt="Juno飞越时拍摄的木卫二欧罗巴真实地表影像" loading="lazy">
+  <img src="/images/extraterrestrial-life/16-europa-juno.jpg" alt="Juno飞越时拍摄的木卫二欧罗巴真实地表影像" loading="lazy" width="1800" height="1384">
   <figcaption>图11｜JunoCam于2022年9月29日近距离拍摄的欧罗巴，裂隙与脊线覆盖冰面。图像处理：Paul Schenk；NASA/JPL‑Caltech/SwRI/MSSS，经 <a href="https://commons.wikimedia.org/wiki/File:PIA25696-Europa-JupiterMoon-20220929.jpg">Wikimedia Commons</a>；CC BY 3.0。</figcaption>
 </figure>
 
@@ -643,7 +643,7 @@ K2‑18b是约38 pc外、绕M矮星运行的温带次海王星，半径和质量
 直接成像要抑制恒星比行星高数百万至数十亿倍的光，通常偏向年轻、炽热、离恒星较远的巨行星。HR 8799系统的多颗巨行星是里程碑；多年成像显示它们绕星运动，证明“系外行星照片”不是艺术想象。但每个亮点仍是未分辨点源，不能看到大陆或城市。
 
 <figure>
-  <img src="/images/extraterrestrial-life/10-hr8799-planets.gif" alt="多年观测叠加显示HR 8799周围四颗系外行星运动" loading="lazy">
+  <img src="/images/extraterrestrial-life/10-hr8799-planets.gif" alt="多年观测叠加显示HR 8799周围四颗系外行星运动" loading="lazy" width="850" height="850">
   <figcaption>图12｜Keck天文台七年观测形成的HR 8799系统延时序列，中央恒星光被日冕仪与处理抑制，四个亮点是真实直接成像行星。制作：Jason Wang等，经 <a href="https://commons.wikimedia.org/wiki/File:HR_8799_Orbiting_Exoplanets.gif">Wikimedia Commons</a>；CC BY 3.0。</figcaption>
 </figure>
 
@@ -687,7 +687,7 @@ Breakthrough Listen自2015年启动，目标包括附近一百万颗恒星、银
 Green Bank 100米望远镜可在多个厘米波段高灵敏观测，但单碟主波束覆盖范围内可能同时含许多恒星；“观察了目标A”并不表示检测只对A有效，也不能精确定位波束内来源。MeerKAT由64面天线组成，可相干形成许多窄波束，并利用不同波束中信号分布排除RFI。其BLUSE后端可与常规天文观测共生，理论上在不抢占指向的情况下积累巨大星时。
 
 <figure>
-  <img src="/images/extraterrestrial-life/13-meerkat-array.jpg" alt="南非卡鲁地区MeerKAT射电阵列天线实拍" loading="lazy">
+  <img src="/images/extraterrestrial-life/13-meerkat-array.jpg" alt="南非卡鲁地区MeerKAT射电阵列天线实拍" loading="lazy" width="1800" height="972">
   <figcaption>图13｜南非卡鲁地区的MeerKAT阵列。64面天线既开展脉冲星、中性氢和瞬变研究，也由Breakthrough Listen后端共生搜索技术标志。来源：SKAO/SARAO，经 <a href="https://commons.wikimedia.org/wiki/File:2018-MeerKAT-1.png">Wikimedia Commons</a>；CC BY 3.0。</figcaption>
 </figure>
 
@@ -696,7 +696,7 @@ Green Bank 100米望远镜可在多个厘米波段高灵敏观测，但单碟主
 500米口径球面射电望远镜FAST位于贵州喀斯特洼地，有效口径约300米。19波束L波段接收机能比较中心波束与相邻波束：远处天球点源应呈符合波束响应的特定分布，本地干扰往往同时进入许多波束。FAST灵敏度很高，适合脉冲星、中性氢和SETI，但天空覆盖受固定球面几何限制；灵敏度不会解决时间占空比和未知频段。
 
 <figure>
-  <img src="/images/extraterrestrial-life/12-fast-telescope.jpg" alt="2025年拍摄的贵州FAST射电望远镜反射面" loading="lazy">
+  <img src="/images/extraterrestrial-life/12-fast-telescope.jpg" alt="2025年拍摄的贵州FAST射电望远镜反射面" loading="lazy" width="1800" height="1236">
   <figcaption>图14｜2025年实拍的FAST反射面与馈源舱。主动变形索网把局部球面调整为抛物面以跟踪目标。摄影：SCJiang，经 <a href="https://commons.wikimedia.org/wiki/File:202508_FAST_(Five-hundred-meter_Aperture_Spherical_radio_Telescope).jpg">Wikimedia Commons</a>；CC BY-SA 4.0。</figcaption>
 </figure>
 
@@ -737,7 +737,7 @@ VLA/COSMIC与MeerKAT/BLUSE覆盖544 MHz—9.8 GHz多个历元和K2‑18b一个�
 3I/ATLAS是继1I/‘Oumuamua和2I/Borisov之后第三个确认星际来客。2025年10月至2026年1月，FAST在火星最近、近日点、地球最近和离去阶段，于1.05—1.45 GHz搜索频率漂移窄带信号，没有可信技术标志。论文对假想发射机给出功率约束，并用多波束与贝叶斯框架处置候选。
 
 <figure>
-  <img src="/images/extraterrestrial-life/17-3i-atlas-hubble.jpg" alt="哈勃空间望远镜拍摄的星际彗星3I ATLAS真实影像" loading="lazy">
+  <img src="/images/extraterrestrial-life/17-3i-atlas-hubble.jpg" alt="哈勃空间望远镜拍摄的星际彗星3I ATLAS真实影像" loading="lazy" width="1800" height="1326">
   <figcaption>图15｜Hubble于2025年7月21日拍摄3I/ATLAS。泪滴状包层来自彗核释放的尘埃，背景恒星因望远镜跟踪彗星而拉成短线。来源：<a href="https://science.nasa.gov/asset/hubble/comet-3i-atlas/">NASA/ESA/D. Jewitt（UCLA）；处理J. DePasquale（STScI）</a>。</figcaption>
 </figure>
 
@@ -1217,7 +1217,7 @@ Mariner排除了火星运河而发现古河谷；脉冲星不是外星灯塔，�
 乐观时代把外星人想成教师，冷战把它们想成入侵者，生态时代想象稳态文明，AI时代想象机器超级智能。这些图像透露的是人类问题。科学可以使用社会模型，却要防止把某一政治哲学伪装成宇宙定律。
 
 <figure>
-  <img src="/images/extraterrestrial-life/08-hubble-ultra-deep-field.jpg" alt="哈勃超深场中数千个遥远星系的真实观测合成图" loading="lazy">
+  <img src="/images/extraterrestrial-life/08-hubble-ultra-deep-field.jpg" alt="哈勃超深场中数千个遥远星系的真实观测合成图" loading="lazy" width="1800" height="1800">
   <figcaption>图16｜Hubble Ultra Deep Field覆盖的天空面积很小，却包含约上万遥远星系。图像展示宇宙场所之多，不直接提供生命发生率；“数量巨大”只有与每个场所的成功概率相乘才形成预测。来源：NASA/ESA，经 <a href="https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg">Wikimedia Commons</a>；Commons标注公共领域。</figcaption>
 </figure>
 

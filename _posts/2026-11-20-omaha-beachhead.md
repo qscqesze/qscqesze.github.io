@@ -23,7 +23,7 @@ translate: false
 
 ## 一、出发之前：我的任务不是占住一条沙滩
 
-![英国港口为登陆装载坦克登陆舰，车辆包括M－29履带运输车；摄于登陆准备期间。](/assets/images/omaha/21.jpg)
+![英国港口为登陆装载坦克登陆舰，车辆包括M－29履带运输车；摄于登陆准备期间。](/assets/images/omaha/21.jpg){: width="640" height="349"}
 
 图注：英国港口为登陆装载坦克登陆舰，车辆包括M－29履带运输车；摄于登陆准备期间。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-21.jpg)。
 
@@ -47,19 +47,19 @@ translate: false
 
 ## 二、地形、兵力和情报：必须通过的几道窄门
 
-![1944年5月19日侦察照片：低潮时E－1出口前的潮间带。](/assets/images/omaha/04.jpg)
+![1944年5月19日侦察照片：低潮时E－1出口前的潮间带。](/assets/images/omaha/04.jpg){: width="640" height="442"}
 
 图注：1944年5月19日侦察照片：低潮时E－1出口前的潮间带。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-4.jpg)。
 
-![D－3前方的卵石堤。它可为步兵提供有限遮蔽，却妨碍车辆通行；原图未注明确切拍摄日期。](/assets/images/omaha/05.jpg)
+![D－3前方的卵石堤。它可为步兵提供有限遮蔽，却妨碍车辆通行；原图未注明确切拍摄日期。](/assets/images/omaha/05.jpg){: width="640" height="459"}
 
 图注：D－3前方的卵石堤。它可为步兵提供有限遮蔽，却妨碍车辆通行；原图未注明确切拍摄日期。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-5.jpg)。
 
-![1943年6月航拍的E－1地形，早于后来大规模岸防建设，不能用来判断登陆日工事完备程度。](/assets/images/omaha/10.jpg)
+![1943年6月航拍的E－1地形，早于后来大规模岸防建设，不能用来判断登陆日工事完备程度。](/assets/images/omaha/10.jpg){: width="640" height="385"}
 
 图注：1943年6月航拍的E－1地形，早于后来大规模岸防建设，不能用来判断登陆日工事完备程度。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-10.jpg)。
 
-![维耶维尔D－1出口附近的德军混凝土工事，原书用于说明海岸防御形态；未注明确切拍摄日期。](/assets/images/omaha/15.jpg)
+![维耶维尔D－1出口附近的德军混凝土工事，原书用于说明海岸防御形态；未注明确切拍摄日期。](/assets/images/omaha/15.jpg){: width="640" height="430"}
 
 图注：维耶维尔D－1出口附近的德军混凝土工事，原书用于说明海岸防御形态；未注明确切拍摄日期。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-15.jpg)。
 
@@ -96,15 +96,15 @@ translate: false
 
 ## 三、六月六日黎明：时间表抵达了海岸，队形却没有
 
-![原书标为六月六日约七时三十分的易红登陆照片，烟雾遮蔽了部分岸上标志。](/assets/images/omaha/24.jpg)
+![原书标为六月六日约七时三十分的易红登陆照片，烟雾遮蔽了部分岸上标志。](/assets/images/omaha/24.jpg){: width="640" height="356"}
 
 图注：原书标为六月六日约七时三十分的易红登陆照片，烟雾遮蔽了部分岸上标志。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-24.jpg)。
 
-![登陆艇在离岸处搁浅，人员涉水前进。原书认为这批人员可能属于第十六团第一营，不把这一识别写成确定事实。](/assets/images/omaha/25.jpg)
+![登陆艇在离岸处搁浅，人员涉水前进。原书认为这批人员可能属于第十六团第一营，不把这一识别写成确定事实。](/assets/images/omaha/25.jpg){: width="640" height="330"}
 
 图注：登陆艇在离岸处搁浅，人员涉水前进。原书认为这批人员可能属于第十六团第一营，不把这一识别写成确定事实。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-25.jpg)。
 
-![从失事登陆艇撤出的人员借助救生绳上岸；原书未给出准确拍摄时刻。](/assets/images/omaha/27.jpg)
+![从失事登陆艇撤出的人员借助救生绳上岸；原书未给出准确拍摄时刻。](/assets/images/omaha/27.jpg){: width="640" height="788"}
 
 图注：从失事登陆艇撤出的人员借助救生绳上岸；原书未给出准确拍摄时刻。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-27.jpg)。
 
@@ -135,15 +135,15 @@ translate: false
 
 ## 四、六月六日上午：突破先发生，消息后抵达
 
-![六月六日中午犬白地段航拍，可见第一一六团与游骑兵突破区域；透视压缩了坡面的高度。](/assets/images/omaha/30.jpg)
+![六月六日中午犬白地段航拍，可见第一一六团与游骑兵突破区域；透视压缩了坡面的高度。](/assets/images/omaha/30.jpg){: width="640" height="395"}
 
 图注：六月六日中午犬白地段航拍，可见第一一六团与游骑兵突破区域；透视压缩了坡面的高度。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-30.jpg)。
 
-![六月七日拍摄的E－1附近据点与海滩，原书用于说明从高地侧后方接近工事的路线。](/assets/images/omaha/35.jpg)
+![六月七日拍摄的E－1附近据点与海滩，原书用于说明从高地侧后方接近工事的路线。](/assets/images/omaha/35.jpg){: width="640" height="391"}
 
 图注：六月七日拍摄的E－1附近据点与海滩，原书用于说明从高地侧后方接近工事的路线。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-35.jpg)。
 
-![1945年6月拍摄的犬绿地段高地与被毁海滨建筑，显示第二游骑兵营部分人员曾经攀登的地形；不是登陆当日照片。](/assets/images/omaha/42.jpg)
+![1945年6月拍摄的犬绿地段高地与被毁海滨建筑，显示第二游骑兵营部分人员曾经攀登的地形；不是登陆当日照片。](/assets/images/omaha/42.jpg){: width="640" height="292"}
 
 图注：1945年6月拍摄的犬绿地段高地与被毁海滨建筑，显示第二游骑兵营部分人员曾经攀登的地形；不是登陆当日照片。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-42.jpg)。
 
@@ -175,7 +175,7 @@ translate: false
 
 ## 五、六月六日下午至夜间：占了高地，还要把海滩接上
 
-![易红卵石堤被工兵打开缺口后的卸载场面，摄于登陆后数日；舰艇利用潮水靠岸卸载。](/assets/images/omaha/52.jpg)
+![易红卵石堤被工兵打开缺口后的卸载场面，摄于登陆后数日；舰艇利用潮水靠岸卸载。](/assets/images/omaha/52.jpg){: width="640" height="390"}
 
 图注：易红卵石堤被工兵打开缺口后的卸载场面，摄于登陆后数日；舰艇利用潮水靠岸卸载。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-52.jpg)。
 
@@ -203,11 +203,11 @@ D－1出口的局面在中午发生重要变化。岸上观察员引导包括“
 
 ## 六、六月七日至九日清晨：把零散立足点连成正面
 
-![E－1西侧一处德军工事后来被特种工兵旅群用作指挥所，照片未标确切拍摄时刻。](/assets/images/omaha/58.jpg)
+![E－1西侧一处德军工事后来被特种工兵旅群用作指挥所，照片未标确切拍摄时刻。](/assets/images/omaha/58.jpg){: width="640" height="444"}
 
 图注：E－1西侧一处德军工事后来被特种工兵旅群用作指挥所，照片未标确切拍摄时刻。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-58.jpg)。
 
-![1945年6月拍摄的奥克角附近果园，原书用于说明游骑兵六月六日夜间阵地的接近地形；不是当晚战斗照片。](/assets/images/omaha/61.jpg)
+![1945年6月拍摄的奥克角附近果园，原书用于说明游骑兵六月六日夜间阵地的接近地形；不是当晚战斗照片。](/assets/images/omaha/61.jpg){: width="640" height="452"}
 
 图注：1945年6月拍摄的奥克角附近果园，原书用于说明游骑兵六月六日夜间阵地的接近地形；不是当晚战斗照片。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-61.jpg)。
 
@@ -239,7 +239,7 @@ D－1出口的局面在中午发生重要变化。岸上观察员引导包括“
 
 ## 七、六月九日至十一日：越过奥尔河，展开三个师
 
-![船只在海滩边卸载补给，仍可见卵石堤残迹；原书用于说明登陆初期的弹药与海滩组织。](/assets/images/omaha/64.jpg)
+![船只在海滩边卸载补给，仍可见卵石堤残迹；原书用于说明登陆初期的弹药与海滩组织。](/assets/images/omaha/64.jpg){: width="640" height="365"}
 
 图注：船只在海滩边卸载补给，仍可见卵石堤残迹；原书用于说明登陆初期的弹药与海滩组织。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-64.jpg)。
 
@@ -353,7 +353,7 @@ D－1出口的局面在中午发生重要变化。岸上观察员引导包括“
 
 ## 十、战后复盘：德军为什么没能把局部优势变成全局胜利
 
-![1945年6月拍摄的诺曼底树篱地形，供理解视线与机动限制；不是登陆周战斗现场照片。](/assets/images/omaha/11.jpg)
+![1945年6月拍摄的诺曼底树篱地形，供理解视线与机动限制；不是登陆周战斗现场照片。](/assets/images/omaha/11.jpg){: width="640" height="364"}
 
 图注：1945年6月拍摄的诺曼底树篱地形，供理解视线与机动限制；不是登陆周战斗现场照片。 来源：美国战争部《奥马哈桥头堡》官方历史照片，[原图](https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/img/USA-A-Omaha-11.jpg)。
 

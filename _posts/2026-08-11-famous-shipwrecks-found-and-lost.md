@@ -26,7 +26,7 @@ header:
 **作者：qscqesze**　｜　**稿件类型：比较海难史 / 水下考古学 / 海洋工程史研究报告**
 
 <figure class="technical-figure">
-  <img src="/images/famous-shipwrecks/titanic-departure.jpg" alt="1912年泰坦尼克号离开南安普敦港的真实历史照片" loading="eager">
+  <img src="/images/famous-shipwrecks/titanic-departure.jpg" alt="1912年泰坦尼克号离开南安普敦港的真实历史照片" loading="eager" width="1920" height="1412">
   <figcaption>图 1｜皇家邮轮“泰坦尼克号”驶离南安普敦，1912 年 4 月 10 日。四天后，它在北大西洋撞上冰山；七十三年后，法美联合团队才在约 3,800 米深的海床上确认其遗址。摄影：F. G. O. Stuart；经 <a href="https://commons.wikimedia.org/wiki/File:RMS_Titanic_3.jpg">Wikimedia Commons</a>，公有领域；本文缩放。</figcaption>
 </figure>
 
@@ -97,7 +97,7 @@ header:
 早期方案受制于深度、导航误差和有限声呐能力。1985 年，Robert Ballard 领导的伍兹霍尔海洋研究所团队与 Jean-Louis Michel 领导的法国海洋开发研究院团队合作，先以深拖声呐约束区域，再使用带摄像系统的 *Argo* 搜索。关键方法不是等待完整船影出现，而是寻找海流与下沉过程形成的人工碎片带。9 月 1 日凌晨，镜头先捕捉到一台锅炉，随后沿碎片追踪到船体；遗址位于约 3,800 米深的北大西洋海床，两大主体相距约 600 米。[^3]
 
 <figure class="technical-figure">
-  <img src="/images/famous-shipwrecks/titanic-wreck-bow.jpg" alt="2004年考察拍摄的泰坦尼克号船首水下遗址真实照片" loading="lazy">
+  <img src="/images/famous-shipwrecks/titanic-wreck-bow.jpg" alt="2004年考察拍摄的泰坦尼克号船首水下遗址真实照片" loading="lazy" width="1480" height="1036">
   <figcaption>图 2｜“泰坦尼克号”船首遗址，2004 年 NOAA 考察。船首外形仍清楚可辨，但甲板、栏杆和微生物—腐蚀共同形成的锈柱持续劣化；这张照片记录的是不断变化的文化遗址，而不是冻结在 1912 年的事故现场。影像：NOAA / Institute for Exploration / University of Rhode Island；经 <a href="https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg">Wikimedia Commons</a>，美国政府作品，公有领域。</figcaption>
 </figure>
 
@@ -112,7 +112,7 @@ header:
 德国战列舰“俾斯麦号”于 1941 年 5 月进入北大西洋。5 月 24 日丹麦海峡海战中，它击沉英国战列巡洋舰“胡德号”，但自身也被击中，发生燃油泄漏和舰首进水。决定其战术命运的事件出现在 5 月 26 日：英国“皇家方舟号”航空母舰起飞的“剑鱼”式鱼雷机命中舰艉，舵机受损，方向舵卡死，使舰只无法维持有效航向。次日上午，英国主力舰在近距离炮击中摧毁其上层建筑、火控与武器系统；巡洋舰“多塞特郡号”随后发射鱼雷。“俾斯麦号”最终沉没，绝大多数舰员死亡。[^4]
 
 <figure class="technical-figure">
-  <img src="/images/famous-shipwrecks/bismarck-1940.jpg" alt="1940年俾斯麦号战列舰海试期间的真实档案照片" loading="lazy">
+  <img src="/images/famous-shipwrecks/bismarck-1940.jpg" alt="1940年俾斯麦号战列舰海试期间的真实档案照片" loading="lazy" width="1633" height="800">
   <figcaption>图 3｜“俾斯麦号”海试，1940 年。舰体中央宽大的装甲堡与多重水密分隔解释了它为何能在遭受密集炮击后仍保持一段时间浮力，也使“到底是谁让它最终沉没”成为结构史与证词史交叉的问题。德国联邦档案馆 Bild 193-04-1-26；摄影者不详；经 <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_193-04-1-26,_Schlachtschiff_Bismarck.jpg">Wikimedia Commons</a>，CC BY-SA 3.0 DE。</figcaption>
 </figure>
 
@@ -133,7 +133,7 @@ Ballard 团队于 1989 年在布雷斯特以西约 650 千米、近 4,800 米深
 Ernest Shackleton 的“坚忍号”1915 年 1 月被困威德尔海浮冰。船随冰漂移数月，船体承受的是不断改变方向的准静态挤压，而不是一次短促碰撞。10 月下旬，冰压造成严重变形与进水，船员弃船；11 月 21 日，船只在船员视线中沉没。船长 Frank Worsley 记录了最后位置，后来成为搜索最重要的先验信息。探险队全员最终生还，这是卓越的撤离和小艇航行史，但不应倒过来证明船体设计同样成功。
 
 <figure class="technical-figure">
-  <img src="/images/famous-shipwrecks/endurance-in-ice.jpg" alt="1915年坚忍号被威德尔海浮冰围困的真实照片" loading="lazy">
+  <img src="/images/famous-shipwrecks/endurance-in-ice.jpg" alt="1915年坚忍号被威德尔海浮冰围困的真实照片" loading="lazy" width="1920" height="1438">
   <figcaption>图 4｜“坚忍号”被浮冰围困，1915 年。Frank Hurley 的玻璃底片记录了船体所受冰压与探险队的日常工作；它也是少数能与海床遗址逐项比对的沉没前视觉档案。摄影：Frank Hurley；经 <a href="https://commons.wikimedia.org/wiki/File:Endurance_trapped_in_pack_ice.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -154,7 +154,7 @@ Ernest Shackleton 的“坚忍号”1915 年 1 月被困威德尔海浮冰。船
 1945 年 7 月 30 日零时后不久，日本潜艇 I-58 在菲律宾海向美国重巡洋舰“印第安纳波利斯号”发射鱼雷。第一枚命中舰首，第二枚击中靠近油舱和锅炉舱的区域，引发爆炸、火灾和大规模进水。舰体迅速右倾并艏倾，约 12 分钟后沉没；快速失电与通信混乱使组织弃舰极为困难。约 1,195 名舰员中，约 900 人进入海中，直到四天后才被巡逻机偶然发现，最终只有 316 人生还。暴露、脱水、伤势、鲨鱼和极度疲劳共同造成后续死亡。[^8]
 
 <figure class="technical-figure">
-  <img src="/images/famous-shipwrecks/uss-indianapolis-1945.jpg" alt="1945年7月印第安纳波利斯号在马雷岛外的真实照片" loading="lazy">
+  <img src="/images/famous-shipwrecks/uss-indianapolis-1945.jpg" alt="1945年7月印第安纳波利斯号在马雷岛外的真实照片" loading="lazy" width="1920" height="1308">
   <figcaption>图 5｜“印第安纳波利斯号”完成战时改装后驶离马雷岛，1945 年 7 月 10 日，距沉没二十日。美国海军历史与遗产司令部馆藏 19-N-86911；摄影者不详；经 <a href="https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_off_the_Mare_Island_Naval_Shipyard_on_10_July_1945_(19-N-86911).jpg">Wikimedia Commons</a>，美国政府作品，公有领域。</figcaption>
 </figure>
 
@@ -175,7 +175,7 @@ Ernest Shackleton 的“坚忍号”1915 年 1 月被困威德尔海浮冰。船
 John Franklin 率“埃里伯斯号”与“恐怖号”于 1845 年从英国出发，试图穿越西北航道，共 129 人。两船 1846 年 9 月起被困威廉王岛附近海冰；Franklin 于 1847 年 6 月去世。保存于 Victory Point 的纸条记载，1848 年 4 月 22 日，Francis Crozier 与 James Fitzjames 率 105 名幸存者弃船，计划沿陆路向南，最终无人回到欧洲社会。饥饿、坏血病、疾病、严寒、铅暴露的可能作用及食物短缺构成复合压力，不能用单一“罐头中毒”解释全部死亡。[^10]
 
 <figure class="technical-figure">
-  <img src="/images/famous-shipwrecks/erebus-terror-1845.jpg" alt="1845年埃里伯斯号与恐怖号出航的报刊档案图" loading="lazy">
+  <img src="/images/famous-shipwrecks/erebus-terror-1845.jpg" alt="1845年埃里伯斯号与恐怖号出航的报刊档案图" loading="lazy" width="750" height="523">
   <figcaption>图 6｜“埃里伯斯号”与“恐怖号”，刊于 1845 年 5 月 24 日《伦敦新闻画报》。这是探险出发时的同期档案图，不是现代复原图。制图者不详；经 <a href="https://commons.wikimedia.org/wiki/File:HMS_Erebus_and_Terror_-_ILN_1845.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -212,7 +212,7 @@ John Franklin 率“埃里伯斯号”与“恐怖号”于 1845 年从英国出
 大型运煤船“独眼巨人号”1918 年 3 月 4 日装载锰矿石离开巴巴多斯，计划驶往巴尔的摩，船上 306 人。它没有发出得到确认的遇险信号，此后没有发现可验证的漂浮残骸、救生艇或遗体，是美国海军史上非战斗状态下最严重的单舰人员损失之一。德国档案未显示相应潜艇攻击，战后敌对行动说缺少支持；“百慕大三角”则是后来附着其上的通俗文化框架，不是解释机制。[^13]
 
 <figure class="technical-figure">
-  <img src="/images/famous-shipwrecks/uss-cyclops-1911.jpg" alt="1911年独眼巨人号在哈德逊河的真实美国海军照片" loading="lazy">
+  <img src="/images/famous-shipwrecks/uss-cyclops-1911.jpg" alt="1911年独眼巨人号在哈德逊河的真实美国海军照片" loading="lazy" width="740" height="508">
   <figcaption>图 7｜美国海军“独眼巨人号”在哈德逊河，1911 年 10 月 3 日。大型开口、货舱布置、密度很高的锰矿货载与当时船体强度标准，是现代事故假说关注的工程条件。摄影：New York Navy Yard；经 <a href="https://commons.wikimedia.org/wiki/File:USS_Cyclops_in_Hudson_River_19111003.jpg">Wikimedia Commons</a>，美国政府作品，公有领域。</figcaption>
 </figure>
 
@@ -231,7 +231,7 @@ John Franklin 率“埃里伯斯号”与“恐怖号”于 1845 年从英国出
 英国蓝锚航运公司的客货轮“瓦拉塔号”1909 年 7 月离开南非德班，向开普敦航行，船上 211 人。7 月 27 日仍有其他船只在南非东岸附近目击它，此后失踪，没有确认的遇险电报、救生艇或遗体。此前有乘客报告该船横摇显著、回正缓慢，由此产生“天生头重脚轻”的长期说法；但当时调查没有证明静水稳性缺陷足以单独致沉。
 
 <figure class="technical-figure">
-  <img src="/images/famous-shipwrecks/ss-waratah.jpg" alt="瓦拉塔号在海上航行的真实历史照片" loading="lazy">
+  <img src="/images/famous-shipwrecks/ss-waratah.jpg" alt="瓦拉塔号在海上航行的真实历史照片" loading="lazy" width="1920" height="1318">
   <figcaption>图 8｜“瓦拉塔号”海上航行照，约 1908—1909 年。摄影者不详；原始图见 <a href="https://commons.wikimedia.org/wiki/File:SS._Waratah_at_Sea.tif">Wikimedia Commons / State Library of Queensland</a>，公有领域；本文由档案 TIFF 缩放转换。</figcaption>
 </figure>
 
@@ -248,7 +248,7 @@ John Franklin 率“埃里伯斯号”与“恐怖号”于 1845 年从英国出
 1779 年 9 月 23 日，John Paul Jones 指挥的大陆海军“好人理查德号”在弗兰伯勒角外与英国“塞拉皮斯号”交战。两船近距离接舷，火炮、轻武器和火灾持续造成损伤。“好人理查德号”船体中弹、进水且起火，尽管 Jones 最终迫使对方投降，获胜船本身已无法挽救。幸存人员转移到被俘的“塞拉皮斯号”；经过约一天半抢救，“好人理查德号”于 9 月 25 日上午沉没。Jones 写给 Benjamin Franklin 的报告是重建事故和弃船过程的重要第一手材料。[^15]
 
 <figure class="technical-figure">
-  <img src="/images/famous-shipwrecks/bonhomme-richard-serapis.jpg" alt="描绘1779年好人理查德号与塞拉皮斯号交战的历史版画" loading="lazy">
+  <img src="/images/famous-shipwrecks/bonhomme-richard-serapis.jpg" alt="描绘1779年好人理查德号与塞拉皮斯号交战的历史版画" loading="lazy" width="1536" height="1135">
   <figcaption>图 9｜1779 年 9 月 23 日“好人理查德号”与“塞拉皮斯号”之战。图像为历史版画而非现场摄影，它保存了后世对接舷状态和火力场景的视觉记录，不能替代航海日志。美国国会图书馆馆藏 LCCN 2004679624；作者不详；经 <a href="https://commons.wikimedia.org/wiki/File:Battle_between_BONHOMME_RICHARD_and_SERAPIS,_Sept._23,_1779_LCCN2004679624.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 
@@ -267,7 +267,7 @@ John Franklin 率“埃里伯斯号”与“恐怖号”于 1845 年从英国出
 哥伦布第一次横渡大西洋的旗舰“圣玛利亚号”于 1492 年 12 月 24 日夜至 25 日凌晨在伊斯帕尼奥拉岛北岸搁浅。现存主要文字依据是经 Bartolomé de las Casas 转抄整理的哥伦布航海日记摘要：夜间值守和操舵失当使船在海流作用下接近浅滩，船体搁住后无法脱离。次日，人员和货物获救，船上木材被有计划地拆除，用于修建拉纳维达堡。它不是一艘完整沉入深海的船，而是先搁浅、再被人拆解并受五百余年近岸动力改造的材料集合。
 
 <figure class="technical-figure">
-  <img src="/images/famous-shipwrecks/santa-maria-1892.jpg" alt="1892年绘制的哥伦布船队历史复原图" loading="lazy">
+  <img src="/images/famous-shipwrecks/santa-maria-1892.jpg" alt="1892年绘制的哥伦布船队历史复原图" loading="lazy" width="486" height="325">
   <figcaption>图 10｜Gustav Adolf Closs 于 1892 年绘制的哥伦布船队。图中“圣玛利亚号”是四百年后的历史复原，不是 1492 年现场肖像；本文用它说明后世视觉传统，不能据此识别海床构件。经 <a href="https://commons.wikimedia.org/wiki/File:Gustav_Adolf_Closs_-_Die_Schiffe_des_Columbus_-_1892.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 

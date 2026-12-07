@@ -18,7 +18,7 @@ read_time: true
 > **资料说明：**本文所称“Unity”，视语境分别指 Unity 游戏引擎、Unity Technologies 品牌或上市公司 Unity Software Inc.。历史事实主要依据 Unity 官方资料、美国证券交易委员会（SEC）文件及同期报道；公司数据、产品价格和未来路线更新至 **2026 年 7 月 22 日**。文中的“已公布计划”与“作者判断”会明确分开。本文图片均来自网络检索，不包含 AI 生成图片。
 
 <figure>
-  <img src="/images/unity-history/unity-logo-2021.svg" alt="Unity 自 2021 年起使用的官方标志">
+  <img src="/images/unity-history/unity-logo-2021.svg" alt="Unity 自 2021 年起使用的官方标志" width="1000" height="368">
   <figcaption>Unity 自 2021 年起使用的标志。图片来自 <a href="https://commons.wikimedia.org/wiki/File:Unity_2021.svg">Wikimedia Commons</a>，原作者 Unity Technologies；该文件在 Commons 标注为公共领域的简单几何与文字标志，但 Unity 名称和图形仍受商标规则约束。</figcaption>
 </figure>
 
@@ -33,7 +33,7 @@ Unity 不是由一个人“发明”的。
 Unity 真正改变行业的地方，不是发明了 3D 图形、物理模拟或组件系统，而是把原本昂贵、复杂、往往只属于大公司的开发能力，装进一个相对易学的可视化编辑器，并以较低门槛提供给小团队，再让同一项目能够发布到不断增加的平台。这就是 Unity 长期所说的 **“让游戏开发民主化”**。
 
 <figure>
-  <img src="/images/unity-history/unity-founders.jpg" alt="Unity 的三位联合创始人合影">
+  <img src="/images/unity-history/unity-founders.jpg" alt="Unity 的三位联合创始人合影" width="1600" height="900">
   <figcaption>Unity 的三位联合创始人。图片来自 Unity Learn 的 <a href="https://learn.unity.com/tutorial/what-is-unity?tab=overview">“What is Unity?”</a> 课程页面，版权归 Unity 或原权利人所有，本文用于历史资料说明。</figcaption>
 </figure>
 
@@ -57,7 +57,7 @@ Unity 的故事大约始于 2003 年。三位创始人希望降低 3D 内容开�
 团队最先推出的不是引擎，而是 2005 年的 Mac 游戏《GooBall》。它是一款让玩家控制球体在 3D 场景中滚动、碰撞和解谜的游戏，明显受到《Monkey Ball》一类作品影响。它没有成为热门产品，却迫使团队解决了场景编辑、物理、资源导入和打包发布等一整套问题。
 
 <figure>
-  <img src="/images/unity-history/gooball-2005.png" alt="Unity 创始团队 2005 年游戏 GooBall 的画面">
+  <img src="/images/unity-history/gooball-2005.png" alt="Unity 创始团队 2005 年游戏 GooBall 的画面" width="512" height="288">
   <figcaption>《GooBall》游戏画面。图片来自 Unity Learn 的 <a href="https://learn.unity.com/tutorial/what-is-unity?tab=overview">Unity 历史课程</a>，版权归 Unity 或原权利人所有，本文用于历史资料说明。</figcaption>
 </figure>
 
@@ -127,7 +127,7 @@ Unity 5.6 之后，公司不再继续使用 6、7、8 这样的连续大版本�
 2020 年 9 月，Unity Software Inc. 在纽约证券交易所上市，代码为 **U**，IPO 发行价为每股 52 美元。公司从私人软件企业变成必须持续向公开市场解释增长、利润和商业化的上市公司。[^18]
 
 <figure>
-  <img src="/images/unity-history/unity-ipo-2020.png" alt="Unity 2020 年以远程方式参与纽约证券交易所上市仪式">
+  <img src="/images/unity-history/unity-ipo-2020.png" alt="Unity 2020 年以远程方式参与纽约证券交易所上市仪式" width="1600" height="966">
   <figcaption>Unity 2020 年的数字化上市仪式。图片来自 Unity 官方文章 <a href="https://unity.com/blog/news/ringing-the-nyse-bell-together-how-unity-put-the-u-in-upo">“Ringing the NYSE bell together”</a>，版权归 Unity 或原权利人所有，本文用于公司史说明。</figcaption>
 </figure>
 
@@ -165,7 +165,7 @@ Unity 5.6 之后，公司不再继续使用 6、7、8 这样的连续大版本�
 2024 年 10 月发布的 **Unity 6**原本被称为 Unity 2023 LTS，后来改回代际编号。它不是彻底推翻旧架构的新引擎，而是一次以稳定、性能和生产可用性为重点的整合：URP 与 HDRP 优化、GPU Resident Drawer、遮挡剔除、Render Graph、多人游戏工作流、移动 Web 与更大 WebAssembly 内存等成为重点。Unity 官方称部分内部和客户测试中的 CPU 性能可提高到 4 倍；这个数字应理解为特定场景的厂商测试，不是所有项目的普遍加速。[^26]
 
 <figure>
-  <img src="/images/unity-history/unity-6-editor-build-profile.png" alt="Unity 6 编辑器中的 Build Profiles 窗口">
+  <img src="/images/unity-history/unity-6-editor-build-profile.png" alt="Unity 6 编辑器中的 Build Profiles 窗口" width="1374" height="931">
   <figcaption>Unity 6 编辑器的 Build Profiles 窗口，展示其面向多平台的构建配置。图片来自 Unity 官方文章 <a href="https://unity.com/blog/unity-6-features-announcement">“Unity 6 is here: See what's new”</a>，版权归 Unity 或原权利人所有。</figcaption>
 </figure>
 
@@ -276,7 +276,7 @@ Unreal 当前公开许可对游戏采用版税模式：单产品终身总收入�
 2026 年 7 月 21 日，Unity 在 Unite Seoul 公布 **Unity 7** 路线。按官方计划，它将在 2026 年 12 月进入早期 Beta，完整版本在 **2027 年第一季度**发布。Unity 特别强调，Unity 7 是 Unity 6 架构的直接延续，不要求传统意义上的重建项目或学习新语言。[^34]
 
 <figure>
-  <img src="/images/unity-history/unity-7-unite-seoul-2026.jpg" alt="2026 年 Unite Seoul 大会发布 Unity 7 的现场">
+  <img src="/images/unity-history/unity-7-unite-seoul-2026.jpg" alt="2026 年 Unite Seoul 大会发布 Unity 7 的现场" width="1800" height="1200">
   <figcaption>2026 年 Unite Seoul 大会现场，Unity 公布 Unity 7 路线。图片来自 Unity 官方 <a href="https://unity.com/blog/unite-seoul-keynote-2026-recap">大会回顾</a>，版权归 Unity 或原权利人所有；图片仅缩小尺寸，未生成或改变内容。</figcaption>
 </figure>
 

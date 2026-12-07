@@ -26,7 +26,7 @@ header:
 **作者：qscqesze**　｜　**稿件类型：精神分析元心理学 / 概念史 / 原典精读**
 
 <figure class="technical-figure">
-  <img src="/images/beyond-pleasure-principle/01-freud-1921.jpg" alt="马克斯·哈尔伯施塔特约1921年拍摄的西格蒙德·弗洛伊德肖像，弗洛伊德坐着手持雪茄" loading="eager">
+  <img src="/images/beyond-pleasure-principle/01-freud-1921.jpg" alt="马克斯·哈尔伯施塔特约1921年拍摄的西格蒙德·弗洛伊德肖像，弗洛伊德坐着手持雪茄" loading="eager" width="1103" height="1600">
   <figcaption>图 1｜西格蒙德·弗洛伊德，约 1921 年。摄影者马克斯·哈尔伯施塔特既是弗洛伊德的重要肖像摄影师，也是其女儿索菲的丈夫；照片下方保留弗洛伊德 1921 年题字。摄影：Max Halberstadt；经 <a href="https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt.jpg">Wikimedia Commons</a>，公有领域；本文缩放。</figcaption>
 </figure>
 
@@ -105,7 +105,7 @@ header:
 与此同时，弗洛伊德的女儿索菲在 1920 年 1 月死于流感并发症。她正是 Fort/Da 游戏中男孩恩斯特的母亲。用丧女解释死亡驱力非常诱人，却不能当作已证实因果：弗洛伊德 1919 年已经形成初稿，并在致马克斯·艾廷贡的信中强调索菲生前此书已完成一半；但包含新驱力二元论的第六章确实在她去世后完成。最谨慎的结论是：战争和私人丧失构成文本的历史压力，却不能替代对论证的评价。[^7]
 
 <figure class="technical-figure">
-  <img src="/images/beyond-pleasure-principle/02-jenseits-title-page.jpg" alt="弗洛伊德超越快乐原则1921年德文第二版书名页扫描" loading="lazy">
+  <img src="/images/beyond-pleasure-principle/02-jenseits-title-page.jpg" alt="弗洛伊德超越快乐原则1921年德文第二版书名页扫描" loading="lazy" width="1095" height="1600">
   <figcaption>图 2｜《超越快乐原则》1921 年德文第二次校订版书名页；初版于 1920 年 9 月出版。它是《国际精神分析杂志》附刊第二号，由弗洛伊德主持的国际精神分析出版社发行。扫描据 <a href="https://commons.wikimedia.org/wiki/File:Freud_1921_Jenseits_des_Lustprinzips.djvu">Wikimedia Commons / Internet Archive</a>，公有领域；本文提取首页并缩放。</figcaption>
 </figure>
 
@@ -144,7 +144,7 @@ header:
 这不等于现代 PTSD 理论已经证明死亡驱力。今天的诊断体系把不由自主的侵入记忆、创伤相关梦境、闪回、回避和高警觉列作创伤后应激的症状群；这些事实与弗洛伊德注意到的“非自愿重返”相容，却可以由记忆巩固、条件化、线索触发、唤醒调节等不同机制解释。现象相似，不等于理论同一。[^11]
 
 <figure class="technical-figure">
-  <img src="/images/beyond-pleasure-principle/03-shell-shock-1918.jpg" alt="1918年法国肖蒙医院阳光房中一名被诊断为炮弹休克的士兵坐着读书" loading="lazy">
+  <img src="/images/beyond-pleasure-principle/03-shell-shock-1918.jpg" alt="1918年法国肖蒙医院阳光房中一名被诊断为炮弹休克的士兵坐着读书" loading="lazy" width="1024" height="744">
   <figcaption>图 3｜1918 年 6 月 25 日，法国肖蒙医院“阳光房”中的一名美军士兵。原始说明称其耳膜受炮弹碎片损伤并遭受“炮弹休克”，安静、色彩协调的病房被当作治疗环境。照片不能代表书中所有创伤病例，却真实呈现了战争神经症进入医学视野的历史现场。摄影：Lewis Wickes Hine；美国国会图书馆编号 LC-DIG-anrc-16652，<a href="https://www.loc.gov/item/2017681653/">馆藏记录</a>；无已知出版限制。</figcaption>
 </figure>
 
@@ -237,7 +237,7 @@ header:
 这里呈现出弗洛伊德最有价值的方法习惯：不是用一个原则吞掉所有现象，而是允许心理功能具有层级。一个梦可以在第一层重复冲击，在第二层尝试掌握，在第三层实现某种愿望；这些功能可能同时存在，也可能相互失败。
 
 <figure class="technical-figure">
-  <img src="/images/beyond-pleasure-principle/04-freud-couch.jpg" alt="伦敦弗洛伊德博物馆书房与原有精神分析躺椅的彩色实景照片" loading="lazy">
+  <img src="/images/beyond-pleasure-principle/04-freud-couch.jpg" alt="伦敦弗洛伊德博物馆书房与原有精神分析躺椅的彩色实景照片" loading="lazy" width="1800" height="1200">
   <figcaption>图 4｜伦敦弗洛伊德博物馆书房与分析躺椅实景。躺椅约在 1890 年由患者 Benvenisti 夫人赠予弗洛伊德，1938 年随其从维也纳迁往伦敦。1920 年文本中的“重复”并非仅在回忆报告中被发现，而是在分析关系与现场中被重新演出。摄影：Wikimedia 用户 Zde，2018；经 <a href="https://commons.wikimedia.org/wiki/File:Study_with_the_couch,_Freud_Museum_London,_18M0143.jpg">Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a>；本文缩放。</figcaption>
 </figure>
 
@@ -286,7 +286,7 @@ header:
 第六章大量讨论奥古斯特·魏斯曼（August Weismann）、原生动物、细胞结合与死亡。魏斯曼区分可跨世代延续的种质与注定死亡的体质：多细胞个体会死，生殖谱系在某种意义上却连续。这为弗洛伊德提供一个诱人的生物类比——个体的死亡趋势与种质的生命延续可以并存。[^20]
 
 <figure class="technical-figure">
-  <img src="/images/beyond-pleasure-principle/05-august-weismann.jpg" alt="德国生物学家奥古斯特·魏斯曼黑白肖像" loading="lazy">
+  <img src="/images/beyond-pleasure-principle/05-august-weismann.jpg" alt="德国生物学家奥古斯特·魏斯曼黑白肖像" loading="lazy" width="1026" height="1400">
   <figcaption>图 5｜德国生物学家奥古斯特·魏斯曼（1834—1914）。弗洛伊德借用其种质—体质区分讨论个体死亡与生殖谱系延续，但也坦言魏斯曼的学说并未证明死亡驱力；原生动物是否“自然死亡”的实验在当时已经互相冲突。作者不详；经 <a href="https://commons.wikimedia.org/wiki/File:August_Weismann.jpg">Wikimedia Commons</a>，公有领域；本文缩放。</figcaption>
 </figure>
 
@@ -433,7 +433,7 @@ Fort/Da 常被浪漫化成孩子一次游戏便战胜分离。更稳妥的理解
 ## 十三、后来者如何改写这本书
 
 <figure class="technical-figure">
-  <img src="/images/beyond-pleasure-principle/06-psychoanalysts-1922.jpg" alt="1922年弗洛伊德与六位早期精神分析家合影" loading="lazy">
+  <img src="/images/beyond-pleasure-principle/06-psychoanalysts-1922.jpg" alt="1922年弗洛伊德与六位早期精神分析家合影" loading="lazy" width="640" height="459">
   <figcaption>图 6｜1922 年弗洛伊德与早期精神分析核心成员合影。前排左起为弗洛伊德、桑多尔·费伦齐、汉斯·萨克斯；后排左起为奥托·兰克、卡尔·亚伯拉罕、马克斯·艾廷贡、欧内斯特·琼斯。死亡驱力从未成为全体分析家无争议的共同教义，围绕创伤、攻击与重复的分歧很快进入不同学派。摄影：Becker & Maass / Marie Boehm；经 <a href="https://commons.wikimedia.org/wiki/File:Freud_and_other_psychoanalysts_1922.jpg">Wikimedia Commons</a>，公有领域。</figcaption>
 </figure>
 

@@ -28,7 +28,7 @@ header:
 **作者：qscqesze**　｜　**稿件类型：劳动哲学 / 组织经济学 / 工作心理学**
 
 <figure class="technical-figure">
-  <img src="/images/why-work/01-workers-punch-clock-1942.jpg" alt="1942至1943年费城SKF滚动轴承厂工人在一排打卡钟前排队打卡的真实档案照片" loading="eager">
+  <img src="/images/why-work/01-workers-punch-clock-1942.jpg" alt="1942至1943年费城SKF滚动轴承厂工人在一排打卡钟前排队打卡的真实档案照片" loading="eager" width="1011" height="1024">
   <figcaption>图 1｜费城 SKF 滚动轴承厂工人打卡，1942—1943 年春。打卡钟不是单纯的计时工具：它把劳动者的生命时间转换成可记录、可交换和可处罚的组织时间。摄影：Marjory Collins；美国国会图书馆 FSA/OWI 档案，编号 LC-DIG-fsa-8d27970；经 <a href="https://commons.wikimedia.org/wiki/File:Workers_punching_the_clock_at_the_SKF_roller_bearing_factory_8d27970v.jpg">Wikimedia Commons</a>，美国公有领域；本文缩放。</figcaption>
 </figure>
 
@@ -102,7 +102,7 @@ header:
 市场并不是没有成本的。寻找交易对象、谈判价格、起草合同、验证质量和监督履约都要消耗资源。如果复杂生产中的每一个动作都需要单独定价，生产活动将淹没在无数次谈判之中。企业通过长期合同，把原本需要在市场上反复协商的交易转换为组织内部的计划与命令。
 
 <figure class="technical-figure">
-  <img src="/images/industrial-revolutions-ai/07-ford-assembly-line-1913.jpg" alt="1913年福特高地公园工厂移动装配线的真实档案照片，工人沿生产线组装磁电机和飞轮" loading="lazy">
+  <img src="/images/industrial-revolutions-ai/07-ford-assembly-line-1913.jpg" alt="1913年福特高地公园工厂移动装配线的真实档案照片，工人沿生产线组装磁电机和飞轮" loading="lazy" width="1920" height="1386">
   <figcaption>图 2｜福特汽车公司早期移动装配线，密歇根州高地公园，1913 年。装配线不仅重新安排了机器，也重新安排了人：工人的动作、节奏与位置由生产流程预先规定。作者不详；美国国家档案馆来源；经 <a href="https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg">Wikimedia Commons</a>，美国公有领域；本站已有档案图。</figcaption>
 </figure>
 
@@ -167,7 +167,7 @@ header:
 组织可以同时满足和挫败这些需要。高质量工作能够提供复杂任务、社会合作和能力积累；高度控制的工作则可能把自主转化为服从，把胜任转化为排名，把关系转化为工具性网络。
 
 <figure class="technical-figure">
-  <img src="/images/why-work/02-call-centre.jpg" alt="美国佛罗里达州大型呼叫中心内密集排列的工位和办公人员真实照片" loading="lazy">
+  <img src="/images/why-work/02-call-centre.jpg" alt="美国佛罗里达州大型呼叫中心内密集排列的工位和办公人员真实照片" loading="lazy" width="1920" height="1437">
   <figcaption>图 3｜美国佛罗里达州莱克兰的一座大型呼叫中心。数字化劳动没有消除流水线逻辑：通话时长、等待时间、满意度与情绪表现都可以被转换为指标。摄影：Petiatil；经 <a href="https://commons.wikimedia.org/wiki/File:Callcentre.jpg">Wikimedia Commons</a>；作者将作品释入公有领域，本文缩放。</figcaption>
 </figure>
 
@@ -208,7 +208,7 @@ header:
 这种身份含混并非无关紧要。大学可以在不同情境中切换责任标准：需要博士生承担科研产出时，他被视为专业研究者；涉及工资、工时和组织保障时，他又可能被视为仍在接受教育的学生。
 
 <figure class="technical-figure">
-  <img src="/images/why-work/03-laboratory-1989.jpg" alt="1989年基础研究实验室中三名科研人员操作实验设备的真实照片" loading="lazy">
+  <img src="/images/why-work/03-laboratory-1989.jpg" alt="1989年基础研究实验室中三名科研人员操作实验设备的真实照片" loading="lazy" width="1920" height="1280">
   <figcaption>图 4｜基础研究实验室中的三名科研人员，1989 年。实验室既是知识生产空间，也是由设备、经费、技术分工与等级关系构成的组织空间。摄影：Bill Branson；美国国家癌症研究所资料；经 <a href="https://commons.wikimedia.org/wiki/File:Laboratory.jpg">Wikimedia Commons</a>，美国公有领域；本文缩放。</figcaption>
 </figure>
 

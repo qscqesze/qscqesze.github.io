@@ -25,7 +25,7 @@ header:
 > **人物、史料与图片说明：**先纠正一个很常见的误称：马思聪担任的是**中央音乐学院首任院长**，不是“中国音乐学院院长”。中央音乐学院于 1949 年组建，最初在天津办学；中国音乐学院则到 1964 年才成立，首任院长为安波。两校名称只差两个字，历史却不是一回事。本文依据广州艺术博物院马思聪音乐艺术馆年表、中央音乐学院校史与百年纪念资料、马思聪本人的文章、同期报刊、学生和家属口述，以及有关研究写作；对“神童”“中国第一”等宣传性称谓，尽量交代具体所指，不把赞誉直接当结论。文中 **13 张图片全部是真实历史照片或纪念设施实拍，没有 AI 生成图**，均来自中央音乐学院“马思聪百年诞辰纪念活动”公开影像档案，图注逐张标明年代和来源。资料核查截至 **2026 年 9 月 2 日**。[^identity]
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/01-ma-sicong-hong-kong-1947.jpg" alt="1947年在香港拍摄的马思聪肖像" loading="eager">
+  <img src="/images/ma-sicong-biography/01-ma-sicong-hong-kong-1947.jpg" alt="1947年在香港拍摄的马思聪肖像" loading="eager" width="1056" height="1500">
   <figcaption>图 1｜1947 年 11 月 3 日，马思聪在香港留影。那时他三十五岁，往返广州、上海与香港办学、演出，兼任中华音乐院香港分院院长。二十年后，他会在完全不同的处境下再次抵达香港。照片来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>；版权归原摄影者或收藏机构所有。</figcaption>
 </figure>
 
@@ -85,7 +85,7 @@ header:
 ## 三、1923—1929：法国六年，先改掉错误的弓法
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/02-france-brothers-1924.jpg" alt="1924年马思聪与两位兄长在法国合影" loading="lazy">
+  <img src="/images/ma-sicong-biography/02-france-brothers-1924.jpg" alt="1924年马思聪与两位兄长在法国合影" loading="lazy" width="1500" height="1216">
   <figcaption>图 2｜1924 年，初到法国不久的马思聪（右）与二哥马思武（左）、大哥马思齐（中）。他不是从幼儿时期接受名师训练的标准“神童”，十一岁接触小提琴，在法国前三年多次换教师，基本功一度走过弯路。来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>。</figcaption>
 </figure>
 
@@ -120,7 +120,7 @@ header:
 ## 五、1932—1936：二十岁的院长，和一位坐在钢琴前的终身合作者
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/03-young-violinist-1932.jpg" alt="1932年的青年小提琴家马思聪" loading="lazy">
+  <img src="/images/ma-sicong-biography/03-young-violinist-1932.jpg" alt="1932年的青年小提琴家马思聪" loading="lazy" width="1059" height="1500">
   <figcaption>图 3｜1932 年的马思聪。二十岁的他已经两度留法、举行过多城巡演，并开始由演奏者转向作曲与办学。照片来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>。</figcaption>
 </figure>
 
@@ -133,7 +133,7 @@ header:
 广州音乐院经营不易。1933 年，马思聪把校务交给陈洪，北上上海和南京寻找职位。他曾试图进入上海国立音乐专科学校，未能如愿，后来到南京中央大学教育学院艺术系任讲师，教授小提琴、中提琴和大提琴。夫妻租住过徐悲鸿在玄武湖畔的一所房子。马思聪把九弟马思宏带在身边教琴；马思宏后来也成为小提琴家，在美国生活多年。
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/04-central-university-1935.jpg" alt="1935年马思聪与南京中央大学音乐系师生合影" loading="lazy">
+  <img src="/images/ma-sicong-biography/04-central-university-1935.jpg" alt="1935年马思聪与南京中央大学音乐系师生合影" loading="lazy" width="1500" height="1017">
   <figcaption>图 4｜1935 年，南京中央大学音乐系师生合影，前排左一为马思聪。照片中的年轻教师还不到二十四岁，却已同时教授提琴、进行演出并写作室内乐。来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>。</figcaption>
 </figure>
 
@@ -202,7 +202,7 @@ header:
 ## 九、1949—1958：中央音乐学院首任院长，不只是一个名誉头衔
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/05-ccom-faculty-1950s.jpg" alt="1950年代马思聪与中央音乐学院领导教师及外籍专家合影" loading="lazy">
+  <img src="/images/ma-sicong-biography/05-ccom-faculty-1950s.jpg" alt="1950年代马思聪与中央音乐学院领导教师及外籍专家合影" loading="lazy" width="1500" height="950">
   <figcaption>图 5｜20 世纪 50 年代，马思聪（前排左一）与中央音乐学院各院系领导、教师及苏联等国专家合影。学院最初在天津办学，1958 年迁京。来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>。</figcaption>
 </figure>
 
@@ -215,7 +215,7 @@ header:
 马思聪重视视唱练耳，把它看作学习音乐的基础。他亲自编写一百首《视唱练习》，1953 年出版。院长写基础教材，透露出他的办学性格：制度口号要落到每天读谱、听音和节奏训练，否则只会停在会议记录里。
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/06-ccom-students-1956.jpg" alt="1956年马思聪与中央音乐学院附中学生交谈" loading="lazy">
+  <img src="/images/ma-sicong-biography/06-ccom-students-1956.jpg" alt="1956年马思聪与中央音乐学院附中学生交谈" loading="lazy" width="1500" height="1012">
   <figcaption>图 6｜1956 年，马思聪与中央音乐学院附中学生交谈。他强调音阶、琶音、运弓和音色，授课话不多，常直接示范。来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>。</figcaption>
 </figure>
 
@@ -240,7 +240,7 @@ header:
 争论表面上问“一场独奏会该拉什么”，实质上问专业艺术是否有独立于政治宣传的价值。如果音乐会必须把当下政治主题放在首位，那么巴赫无伴奏、贝多芬奏鸣曲乃至一首没有口号的中国抒情曲，都可能被追问服务对象。技巧越精细，越容易被说成个人炫耀；作品越含蓄，越容易被指为没有明确立场。
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/07-performing-1959.jpg" alt="1959年马思聪演奏小提琴" loading="lazy">
+  <img src="/images/ma-sicong-biography/07-performing-1959.jpg" alt="1959年马思聪演奏小提琴" loading="lazy" width="1044" height="1500">
   <figcaption>图 7｜1959 年演奏中的马思聪。同年，一场围绕其独奏会曲目和“为谁服务”的公开争论展开。照片来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>。</figcaption>
 </figure>
 
@@ -301,14 +301,14 @@ header:
 到美国后的最初日子充满新闻关注。马家先在弗吉尼亚州暂住，后来到马里兰，1969 年左右迁居费城。马思聪举办演奏会，接受采访，也到东南亚和台湾巡演。公众注意力却很快下降。美国古典音乐市场并不会因为他在中国的行政地位而自动提供同等位置；语言、经纪网络、冷战身份和年龄都限制了他重新建立演奏事业。
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/08-reading-score-us-1967.jpg" alt="1967年马思聪在美国家中阅读乐谱" loading="lazy">
+  <img src="/images/ma-sicong-biography/08-reading-score-us-1967.jpg" alt="1967年马思聪在美国家中阅读乐谱" loading="lazy" width="1048" height="1500">
   <figcaption>图 8｜1967 年，马思聪在美国家中读谱。刚抵达时国际媒体密集报道，热度退去后，他的生活重心重新回到练琴和作曲。来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>。</figcaption>
 </figure>
 
 他没有在美国获得一所大音乐学院的长期院长职位，也没有成为主流交响乐季反复邀请的明星独奏家。家庭经济依靠演出、社会支持、子女工作和相关基金维持。说他“出国后潦倒无人问津”不准确，说他被美国奉为顶级大师、生活极其优渥也不准确。更接近现实的是：他有华人社会和音乐界朋友的帮助，能够生活与创作，却失去了在中国拥有的庞大学校、学生、乐团和公众听众。
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/09-practicing-us-1968.jpg" alt="1968年马思聪在美国住处练琴" loading="lazy">
+  <img src="/images/ma-sicong-biography/09-practicing-us-1968.jpg" alt="1968年马思聪在美国住处练琴" loading="lazy" width="1455" height="1500">
   <figcaption>图 9｜1968 年，马思聪在住处练琴。照片不是摆拍式“流亡者肖像”：谱架、家用椅和墙纸组成的普通房间，更接近他旅美生活的日常尺度。来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>。</figcaption>
 </figure>
 
@@ -321,7 +321,7 @@ header:
 1972 年巡演期间，他走访台湾多地，接触原住民族音乐，后来写出《阿美山歌》《阿美组曲》《高山组曲》。这些作品延续他三十年代形成的方法：旅行、听民间旋律、记录，再用提琴与合唱重构。他对“祖国”的音乐想象从来不限于一种汉族中心声音；但他获取和改写少数民族材料的方式也带有那个时代作曲家的位置——更多是艺术吸收，而不是今天强调共同署名、社区授权的田野合作。
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/10-family-wedding-1969.jpg" alt="1969年马思聪夫妇参加女儿马瑞雪婚礼" loading="lazy">
+  <img src="/images/ma-sicong-biography/10-family-wedding-1969.jpg" alt="1969年马思聪夫妇参加女儿马瑞雪婚礼" loading="lazy" width="1500" height="1181">
   <figcaption>图 10｜1969 年 1 月 18 日，马思聪夫妇在女儿马瑞雪婚礼上；左三为女婿吉承凯。流亡史不只由声明和演出组成，一家人也在异国重新安排婚姻、住处与工作。来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>。</figcaption>
 </figure>
 
@@ -330,7 +330,7 @@ header:
 《李白诗六首》《唐诗八首》把古诗转为艺术歌曲；《相见时难别亦难》《家乡》则与别离经验更直接相连。女儿马瑞雪参与歌词和歌剧脚本，使家庭也成为创作共同体。后来完成的《双小提琴协奏曲》，常由马思聪与儿子马如龙演奏。父子同台的意义不只在血缘：一把琴的独白变成两把琴追逐、交错，像他在海外为自己补建一支最小的乐团。
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/11-father-son-concerto-1970s.jpg" alt="马思聪与儿子马如龙演奏双小提琴协奏曲" loading="lazy">
+  <img src="/images/ma-sicong-biography/11-father-son-concerto-1970s.jpg" alt="马思聪与儿子马如龙演奏双小提琴协奏曲" loading="lazy" width="1500" height="1152">
   <figcaption>图 11｜20 世纪 70 年代，马思聪与儿子马如龙演奏新作《双小提琴协奏曲》。来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>。</figcaption>
 </figure>
 
@@ -359,7 +359,7 @@ header:
 这个过程并不轻松。“四人帮”倒台不等于所有案件自动撤销。马思聪的定性涉及非法出境、海外讲话、与台湾的联系和公安专案，音乐学院不能单方面用一场纪念会解决。1984 年，中央音乐学院向公安部、文化部提交请示和平反意见；11 月，时任院长吴祖强访问美国，到费城看望老院长。
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/12-with-wu-zuqiang-1984.jpg" alt="1984年马思聪与中央音乐学院院长吴祖强在费城合影" loading="lazy">
+  <img src="/images/ma-sicong-biography/12-with-wu-zuqiang-1984.jpg" alt="1984年马思聪与中央音乐学院院长吴祖强在费城合影" loading="lazy" width="1500" height="940">
   <figcaption>图 12｜1984 年，中央音乐学院院长吴祖强（左）在费城寓所看望马思聪。这次见面不只是师生叙旧，也处在撤销“叛国投敌”定性、恢复作品演出的实际进程中。来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>。</figcaption>
 </figure>
 
@@ -462,7 +462,7 @@ header:
 ## 尾声：音乐没有替他回头，却替他留下了路
 
 <figure class="technical-figure">
-  <img src="/images/ma-sicong-biography/13-ccom-statue-1992.jpg" alt="中央音乐学院音乐厅中的马思聪塑像" loading="lazy">
+  <img src="/images/ma-sicong-biography/13-ccom-statue-1992.jpg" alt="中央音乐学院音乐厅中的马思聪塑像" loading="lazy" width="1008" height="1500">
   <figcaption>图 13｜1992 年安放在中央音乐学院音乐厅内的马思聪塑像，中央美术学院李行健教授创作。铜像恢复的是名誉，无法恢复的是被切断的二十年。来源：<a href="https://zhuanti.ccom.edu.cn/2012msc/zphg.htm">中央音乐学院马思聪百年诞辰纪念图片档案</a>。</figcaption>
 </figure>
 
