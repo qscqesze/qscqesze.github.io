@@ -6,7 +6,7 @@ lang: en
 translation_key: erdos-problems-website-open-problems
 translation_url: /posts/erdos-problems-website-open-problems/
 source: _posts/2026-07-28-erdos-problems-website-open-problems.md
-source_hash: 5283b20f4cadddcadb7cffcca1916bc2b8252f1d5215132fea78ffe99e000b9c
+source_hash: 786f5aa8126881e51193a17f3cb00f685bcf0b26449d62b9b98ad38e4b015260
 translation_model: editorial
 excerpt: "An introduction to Thomas Bloom's Erdős Problems website, the distinctions among open, solved, proved, disproved, and Lean-formalized problems, and a complete snapshot of the Erdős problems that remained entirely unresolved as of July 28, 2026."
 comments: true
@@ -19,7 +19,7 @@ header:
 ---
 
 <figure class="technical-figure">
-  <img src="/images/erdos-problems/hero.jpg" alt="A deep-green archive filled with cards for mathematical problems, with a sprouting acorn in the foreground" loading="eager">
+  <img src="/images/erdos-problems/hero.jpg" alt="A deep-green archive filled with cards for mathematical problems, with a sprouting acorn in the foreground" loading="eager" width="1600" height="900">
   <figcaption>The header image is a conceptual illustration: some problems are “marshmallows,” quickly consumed; others are acorns from which whole forests of new mathematics may grow.</figcaption>
 </figure>
 
