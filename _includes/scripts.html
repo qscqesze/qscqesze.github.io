@@ -1,5 +1,6 @@
 <script type="module" src="{{ base_path }}/assets/js/main.min.js?v={{ site.asset_version }}"></script>
 
+{% unless page.visitor_stats == false %}
 <script>
   window.qscVisitorStats = {
     endpoint: {{ site.visitor_stats.endpoint | default: "" | jsonify }},
@@ -7,6 +8,7 @@
   };
 </script>
 <script type="module" src="{{ base_path }}/assets/js/visitor-stats.js"></script>
+{% endunless %}
 
 {% if page.visitor_globe %}
   {% if site.visitor_stats.endpoint %}
